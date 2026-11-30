@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PRUEBAS · Asistente de Venta Urbiola</title>
+<meta name="theme-color" content="#0b0d12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d12;--card:#151821;--card2:#1c2030;--line:#2a2f42;--tx:#eef0f6;--mut:#9aa1b5;--acc:#ffc61a;--blue:#3aa0ff;--ok:#22c55e;--warn:#f59e0b;--bad:#ef4444;--prem:#a78bfa;--mid:#38bdf8;--eco:#34d399}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:'DM Sans',system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+button{font-family:inherit;cursor:pointer}
+.banner{background:#b45309;color:#fff;text-align:center;font-size:12px;font-weight:700;letter-spacing:.06em;padding:6px 10px}
+header{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,13,18,.95);backdrop-filter:blur(6px);z-index:20}
+header .logo{font-weight:800;font-size:19px}
+header .logo span{color:var(--acc)}
+header .meta{margin-left:auto;text-align:right;font-size:12px;color:var(--mut);line-height:1.35}
+header .home{background:var(--card2);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:9px 13px;font-weight:700;font-size:14px}
+main{max-width:1180px;margin:0 auto;padding:18px 16px 120px}
+h1{font-size:26px;margin:4px 0 6px}
+h2{font-size:20px;margin:22px 0 10px}
+.sub{color:var(--mut);margin:0 0 16px;font-size:15px}
+.big3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.bigbtn{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 20px;text-align:left;color:var(--tx);min-height:150px;transition:transform .08s,border-color .15s}
+.bigbtn:hover{border-color:var(--acc)}
+.bigbtn:active{transform:scale(.98)}
+.bigbtn .ic{font-size:38px}
+.bigbtn b{display:block;font-size:21px;margin:8px 0 4px}
+.bigbtn small{color:var(--mut);font-size:14px;line-height:1.4}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:6px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.4}
+.step i{font-style:normal;display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--acc);color:#111;font-weight:800;align-items:center;justify-content:center;margin-right:6px;font-size:13px}
+.grid-btn{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.opt{background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:14px;padding:16px 12px;font-size:17px;font-weight:700;text-align:center;min-height:62px}
+.opt small{display:block;color:var(--mut);font-weight:500;font-size:13px;margin-top:3px}
+.opt:hover{border-color:var(--acc)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;font-size:14px}
+.crumbs button{background:none;border:none;color:var(--blue);padding:0;font-size:14px}
+.note{background:#1d2333;border:1px solid #2f3a57;border-left:4px solid var(--blue);border-radius:12px;padding:11px 14px;font-size:14px;color:#cfd6ea;line-height:1.45;margin:12px 0}
+.note.warn{border-left-color:var(--warn);background:#2a2216;border-color:#4a3a1f;color:#f3e2c2}
+.medbox{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.medbox label{font-size:13px;color:var(--mut);display:block;margin-bottom:4px}
+.medbox input,.medbox select{background:var(--bg);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:13px 14px;font-size:20px;font-family:inherit;width:100%}
+.medbox .f{flex:1 1 120px}
+.medbox .f.wide{flex:2 1 260px}
+.btn{background:var(--acc);color:#111;border:none;border-radius:12px;padding:14px 18px;font-weight:800;font-size:16px}
+.btn.sec{background:var(--card2);color:var(--tx);border:1px solid var(--line)}
+.btn.blue{background:var(--blue);color:#fff}
+.btn.sm{padding:9px 12px;font-size:14px;border-radius:10px}
+/* decode */
+.decode{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+.dec-code{display:flex;flex-wrap:wrap;gap:6px;font-size:30px;font-weight:800;letter-spacing:.02em;margin-bottom:10px}
+.dec-code span{padding:2px 8px;border-radius:8px}
+.dec-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.dec-item{background:var(--card2);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.35}
+.dec-item b{display:block;font-size:16px}
+.c1{background:#3b2f0b;color:#ffd75a}.c2{background:#0d2a3d;color:#7cc8ff}.c3{background:#2a1a3d;color:#c9a7ff}.c4{background:#0f3324;color:#6ee7a8}.c5{background:#3a1717;color:#ff9a9a}.c6{background:#2b2b2b;color:#ddd}
+/* filters */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.chip{background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:999px;padding:9px 14px;font-size:14px;font-weight:700}
+.chip.on{background:var(--acc);color:#111;border-color:var(--acc)}
+/* tiers */
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tier{border-radius:20px;border:1px solid var(--line);background:var(--card);overflow:hidden;display:flex;flex-direction:column}
+.tier-h{padding:10px 16px;font-weight:800;font-size:14px;letter-spacing:.05em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
+.tier-h small{text-transform:none;letter-spacing:0;font-weight:600;opacity:.85}
+.t-eco .tier-h{background:#0f3324;color:var(--eco)}
+.t-mid .tier-h{background:#0d2a3d;color:var(--mid)}
+.t-prem .tier-h{background:#25183d;color:var(--prem)}
+.tier .empty{padding:20px 16px;color:var(--mut);font-size:14px}
+.prod{padding:14px 16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.prod:first-of-type{border-top:none}
+.p-name{font-size:19px;font-weight:800;line-height:1.2}
+.p-name small{display:block;font-size:13px;color:var(--mut);font-weight:500;margin-top:2px}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:12px;font-weight:700;padding:4px 8px;border-radius:8px;background:var(--card2);color:#cfd6ea}
+.tag.ok{background:#0f3324;color:#6ee7a8}.tag.warn{background:#3a2a0b;color:#fbbf24}.tag.blue{background:#0d2a3d;color:#7cc8ff}
+.prices{background:var(--bg);border-radius:12px;padding:8px 12px}
+.pr{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:3px 0;color:#cfd6ea}
+.pr b{font-size:16px;color:var(--tx)}
+.pr.main b{font-size:22px;color:var(--acc)}
+.pr.promo b{color:#f472b6}
+.args{margin:0;padding-left:18px;font-size:14px;line-height:1.45;color:#d7dcea}
+.args li{margin:2px 0}
+.args-t{font-size:12px;font-weight:800;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+.p-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.qty{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:10px}
+.qty button{background:none;border:none;color:var(--tx);font-size:20px;width:38px;height:40px}
+.qty span{min-width:26px;text-align:center;font-weight:800;font-size:17px}
+.more{background:none;border:none;color:var(--blue);font-size:14px;padding:10px 16px;text-align:left;border-top:1px solid var(--line);font-weight:700}
+.alm{font-size:12px;color:var(--mut)}
+/* cart bar */
+.cartbar{position:fixed;left:0;right:0;bottom:0;background:#111522;border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:none;z-index:30}
+.cartbar .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cartbar .txt{font-size:15px;flex:1 1 200px}
+.cartbar .txt b{color:var(--acc)}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#22c55e;color:#06210f;font-weight:800;padding:12px 18px;border-radius:12px;z-index:50;display:none;max-width:90vw;text-align:center}
+/* login */
+.login{max-width:420px;margin:40px auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.login input{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:14px;font-size:18px;margin:10px 0 12px;font-family:inherit}
+.err{color:#ff8a8a;font-size:14px;min-height:18px}
+.loading{text-align:center;padding:60px 10px;color:var(--mut)}
+/* lectura */
+.sidewall{background:#111;border-radius:20px;padding:20px;text-align:center;border:1px solid var(--line)}
+.sidewall .code{font-size:clamp(28px,7vw,54px);font-weight:800;letter-spacing:.03em}
+@media (max-width:600px){header .logo span{display:none}h1{font-size:22px}.dec-code{font-size:24px}header .meta{display:none}}
+</style>
+</head>
+<body>
+<div class="banner">VERSIÓN DE PRUEBAS · PROTOTIPO ASISTENTE DE VENTA · <span id="verTxt"></span></div>
+<header>
+  <div class="logo">🛞 Urbiola <span>· Asistente de venta</span></div>
+  <div class="meta" id="hdrMeta"></div>
+  <button class="home" onclick="irInicio()">🏠 Inicio</button>
+</header>
+<main id="main"><div class="loading">Cargando inventario…</div></main>
+<div class="cartbar" id="cartbar"><div class="in">
+  <div class="txt" id="cartTxt"></div>
+  <button class="btn sec sm" onclick="verPedidoRapido()">Ver</button>
+  <button class="btn blue" onclick="irApp()">➡️ Cerrar la venta en la app</button>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* Base de MUESTRA de vehículos → medida de equipo original (prototipo).
+   Siempre confirmar con la placa del poste de la puerta del conductor o con la llanta actual.
+   Formato: [marca, modelo, años, [[versión, medida], ...]] */
+var VEHICULOS = [
+  ['Nissan','Versa','2020–2025',[['Sense (rin 15)','185/65R15'],['Advance (rin 16)','195/55R16'],['Exclusive (rin 17)','205/50R17']]],
+  ['Nissan','Versa','2012–2019',[['Todas (rin 15)','185/65R15']]],
+  ['Nissan','March','2012–2020',[['Sense / Advance (rin 14)','165/70R14'],['SR (rin 16)','185/55R16']]],
+  ['Nissan','Sentra','2020–2025',[['Rin 16','205/60R16'],['Rin 18','215/45R18']]],
+  ['Nissan','Kicks','2017–2024',[['Rin 16','205/60R16'],['Rin 17','205/55R17']]],
+  ['Nissan','X-Trail','2015–2021',[['Rin 17','225/65R17'],['Rin 18','225/60R18']]],
+  ['Nissan','NP300 Frontier','2016–2025',[['Rin 16','255/70R16'],['Rin 18','255/60R18']]],
+  ['Chevrolet','Aveo','2018–2023',[['Todas (rin 15)','185/60R15']]],
+  ['Chevrolet','Onix','2021–2025',[['Rin 15','185/65R15'],['Rin 16','195/55R16']]],
+  ['Chevrolet','Silverado 1500','2019–2025',[['Rin 17','255/70R17'],['Rin 18','265/65R18'],['Rin 20','275/60R20']]],
+  ['Volkswagen','Jetta','2019–2025',[['Rin 16','205/60R16'],['Rin 17','225/45R17']]],
+  ['Volkswagen','Jetta Clásico','2008–2015',[['Rin 15','195/65R15']]],
+  ['Volkswagen','Vento','2016–2022',[['Rin 15','185/60R15']]],
+  ['Volkswagen','Tiguan','2018–2025',[['Rin 17','215/65R17'],['Rin 18','235/55R18']]],
+  ['Toyota','Hilux','2016–2025',[['Rin 17','265/65R17']]],
+  ['Toyota','Tacoma','2016–2023',[['Rin 16','245/75R16'],['Rin 16 (TRD)','265/70R16'],['Rin 17','265/65R17']]],
+  ['Toyota','Corolla','2020–2025',[['Rin 16','205/55R16'],['Rin 18','225/40R18']]],
+  ['Toyota','RAV4','2019–2025',[['Rin 17','225/65R17'],['Rin 18','225/60R18']]],
+  ['Honda','Civic','2016–2021',[['Rin 16','215/55R16'],['Rin 17','215/50R17'],['Rin 18','235/40R18']]],
+  ['Honda','CR-V','2017–2022',[['Rin 17','235/65R17'],['Rin 18','235/60R18']]],
+  ['Honda','HR-V','2016–2021',[['Rin 17','215/55R17']]],
+  ['Mazda','Mazda 2','2016–2025',[['Rin 15','185/65R15'],['Rin 16','185/60R16']]],
+  ['Mazda','Mazda 3','2019–2025',[['Rin 16','205/60R16'],['Rin 18','215/45R18']]],
+  ['Mazda','CX-5','2017–2025',[['Rin 17','225/65R17'],['Rin 19','225/55R19']]],
+  ['Kia','Rio','2018–2023',[['Rin 15','185/65R15'],['Rin 17','205/45R17']]],
+  ['Kia','Forte','2019–2024',[['Rin 15','195/65R15'],['Rin 16','205/55R16'],['Rin 17','225/45R17']]],
+  ['Hyundai','Accent','2018–2022',[['Rin 15','185/65R15'],['Rin 17','205/45R17']]],
+  ['Hyundai','Tucson','2016–2021',[['Rin 17','225/60R17'],['Rin 18','225/55R18']]],
+  ['Ford','Lobo / F-150','2015–2020',[['Rin 17','245/70R17'],['Rin 17 (XLT)','265/70R17'],['Rin 18','275/65R18'],['Rin 20','275/55R20']]],
+  ['RAM','1500','2019–2025',[['Rin 18','275/65R18'],['Rin 20','275/55R20']]],
+  ['Jeep','Wrangler JL','2018–2025',[['Sport (rin 17)','245/75R17'],['Sahara (rin 18)','255/70R18'],['Rubicon (rin 17)','285/70R17']]],
+  ['Suzuki','Swift','2018–2023',[['Rin 15','175/65R15'],['Rin 16','185/55R16']]]
+];
+
+var APP_VERSION = '28/11/2026 11:52';
+var PFX = 'pruebas_';                       // en producción: ''
+var APP_URL = '../consulta-precios-llantas.html';
+var DB = [], CAT = [], LISTA = '', USERS = null, user = null;
+var estado = {};
+
+/* ---------- Clasificación de marcas (editable) ---------- */
+var PREMIUM = ['Michelin','BFGoodrich','Bridgestone','Continental','Goodyear','Pirelli','Toyo','Yokohama'];
+var INTERMEDIA = ['Cooper','Hankook','Firestone','General','Kumho','Nexen','Maxxis','Sumitomo','Falken','Federal','Kelly','Uniroyal','Dunlop','Nitto','Mastercraft','Sailun','Giti','Laufenn','Hercules'];
+function nivel(marca){
+  if(PREMIUM.indexOf(marca) >= 0) return 'prem';
+  if(INTERMEDIA.indexOf(marca) >= 0) return 'mid';
+  return 'eco';
+}
+var NIVEL_INFO = {
+  eco:{t:'Económica', s:'El mejor precio', args:['El precio más accesible para resolver hoy.','Buena opción para auto de uso ligero o que se va a vender pronto.']},
+  mid:{t:'Intermedia', s:'Precio–calidad', args:['Marca reconocida con buen balance precio–calidad.','Recomendada si el cliente quiere calidad sin pagar precio premium.']},
+  prem:{t:'Premium', s:'Mayor duración', args:['Marca líder: mayor duración y mejor frenado en piso mojado.','Más silenciosa y cómoda; conviene si maneja mucha carretera.','Mejor costo por kilómetro: dura más, se paga sola.']}
+};
+
+/* ---------- Tablas técnicas ---------- */
+var CARGA = {60:250,61:257,62:265,63:272,64:280,65:290,66:300,67:307,68:315,69:325,70:335,71:345,72:355,73:365,74:375,75:387,76:400,77:412,78:425,79:437,80:450,81:462,82:475,83:487,84:500,85:515,86:530,87:545,88:560,89:580,90:600,91:615,92:630,93:650,94:670,95:690,96:710,97:730,98:750,99:775,100:800,101:825,102:850,103:875,104:900,105:925,106:950,107:975,108:1000,109:1030,110:1060,111:1090,112:1120,113:1150,114:1180,115:1215,116:1250,117:1285,118:1320,119:1360,120:1400,121:1450,122:1500,123:1550,124:1600,125:1650,126:1700,127:1750,128:1800,129:1850,130:1900};
+var VEL = {L:120,M:130,N:140,P:150,Q:160,R:170,S:180,T:190,U:200,H:210,V:240,W:270,Y:300};
+
+/* ---------- Utilidades ---------- */
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function fmt(n){ if(n === '' || n == null || isNaN(Number(n))) return ''; return '$' + Number(n).toLocaleString('es-MX',{minimumFractionDigits:2, maximumFractionDigits:2}); }
+function lsGet(k, d){ try{ var v = localStorage.getItem(PFX + k); return v == null ? d : v; }catch(e){ return d; } }
+function lsSet(k, v){ try{ localStorage.setItem(PFX + k, v); }catch(e){} }
+function ssGet(k){ try{ return sessionStorage.getItem(PFX + k); }catch(e){ return null; } }
+function ssSet(k, v){ try{ sessionStorage.setItem(PFX + k, v); }catch(e){} }
+function toast(t){ var el = $('toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(toast._t); toast._t = setTimeout(function(){ el.style.display = 'none'; }, 2200); }
+function copiar(t){
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('📋 Copiado, ya puedes pegarlo en WhatsApp'); }); return; }
+  var ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('📋 Copiado'); }catch(e){} ta.remove();
+}
+
+/* Medida → clave normalizada ("205/55R16", "195R15C", "33X12.5R18") */
+function medKey(m){
+  var s = String(m || '').toUpperCase().replace(/LT|P(?=\d)/g, '').replace(/[^0-9XRC.]/g, '');
+  var r;
+  if((r = s.match(/^(\d{2})X(\d{1,2}(?:\.\d{1,2})?)R?(\d{2})$/))) return r[1] + 'X' + parseFloat(r[2]) + 'R' + r[3];
+  if((r = s.match(/^(\d{3})(\d{2})R?(\d{2})(C?)$/))) return r[1] + '/' + r[2] + 'R' + r[3] + r[4];
+  if((r = s.match(/^(\d{3})R?(\d{2})(C?)$/))) return r[1] + 'R' + r[2] + r[3];
+  return '';
+}
+function medPartes(k){
+  var r;
+  if((r = k.match(/^(\d{3})\/(\d{2})R(\d{2})(C?)$/))) return {tipo:'met', ancho:+r[1], perfil:+r[2], rin:+r[3], c:!!r[4], diam: +r[3]*25.4 + 2*(+r[1])*(+r[2])/100};
+  if((r = k.match(/^(\d{3})R(\d{2})(C?)$/))) return {tipo:'met', ancho:+r[1], perfil:null, rin:+r[2], c:!!r[3], diam: +r[2]*25.4 + 2*(+r[1])*0.82};
+  if((r = k.match(/^(\d{2})X([\d.]+)R(\d{2})$/))) return {tipo:'flot', alto:+r[1], ancho:+r[2], rin:+r[3], diam: +r[1]*25.4};
+  return null;
+}
+function specs(r){
+  var d = ' ' + String(r.desc || '').toUpperCase() + ' ';
+  var o = {carga:null, carga2:null, vel:null, xl:/ XL /.test(d), lt:/ LT |\d{1,2}PR|\d{1,2}C |R\d{2}C /.test(d + ' ' + r.medida.toUpperCase() + ' '), rf:/RUN ?FLAT|RFT|ZP | SSR /.test(d), terreno:'calle'};
+  var m = d.match(/\s([1-9]\d{1,2})(?:\/([1-9]\d{1,2}))?([LMNPQRSTUHVWY])(?=\s)/);
+  if(m){ o.carga = +m[1]; o.carga2 = m[2] ? +m[2] : null; o.vel = m[3]; }
+  if(/M\/T| MT | MUD |MUD-| RT\/MT/.test(d)) o.terreno = 'lodo';
+  else if(/A\/T| AT | R\/T| RT | AT\d| TERRAIN| X\/T| XT /.test(d)) o.terreno = 'at';
+  else if(/H\/T| HT | HT\d|HIGHWAY|SUV/.test(d)) o.terreno = 'ht';
+  if(o.lt && o.terreno === 'calle') o.terreno = 'carga';
+  return o;
+}
+var TERRENO = {
+  calle:{t:'Ciudad y carretera', ic:'🏙️', arg:'Diseño de uso diario: cómoda y silenciosa para ciudad y carretera.'},
+  ht:{t:'Camioneta · carretera (H/T)', ic:'🛣️', arg:'Para camioneta/SUV en carretera: silenciosa y de mayor duración.'},
+  at:{t:'Todo terreno (A/T)', ic:'⛰️', arg:'Sirve para carretera y terracería: buen equilibrio para quien sale a rancho o brecha.'},
+  lodo:{t:'Lodo / campo (M/T)', ic:'🟫', arg:'Taco agresivo para lodo, piedra y campo. Ojo: hace más ruido en carretera.'},
+  carga:{t:'Carga / trabajo', ic:'📦', arg:'Construcción reforzada para carga y trabajo pesado.'}
+};
+
+/* Precios: misma lógica simplificada de la app (PCR) */
+function precios(r){
+  var out = [], has = function(v){ return v !== undefined && v !== '' && v !== null; };
+  var mismo = has(r.p1) && r.p1 === r.p2 && r.p2 === r.p4;
+  var sinSets = has(r.p1) && !has(r.p2) && !has(r.p4);
+  if(r.catalogo === true){
+    if(has(r.buenfin)) { out.push(['Precio de lista', r.lista, 'tach']); out.push(['Precio promoción', r.buenfin, 'promo main']); }
+    else if(has(r.verano)) { out.push(['Precio de lista', r.lista, 'tach']); out.push(['Promoción Días Michelin', r.verano, 'promo main']); }
+    else out.push(['Precio de lista', r.lista, 'main']);
+  } else if(has(r.buenfin)){
+    if(mismo || sinSets) out.push(['Precio promoción', r.buenfin, 'promo main']);
+    else { out.push(['Precio por 1 pieza', r.p1, '']); out.push(['Precio promoción', r.buenfin, 'promo main']); }
+  } else if(has(r.promo4x4)){
+    out.push(['Precio por 1 pieza', r.p1, '']); out.push(['Promoción 4x4 Days', r.promo4x4, 'promo main']);
+  } else if(mismo || sinSets){
+    out.push(['Precio por pieza', r.p1, 'main']);
+  } else {
+    out.push(['Precio por 1 pieza', r.p1, 'main']);
+    if(has(r.p2)) out.push([has(r.promox2) ? 'Promoción c/u en 2' : 'c/u comprando 2', has(r.promox2) ? r.promox2 : r.p2, has(r.promox2) ? 'promo' : '']);
+    if(has(r.p4)) out.push([has(r.promox4) ? 'Promoción c/u en 4' : 'c/u comprando 4', has(r.promox4) ? r.promox4 : r.p4, has(r.promox4) ? 'promo' : '']);
+  }
+  if(r.msi === 'Promoción') out.push(['6 meses sin intereses', 'PROMOCIÓN', 'promo']);
+  else if(has(r.msi)) out.push(['6 meses sin intereses', r.msi, '']);
+  if(has(r.remate)) out.push(['Remate', r.remate, 'promo']);
+  return out;
+}
+function precioOrden(r){ var p = precios(r); for(var i = 0; i < p.length; i++) if(p[i][2].indexOf('main') >= 0 && !isNaN(+p[i][1])) return +p[i][1]; return +r.p1 || +r.lista || 999999; }
+
+/* ---------- Carga de datos desde la app ---------- */
+function extraerArreglo(html, nombre){
+  var i = html.indexOf('var ' + nombre + ' = ');
+  if(i < 0) return [];
+  var a = html.indexOf('[', i), j = html.indexOf('];', a);
+  try{ return JSON.parse(html.slice(a, j + 1)); }catch(e){ console.warn('No se pudo leer', nombre, e); return []; }
+}
+function extraerUsuarios(html){
+  var i = html.indexOf('var USERS = {');
+  if(i < 0) return null;
+  var a = html.indexOf('{', i), j = html.indexOf('\n};', a);
+  try{ return (new Function('return ' + html.slice(a, j + 2)))(); }catch(e){ return null; }
+}
+function cargar(){
+  fetch(APP_URL + '?k=' + Date.now(), {cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }).then(function(html){
+    DB = extraerArreglo(html, 'datos').filter(function(r){ return r.tipo === 'PCR'; });
+    CAT = extraerArreglo(html, 'catalogoDatos').filter(function(r){ return r.tipo === 'PCR'; });
+    var m = html.match(/Lista (\d{2}\/\d{2}\/\d{4})/); LISTA = m ? m[1] : '';
+    USERS = extraerUsuarios(html);
+    DB.forEach(function(r){ r._k = medKey(r.medida); r._s = specs(r); r._n = nivel(r.marca); });
+    CAT.forEach(function(r){ r._k = medKey(r.medida); r._s = specs(r); r._n = nivel(r.marca); });
+    revisarSesion();
+  }).catch(function(e){
+    $('main').innerHTML = '<div class="note warn">No se pudo cargar el inventario de la app (' + esc(e.message) + '). Revisa tu conexión y recarga.</div>';
+  });
+}
+function revisarSesion(){
+  try{ if(ssGet('utl_auth') === '1') user = JSON.parse(ssGet('utl_user') || 'null'); }catch(e){ user = null; }
+  if(user) arrancar(); else pantallaLogin();
+}
+function pantallaLogin(){
+  $('main').innerHTML = '<div class="login"><h1>🔐 Entrar</h1><p class="sub">Usa la misma clave de la app de precios.</p>' +
+    '<input id="lgIn" type="password" placeholder="Tu clave" autocomplete="off" onkeydown="if(event.key===\'Enter\')entrar()">' +
+    '<div class="err" id="lgErr"></div><button class="btn" style="width:100%" onclick="entrar()">Entrar</button></div>';
+  setTimeout(function(){ var i = $('lgIn'); if(i) i.focus(); }, 50);
+}
+function entrar(){
+  var v = $('lgIn').value.trim(), u = USERS && USERS[v];
+  if(!u){ $('lgErr').textContent = 'Clave incorrecta.'; return; }
+  user = u; ssSet('utl_auth', '1'); ssSet('utl_user', JSON.stringify(u));
+  arrancar();
+}
+function arrancar(){
+  $('hdrMeta').innerHTML = esc(user.nombre) + '<br>Lista ' + esc(LISTA) + ' · ' + DB.filter(function(r){ return r.disp > 0; }).length + ' llantas con disponible';
+  pintarCarrito();
+  irInicio();
+}
+
+/* ---------- Pantallas ---------- */
+function irInicio(){
+  if(!user) return;
+  estado = {};
+  window.scrollTo(0, 0);
+  $('main').innerHTML =
+    '<h1>¿Qué busca el cliente?</h1><p class="sub">Elige cómo empezar. El asistente te va guiando hasta cerrar la venta.</p>' +
+    '<div class="big3">' +
+      '<button class="bigbtn" onclick="irVehiculo()"><div class="ic">🚗</div><b>Buscar por vehículo</b><small>El cliente no sabe la medida: elige marca, modelo y versión.</small></button>' +
+      '<button class="bigbtn" onclick="irMedida()"><div class="ic">📏</div><b>Tengo la medida</b><small>La leíste en la llanta o en la puerta (ej. 205/55 R16).</small></button>' +
+      '<button class="bigbtn" onclick="irLeer()"><div class="ic">📖</div><b>¿Cómo se lee una llanta?</b><small>Aprende qué significa cada número para explicárselo al cliente.</small></button>' +
+    '</div>' +
+    '<h2>🗣️ Guion rápido de venta</h2><div class="steps">' +
+      '<div class="step"><i>1</i>Saluda y pregunta: <b>¿qué vehículo tiene?</b></div>' +
+      '<div class="step"><i>2</i>Confirma la medida en <b>la placa de la puerta del conductor</b> o en la llanta actual.</div>' +
+      '<div class="step"><i>3</i>Pregunta el uso: <b>ciudad, carretera, terracería o lodo</b>.</div>' +
+      '<div class="step"><i>4</i>Ofrece <b>3 opciones</b>: económica, intermedia y premium.</div>' +
+      '<div class="step"><i>5</i>Cierra: menciona el <b>precio por juego de 4</b> y los <b>6 MSI</b> si aplica.</div>' +
+    '</div>';
+}
+
+function irVehiculo(marca, idx){
+  window.scrollTo(0, 0);
+  var h = '<div class="crumbs"><button onclick="irInicio()">Inicio</button>›<button onclick="irVehiculo()">Vehículo</button>' + (marca ? '›<span>' + esc(marca) + '</span>' : '') + '</div>';
+  if(!marca){
+    var marcas = []; VEHICULOS.forEach(function(v){ if(marcas.indexOf(v[0]) < 0) marcas.push(v[0]); });
+    h += '<h1>🚗 ¿De qué marca es el vehículo?</h1><div class="grid-btn">' + marcas.map(function(m){ return '<button class="opt" onclick="irVehiculo(\'' + esc(m) + '\')">' + esc(m) + '</button>'; }).join('') + '</div>';
+  } else if(idx === undefined){
+    h += '<h1>🚗 ' + esc(marca) + ': ¿qué modelo?</h1><div class="grid-btn">' + VEHICULOS.map(function(v, i){ return v[0] === marca ? '<button class="opt" onclick="irVehiculo(\'' + esc(marca) + '\',' + i + ')">' + esc(v[1]) + '<small>' + esc(v[2]) + '</small></button>' : ''; }).join('') + '</div>';
+  } else {
+    var v = VEHICULOS[idx];
+    h += '<h1>🚗 ' + esc(v[0] + ' ' + v[1]) + ' <span style="color:var(--mut);font-size:18px">' + esc(v[2]) + '</span></h1><p class="sub">¿Qué versión o tamaño de rin trae?</p><div class="grid-btn">' +
+      v[3].map(function(x){ var n = DB.filter(function(r){ return r._k === medKey(x[1]) && r.disp > 0; }).length;
+        return '<button class="opt" onclick="verMedida(\'' + x[1] + '\',\'' + esc(v[0] + ' ' + v[1] + ' ' + v[2]) + '\')">' + esc(x[0]) + '<small>' + x[1] + ' · ' + (n ? n + ' opciones disponibles' : 'sin disponible') + '</small></button>'; }).join('') + '</div>';
+  }
+  h += '<div class="note warn">⚠️ Medida de equipo original de referencia. <b>Siempre confírmala</b> en la placa del poste de la puerta del conductor o en la llanta que trae el vehículo; el cliente pudo haber cambiado de rin.</div>' +
+       '<div class="note">¿No aparece el vehículo? Pide al cliente que te muestre la llanta actual y usa <button class="btn sec sm" onclick="irMedida()">📏 Tengo la medida</button></div>';
+  $('main').innerHTML = h;
+}
+
+function irMedida(){
+  window.scrollTo(0, 0);
+  var anchos = {}, perfiles = {}, rines = {};
+  DB.forEach(function(r){ var p = medPartes(r._k); if(p && p.tipo === 'met'){ anchos[p.ancho] = 1; if(p.perfil) perfiles[p.perfil] = 1; rines[p.rin] = 1; } });
+  function op(o){ return Object.keys(o).map(Number).sort(function(a, b){ return a - b; }).map(function(x){ return '<option>' + x + '</option>'; }).join(''); }
+  $('main').innerHTML = '<div class="crumbs"><button onclick="irInicio()">Inicio</button>›<span>Medida</span></div>' +
+    '<h1>📏 Escribe la medida</h1><p class="sub">Puedes escribirla como venga: <b>205/55R16</b>, <b>205 55 16</b> o <b>2055516</b>.</p>' +
+    '<div class="medbox"><div class="f wide"><label>Medida</label><input id="medIn" inputmode="text" placeholder="205/55 R16" onkeydown="if(event.key===\'Enter\')buscarTexto()"></div><button class="btn" onclick="buscarTexto()">Buscar</button></div>' +
+    '<p class="sub" style="margin-top:16px">O elígela por partes:</p>' +
+    '<div class="medbox"><div class="f"><label>Ancho</label><select id="sA"><option value="">—</option>' + op(anchos) + '</select></div>' +
+    '<div class="f"><label>Perfil</label><select id="sP"><option value="">—</option>' + op(perfiles) + '</select></div>' +
+    '<div class="f"><label>Rin</label><select id="sR"><option value="">—</option>' + op(rines) + '</select></div>' +
+    '<button class="btn" onclick="buscarPartes()">Buscar</button></div><div class="err" id="medErr" style="margin-top:8px"></div>';
+  setTimeout(function(){ var i = $('medIn'); if(i) i.focus(); }, 50);
+}
+function buscarTexto(){ var k = medKey($('medIn').value); if(!k){ $('medErr').textContent = 'No reconozco esa medida. Ejemplo: 205/55R16'; return; } verMedida(k); }
+function buscarPartes(){ var a = $('sA').value, p = $('sP').value, r = $('sR').value; if(!a || !p || !r){ $('medErr').textContent = 'Elige ancho, perfil y rin.'; return; } verMedida(a + '/' + p + 'R' + r); }
+
+/* ---------- Explicación de la medida ---------- */
+function decodeHtml(k, ej){
+  var p = medPartes(k); if(!p) return '';
+  var s = ej ? ej._s : null, h = '<div class="decode"><div class="args-t">Qué significa esta medida (explícaselo así al cliente)</div><div class="dec-code" style="margin-top:8px">';
+  var it = [];
+  if(p.tipo === 'met'){
+    h += '<span class="c1">' + p.ancho + '</span>' + (p.perfil ? '/<span class="c2">' + p.perfil + '</span>' : '') + ' <span class="c3">R</span><span class="c4">' + p.rin + '</span>' + (p.c ? '<span class="c6">C</span>' : '');
+    it.push(['c1', p.ancho + ' mm', 'Ancho de la llanta (de costado a costado).']);
+    if(p.perfil) it.push(['c2', 'Perfil ' + p.perfil, 'La altura del costado es el ' + p.perfil + '% del ancho ≈ ' + Math.round(p.ancho * p.perfil / 100) + ' mm. Número bajo = más deportiva; alto = más cómoda.']);
+    it.push(['c3', 'R = Radial', 'Tipo de construcción. Prácticamente todas las de auto son radiales.']);
+    it.push(['c4', 'Rin ' + p.rin + '"', 'Diámetro del rin en pulgadas. Debe coincidir exacto con el rin del vehículo.']);
+    if(p.c) it.push(['c6', 'C = Comercial', 'Para camioneta de carga o van: aguanta más peso.']);
+  } else {
+    h += '<span class="c1">' + p.alto + '</span>X<span class="c2">' + p.ancho + '</span> <span class="c3">R</span><span class="c4">' + p.rin + '</span>';
+    it.push(['c1', p.alto + '" de alto', 'Medida en pulgadas (típica de camioneta / 4x4). Altura total ≈ ' + Math.round(p.alto * 25.4) + ' mm.']);
+    it.push(['c2', p.ancho + '" de ancho', 'Ancho de la llanta en pulgadas.']);
+    it.push(['c3', 'R = Radial', 'Tipo de construcción.']);
+    it.push(['c4', 'Rin ' + p.rin + '"', 'Diámetro del rin en pulgadas.']);
+  }
+  if(s && s.carga){
+    h += ' <span class="c5">' + s.carga + (s.carga2 ? '/' + s.carga2 : '') + s.vel + '</span>';
+    it.push(['c5', 'Carga ' + s.carga + ' · Velocidad ' + s.vel, 'Cada llanta aguanta hasta <strong>' + (CARGA[s.carga] || '¿?') + ' kg</strong> y está hecha para máximo <strong>' + (VEL[s.vel] || '¿?') + ' km/h</strong>. (Ejemplo de la primera opción; cada modelo puede variar.)']);
+  }
+  h += '</div><div class="dec-list">' + it.map(function(x){ return '<div class="dec-item"><b class="' + x[0] + '" style="background:none">' + x[1] + '</b>' + x[2] + '</div>'; }).join('') + '</div>';
+  h += '<div style="margin-top:10px;font-size:13px;color:var(--mut)">Diámetro total aproximado: ' + Math.round(p.diam) + ' mm</div></div>';
+  return h;
+}
+
+/* ---------- Resultados ---------- */
+function verMedida(k, vehiculo){
+  window.scrollTo(0, 0);
+  estado = {k:k, veh:vehiculo || '', uso:'todos', abiertos:{}, qty:{}};
+  pintarResultados();
+}
+function pintarResultados(){
+  var k = estado.k;
+  var todos = DB.filter(function(r){ return r._k === k; });
+  var disp = todos.filter(function(r){ return r.disp > 0 || r.exist > 0; });
+  var usos = {}; disp.forEach(function(r){ usos[r._s.terreno] = (usos[r._s.terreno] || 0) + 1; });
+  var lista = disp.filter(function(r){ return estado.uso === 'todos' || r._s.terreno === estado.uso; });
+  lista.sort(function(a, b){ return (b.disp > 0) - (a.disp > 0) || precioOrden(a) - precioOrden(b); });
+  var h = '<div class="crumbs"><button onclick="irInicio()">Inicio</button>›' + (estado.veh ? '<button onclick="irVehiculo()">Vehículo</button>›<span>' + esc(estado.veh) + '</span>›' : '<button onclick="irMedida()">Medida</button>›') + '<span>' + esc(k) + '</span></div>';
+  h += '<h1>🛞 ' + esc(k) + (estado.veh ? ' <span style="color:var(--mut);font-size:17px">· ' + esc(estado.veh) + '</span>' : '') + '</h1>';
+  h += decodeHtml(k, lista[0] || disp[0]);
+  if(!disp.length){
+    h += '<div class="note warn">No tenemos esta medida en inventario.</div>';
+  } else {
+    h += '<div class="args-t">¿Cómo usa el cliente el vehículo?</div><div class="chips">' +
+      '<button class="chip' + (estado.uso === 'todos' ? ' on' : '') + '" onclick="filtroUso(\'todos\')">Todas (' + disp.length + ')</button>' +
+      Object.keys(TERRENO).filter(function(t){ return usos[t]; }).map(function(t){ return '<button class="chip' + (estado.uso === t ? ' on' : '') + '" onclick="filtroUso(\'' + t + '\')">' + TERRENO[t].ic + ' ' + TERRENO[t].t + ' (' + usos[t] + ')</button>'; }).join('') + '</div>';
+    h += '<div class="tiers">' + ['eco', 'mid', 'prem'].map(function(n){
+      var arr = lista.filter(function(r){ return r._n === n; });
+      var abierto = estado.abiertos[n], ver = abierto ? arr : arr.slice(0, 1);
+      var t = '<div class="tier t-' + n + '"><div class="tier-h">' + NIVEL_INFO[n].t + '<small>' + NIVEL_INFO[n].s + ' · ' + arr.length + '</small></div>';
+      if(!arr.length) t += '<div class="empty">Sin opciones en este nivel para esta medida.</div>';
+      t += ver.map(tarjeta).join('');
+      if(arr.length > 1) t += '<button class="more" onclick="toggleNivel(\'' + n + '\')">' + (abierto ? '▲ Ver menos' : '▼ Ver las ' + arr.length + ' opciones') + '</button>';
+      return t + '</div>';
+    }).join('') + '</div>';
+  }
+  /* Sobre pedido (catálogo) */
+  var cat = CAT.filter(function(r){ return r._k === k; });
+  if(cat.length){
+    h += '<h2>📘 También se puede pedir (sobre pedido)</h2><p class="sub">No hay en almacén; se piden al proveedor. Confirma con tu encargado el tiempo de entrega antes de prometer fecha.</p><div class="tiers"><div class="tier t-prem"><div class="tier-h">Sobre pedido<small>' + cat.length + '</small></div>' + cat.slice(0, estado.abiertos.cat ? 99 : 2).map(tarjeta).join('') +
+      (cat.length > 2 ? '<button class="more" onclick="toggleNivel(\'cat\')">' + (estado.abiertos.cat ? '▲ Ver menos' : '▼ Ver las ' + cat.length) + '</button>' : '') + '</div></div>';
+  }
+  /* Medidas alternativas */
+  if(disp.filter(function(r){ return r.disp > 0; }).length < 2){
+    var p = medPartes(k), alts = {};
+    if(p) DB.forEach(function(r){ if(r._k === k || r.disp <= 0) return; var q = medPartes(r._k); if(!q || q.rin !== p.rin) return;
+      if(Math.abs(q.diam - p.diam) / p.diam <= 0.03 && (p.tipo !== 'met' || q.tipo !== 'met' || Math.abs(q.ancho - p.ancho) <= 20)) alts[r._k] = (alts[r._k] || 0) + 1; });
+    var ak = Object.keys(alts);
+    if(ak.length) h += '<h2>🔁 Medidas parecidas con disponible</h2><div class="note warn">Son medidas con diámetro similar (±3%) y el mismo rin. <b>No las ofrezcas sin autorización de tu encargado</b>: cambiar de medida puede afectar velocímetro, frenos o espacio en salpicadera.</div><div class="grid-btn">' +
+      ak.map(function(x){ return '<button class="opt" onclick="verMedida(\'' + x + '\')">' + x + '<small>' + alts[x] + ' disponibles</small></button>'; }).join('') + '</div>';
+  }
+  $('main').innerHTML = h;
+}
+function filtroUso(u){ estado.uso = u; estado.abiertos = {}; pintarResultados(); }
+function toggleNivel(n){ estado.abiertos[n] = !estado.abiertos[n]; pintarResultados(); }
+
+function tarjeta(r){
+  var s = r._s, id = r.clave, q = estado.qty[id] || 4, tags = [];
+  if(r.catalogo) tags.push('<span class="tag blue">📘 Sobre pedido</span>');
+  else if(r.disp > 0) tags.push('<span class="tag ok">✅ ' + r.disp + ' disponibles</span>');
+  else tags.push('<span class="tag warn">⚠️ ' + r.exist + ' por verificar con almacén</span>');
+  tags.push('<span class="tag">' + TERRENO[s.terreno].ic + ' ' + TERRENO[s.terreno].t + '</span>');
+  if(s.carga) tags.push('<span class="tag">⚖️ ' + (CARGA[s.carga] || '?') + ' kg c/u</span>');
+  if(s.vel) tags.push('<span class="tag">🏎️ hasta ' + (VEL[s.vel] || '?') + ' km/h</span>');
+  if(s.xl) tags.push('<span class="tag">💪 Reforzada XL</span>');
+  if(s.rf) tags.push('<span class="tag">🛡️ Run Flat</span>');
+  var args = NIVEL_INFO[r._n].args.slice(0, 2).concat([TERRENO[s.terreno].arg]);
+  if(s.xl) args.push('Reforzada (XL): soporta más peso que una normal de la misma medida.');
+  if(s.rf) args.push('Run Flat: puede seguir rodando una distancia corta aun ponchada.');
+  var pr = precios(r);
+  var alm = r.alm ? Object.keys(r.alm).map(function(a){ return a + ': ' + r.alm[a]; }).join(' · ') : '';
+  return '<div class="prod"><div class="p-name">' + esc(r.marca) + ' ' + esc(r.modelo) + '<small>' + esc(r.desc) + '</small></div>' +
+    '<div class="tags">' + tags.join('') + '</div>' +
+    '<div class="prices">' + pr.map(function(x){ return '<div class="pr ' + x[2] + '"><span>' + x[0] + '</span><b' + (x[2].indexOf('tach') >= 0 ? ' style="text-decoration:line-through;color:var(--mut)"' : '') + '>' + (isNaN(+x[1]) ? esc(x[1]) : fmt(x[1])) + '</b></div>'; }).join('') + '</div>' +
+    '<div class="args-t">Qué decirle al cliente</div><ul class="args">' + args.map(function(a){ return '<li>' + a + '</li>'; }).join('') + '</ul>' +
+    (alm ? '<div class="alm">📍 ' + esc(alm) + '</div>' : '') +
+    '<div class="p-act"><div class="qty"><button onclick="cambiaQty(\'' + esc(id) + '\',-1)">−</button><span>' + q + '</span><button onclick="cambiaQty(\'' + esc(id) + '\',1)">+</button></div>' +
+    '<button class="btn sm" onclick="agregar(\'' + esc(id) + '\')">🛒 Agregar al pedido</button>' +
+    '<button class="btn sec sm" onclick="copiarCliente(\'' + esc(id) + '\')">📋 Copiar para cliente</button></div></div>';
+}
+function buscar(id){ for(var i = 0; i < DB.length; i++) if(DB[i].clave === id) return DB[i]; for(i = 0; i < CAT.length; i++) if(CAT[i].clave === id) return CAT[i]; return null; }
+function cambiaQty(id, d){ estado.qty[id] = Math.max(1, Math.min(20, (estado.qty[id] || 4) + d)); var y = window.scrollY; pintarResultados(); window.scrollTo(0, y); }
+
+/* ---------- Pedido compartido con la app ---------- */
+function leerCarrito(){ try{ return JSON.parse(lsGet('utl_cart', '[]')) || []; }catch(e){ return []; } }
+function agregar(id){
+  var r = buscar(id); if(!r) return;
+  var c = leerCarrito();
+  c.push({clave:r.clave, medida:r.medida, marca:r.marca, modelo:r.modelo, desc:r.desc, tipo:r.tipo, cantidad:estado.qty[id] || 4});
+  lsSet('utl_cart', JSON.stringify(c));
+  pintarCarrito(); toast('🛒 Agregado al pedido de la app');
+}
+function pintarCarrito(){
+  var c = leerCarrito(), bar = $('cartbar');
+  if(!c.length){ bar.style.display = 'none'; return; }
+  var pz = c.reduce(function(a, x){ return a + (+x.cantidad || 0); }, 0);
+  $('cartTxt').innerHTML = '🛒 Pedido: <b>' + c.length + '</b> producto(s) · ' + pz + ' pzas';
+  bar.style.display = 'block';
+}
+function verPedidoRapido(){
+  var c = leerCarrito();
+  alertBox(c.map(function(x){ return x.cantidad + ' × ' + x.medida + ' ' + x.marca + ' ' + x.modelo; }).join('\n'));
+}
+function alertBox(t){
+  var d = document.createElement('div');
+  d.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:60;display:flex;align-items:center;justify-content:center;padding:16px';
+  d.innerHTML = '<div style="background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;max-width:520px;width:100%"><h2 style="margin-top:0">🛒 Pedido</h2><pre style="white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.5">' + esc(t) + '</pre><p class="sub">Para cambiar cantidades o quitar productos, ciérralo en la app.</p><button class="btn" onclick="this.closest(\'div[style]\').parentNode.remove()">Cerrar</button></div>';
+  d.onclick = function(e){ if(e.target === d) d.remove(); };
+  document.body.appendChild(d);
+}
+function irApp(){ location.href = APP_URL; }
+window.addEventListener('focus', pintarCarrito);
+
+function copiarCliente(id){
+  var r = buscar(id); if(!r) return;
+  var s = r._s, L = '━━━━━━━━━━━━━━━━━━';
+  var t = '🛞 *' + r.medida + '* — *' + r.marca + ' ' + r.modelo + '*\n' + L + '\n';
+  t += TERRENO[s.terreno].ic + ' ' + TERRENO[s.terreno].t + '\n';
+  if(s.carga) t += '⚖️ Soporta hasta ' + (CARGA[s.carga] || '?') + ' kg por llanta\n';
+  if(s.vel) t += '🏎️ Velocidad máxima ' + (VEL[s.vel] || '?') + ' km/h\n';
+  if(s.xl) t += '💪 Reforzada (XL)\n';
+  t += '\n' + precios(r).filter(function(x){ return x[2].indexOf('tach') < 0; }).map(function(x){ return '💵 ' + x[0] + ': ' + (isNaN(+x[1]) ? x[1] : fmt(x[1])); }).join('\n') + '\n';
+  t += r.catalogo ? '\n📘 Sobre pedido, sujeto a tiempo de entrega del proveedor\n' : (r.disp > 0 ? '\n✅ Disponible para entrega inmediata\n' : '\n⚠️ Sujeto a confirmación de existencia\n');
+  t += L + '\n⚠️ Precios sujetos a cambio sin previo aviso y a disponibilidad\n🏪 Urbiola Llantas y Servicios';
+  copiar(t);
+}
+
+/* ---------- Cómo se lee una llanta ---------- */
+function irLeer(){
+  window.scrollTo(0, 0);
+  var ej = DB.filter(function(r){ return r._k === '205/55R16' && r._s.carga; })[0];
+  $('main').innerHTML = '<div class="crumbs"><button onclick="irInicio()">Inicio</button>›<span>Cómo se lee</span></div><h1>📖 Cómo se lee una llanta</h1>' +
+    '<div class="sidewall"><div class="code"><span class="c1">205</span>/<span class="c2">55</span> <span class="c3">R</span><span class="c4">16</span> <span class="c5">91V</span></div><div style="color:var(--mut);margin-top:6px">Así viene escrito en el costado de la llanta</div></div>' +
+    '<div class="decode"><div class="dec-list">' +
+      '<div class="dec-item"><b class="c1" style="background:none">205 · Ancho</b>Milímetros de ancho de la llanta.</div>' +
+      '<div class="dec-item"><b class="c2" style="background:none">55 · Perfil</b>Altura del costado = 55% del ancho (≈113 mm). Bajo = deportiva, alto = cómoda.</div>' +
+      '<div class="dec-item"><b class="c3" style="background:none">R · Radial</b>Tipo de construcción.</div>' +
+      '<div class="dec-item"><b class="c4" style="background:none">16 · Rin</b>Pulgadas del rin. Debe ser igual al del vehículo.</div>' +
+      '<div class="dec-item"><b class="c5" style="background:none">91 · Índice de carga</b>Peso máximo por llanta: 91 = 615 kg.</div>' +
+      '<div class="dec-item"><b class="c5" style="background:none">V · Velocidad</b>Velocidad máxima: V = 240 km/h.</div>' +
+    '</div></div>' +
+    '<h2>Otras marcas que verás</h2><div class="dec-list">' +
+      '<div class="dec-item"><b>XL</b>Reforzada: aguanta más peso que la normal.</div>' +
+      '<div class="dec-item"><b>LT o C</b>Para camioneta de carga o trabajo.</div>' +
+      '<div class="dec-item"><b>H/T · A/T · M/T</b>Carretera · Todo terreno · Lodo.</div>' +
+      '<div class="dec-item"><b>Run Flat (RFT, ZP, SSR)</b>Puede rodar ponchada una distancia corta.</div>' +
+      '<div class="dec-item"><b>DOT … 2324</b>Fecha de fabricación: semana 23 del año 2024.</div>' +
+      '<div class="dec-item"><b>33X12.50 R18</b>Medida en pulgadas: 33" de alto, 12.5" de ancho, rin 18.</div>' +
+    '</div>' +
+    '<h2>Tablas rápidas</h2><div class="dec-list"><div class="dec-item"><b>Velocidad</b>' + Object.keys(VEL).map(function(k){ return k + ' = ' + VEL[k] + ' km/h'; }).join(' · ') + '</div>' +
+    '<div class="dec-item"><b>Carga más común</b>' + [82, 84, 86, 88, 91, 94, 98, 102, 106, 110, 116, 121].map(function(k){ return k + ' = ' + CARGA[k] + ' kg'; }).join(' · ') + '</div></div>' +
+    '<div class="note">📍 <b>¿Dónde encuentro la medida?</b> En el costado de la llanta, en la placa pegada en el poste de la puerta del conductor, o en el manual del vehículo.</div>' +
+    (ej ? '<button class="btn" onclick="verMedida(\'205/55R16\')">Ver llantas 205/55 R16 que tenemos →</button>' : '');
+}
+
+$('verTxt').textContent = 'Versión ' + APP_VERSION;
+cargar();
+</script>
+</body>
+</html>
