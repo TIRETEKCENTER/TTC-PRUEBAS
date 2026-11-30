@@ -118,8 +118,9 @@ h2{font-size:20px;margin:22px 0 10px}
 <main id="main"><div class="loading">Cargando inventario…</div></main>
 <div class="cartbar" id="cartbar"><div class="in">
   <div class="txt" id="cartTxt"></div>
-  <button class="btn sec sm" onclick="verPedidoRapido()">Ver</button>
-  <button class="btn blue" onclick="irApp()">➡️ Cerrar la venta en la app</button>
+  <button class="btn sec sm" onclick="verPedidoRapido()">✏️ Ver / editar</button>
+  <button class="btn sec sm" onclick="nuevoCliente()">🧹 Nuevo cliente</button>
+  <button class="btn blue" onclick="cerrarVenta()">➡️ Cerrar la venta</button>
 </div></div>
 <div class="toast" id="toast"></div>
 
@@ -162,8 +163,11 @@ var VEHICULOS = [
   ['Suzuki','Swift','2018–2023',[['Rin 15','175/65R15'],['Rin 16','185/55R16']]]
 ];
 
-var APP_VERSION = '28/11/2026 11:52';
+var APP_VERSION = '30/11/2026 10:38';
 var PFX = 'pruebas_';                       // en producción: ''
+/* Claves de kiosko: entran una vez al día y SOLO consultan. La venta se cierra con la clave
+   personal del vendedor. (En producción se cambia por la clave real del kiosko.) */
+var KIOSKO_CLAVES = {'Pruebas.Kiosko': 'Kiosko (pruebas)'};
 var APP_URL = '../consulta-precios-llantas.html';
 var DB = [], CAT = [], LISTA = '', USERS = null, user = null;
 var estado = {};
@@ -289,27 +293,50 @@ function cargar(){
     $('main').innerHTML = '<div class="note warn">No se pudo cargar el inventario de la app (' + esc(e.message) + '). Revisa tu conexión y recarga.</div>';
   });
 }
+function hoy(){ var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
 function revisarSesion(){
-  try{ if(ssGet('utl_auth') === '1') user = JSON.parse(ssGet('utl_user') || 'null'); }catch(e){ user = null; }
+  /* Si se regresó de la app después de cerrar una venta, se cierra la sesión del vendedor en
+     esta pestaña: el siguiente cliente no queda a nombre del vendedor anterior. */
+  var h = null; try{ h = JSON.parse(ssGet('kiosko_handoff') || 'null'); }catch(e){}
+  if(h){
+    try{ sessionStorage.removeItem(PFX + 'utl_auth'); sessionStorage.removeItem(PFX + 'utl_user'); sessionStorage.removeItem(PFX + 'kiosko_handoff'); }catch(e){}
+    var pend = leerJSON('utl_cart');
+    if(pend.length) ventaPendiente = {vendedor:h.vendedor, items:pend};
+  }
+  try{ var k = JSON.parse(lsGet('kiosko_sesion', 'null')); if(k && k.fecha === hoy()) user = k; }catch(e){ user = null; }
   if(user) arrancar(); else pantallaLogin();
 }
+var ventaPendiente = null;
 function pantallaLogin(){
-  $('main').innerHTML = '<div class="login"><h1>🔐 Entrar</h1><p class="sub">Usa la misma clave de la app de precios.</p>' +
-    '<input id="lgIn" type="password" placeholder="Tu clave" autocomplete="off" onkeydown="if(event.key===\'Enter\')entrar()">' +
+  $('main').innerHTML = '<div class="login"><h1>🔐 Abrir el asistente</h1><p class="sub">Clave del kiosko (se pide una vez al día) o tu clave personal de la app.</p>' +
+    '<input id="lgIn" type="password" placeholder="Clave" autocomplete="off" onkeydown="if(event.key===\'Enter\')entrar()">' +
     '<div class="err" id="lgErr"></div><button class="btn" style="width:100%" onclick="entrar()">Entrar</button></div>';
   setTimeout(function(){ var i = $('lgIn'); if(i) i.focus(); }, 50);
 }
+function vendedorPorClave(v){ var u = USERS && USERS[v]; return (u && u.rol !== 'rh') ? u : null; }
 function entrar(){
-  var v = $('lgIn').value.trim(), u = USERS && USERS[v];
+  var v = $('lgIn').value.trim(), u;
+  if(KIOSKO_CLAVES[v]) u = {nombre:KIOSKO_CLAVES[v], kiosko:true};
+  else if((u = vendedorPorClave(v))) u = {nombre:u.nombre, kiosko:false, user:u};
   if(!u){ $('lgErr').textContent = 'Clave incorrecta.'; return; }
-  user = u; ssSet('utl_auth', '1'); ssSet('utl_user', JSON.stringify(u));
+  u.fecha = hoy(); user = u; lsSet('kiosko_sesion', JSON.stringify(u));
   arrancar();
 }
+function salirKiosko(){ try{ localStorage.removeItem(PFX + 'kiosko_sesion'); }catch(e){} user = null; pantallaLogin(); $('hdrMeta').innerHTML = ''; $('cartbar').style.display = 'none'; }
 function arrancar(){
-  $('hdrMeta').innerHTML = esc(user.nombre) + '<br>Lista ' + esc(LISTA) + ' · ' + DB.filter(function(r){ return r.disp > 0; }).length + ' llantas con disponible';
+  $('hdrMeta').innerHTML = (user.kiosko ? '🖥️ ' : '👤 ') + esc(user.nombre) + ' · <a href="#" style="color:var(--blue)" onclick="salirKiosko();return false">salir</a><br>Lista ' + esc(LISTA) + ' · ' + DB.filter(function(r){ return r.disp > 0; }).length + ' llantas con disponible';
   pintarCarrito();
   irInicio();
+  if(ventaPendiente) avisoPendiente();
 }
+function avisoPendiente(){
+  var v = ventaPendiente;
+  modal('<h2 style="margin-top:0">⚠️ Venta sin terminar</h2><p>La venta de <b>' + esc(v.vendedor) + '</b> quedó sin generar vale en la app (' + v.items.length + ' producto(s)).</p>' +
+    '<p class="sub">Para que no se mezcle con el siguiente cliente, elige qué hacer:</p>' +
+    '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" onclick="retomarPendiente()">↩️ Retomarla</button><button class="btn sec" onclick="descartarPendiente()">🗑️ Descartarla</button></div>', true);
+}
+function retomarPendiente(){ guardarJSON('kiosko_cart', ventaPendiente.items); guardarJSON('utl_cart', []); ventaPendiente = null; cerrarModal(); pintarCarrito(); toast('Venta recuperada en el asistente'); }
+function descartarPendiente(){ guardarJSON('utl_cart', []); ventaPendiente = null; cerrarModal(); toast('Venta descartada'); }
 
 /* ---------- Pantallas ---------- */
 function irInicio(){
@@ -476,34 +503,79 @@ function tarjeta(r){
 function buscar(id){ for(var i = 0; i < DB.length; i++) if(DB[i].clave === id) return DB[i]; for(i = 0; i < CAT.length; i++) if(CAT[i].clave === id) return CAT[i]; return null; }
 function cambiaQty(id, d){ estado.qty[id] = Math.max(1, Math.min(20, (estado.qty[id] || 4) + d)); var y = window.scrollY; pintarResultados(); window.scrollTo(0, y); }
 
-/* ---------- Pedido compartido con la app ---------- */
-function leerCarrito(){ try{ return JSON.parse(lsGet('utl_cart', '[]')) || []; }catch(e){ return []; } }
+/* ---------- Venta en curso (propia del asistente, no se mezcla con la app) ---------- */
+function leerJSON(k){ try{ return JSON.parse(lsGet(k, '[]')) || []; }catch(e){ return []; } }
+function guardarJSON(k, v){ lsSet(k, JSON.stringify(v)); }
+function leerCarrito(){ return leerJSON('kiosko_cart'); }
 function agregar(id){
   var r = buscar(id); if(!r) return;
-  var c = leerCarrito();
-  c.push({clave:r.clave, medida:r.medida, marca:r.marca, modelo:r.modelo, desc:r.desc, tipo:r.tipo, cantidad:estado.qty[id] || 4});
-  lsSet('utl_cart', JSON.stringify(c));
-  pintarCarrito(); toast('🛒 Agregado al pedido de la app');
+  var c = leerCarrito(), q = estado.qty[id] || 4, ya = null;
+  c.forEach(function(x){ if(x.clave === r.clave) ya = x; });
+  if(ya) ya.cantidad = q;
+  else c.push({clave:r.clave, medida:r.medida, marca:r.marca, modelo:r.modelo, desc:r.desc, tipo:r.tipo, cantidad:q});
+  guardarJSON('kiosko_cart', c);
+  pintarCarrito(); toast(ya ? '🛒 Cantidad actualizada' : '🛒 Agregado a la venta');
 }
 function pintarCarrito(){
   var c = leerCarrito(), bar = $('cartbar');
-  if(!c.length){ bar.style.display = 'none'; return; }
+  if(!c.length || !user){ bar.style.display = 'none'; return; }
   var pz = c.reduce(function(a, x){ return a + (+x.cantidad || 0); }, 0);
-  $('cartTxt').innerHTML = '🛒 Pedido: <b>' + c.length + '</b> producto(s) · ' + pz + ' pzas';
+  $('cartTxt').innerHTML = '🛒 Venta en curso: <b>' + c.length + '</b> producto(s) · ' + pz + ' pzas';
   bar.style.display = 'block';
 }
-function verPedidoRapido(){
-  var c = leerCarrito();
-  alertBox(c.map(function(x){ return x.cantidad + ' × ' + x.medida + ' ' + x.marca + ' ' + x.modelo; }).join('\n'));
-}
-function alertBox(t){
-  var d = document.createElement('div');
-  d.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:60;display:flex;align-items:center;justify-content:center;padding:16px';
-  d.innerHTML = '<div style="background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;max-width:520px;width:100%"><h2 style="margin-top:0">🛒 Pedido</h2><pre style="white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.5">' + esc(t) + '</pre><p class="sub">Para cambiar cantidades o quitar productos, ciérralo en la app.</p><button class="btn" onclick="this.closest(\'div[style]\').parentNode.remove()">Cerrar</button></div>';
-  d.onclick = function(e){ if(e.target === d) d.remove(); };
+function modal(html, fijo){
+  cerrarModal();
+  var d = document.createElement('div'); d.id = 'modalK';
+  d.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:60;display:flex;align-items:center;justify-content:center;padding:16px';
+  d.innerHTML = '<div style="background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;max-width:560px;width:100%;max-height:90vh;overflow:auto">' + html + '</div>';
+  if(!fijo) d.onclick = function(e){ if(e.target === d) cerrarModal(); };
   document.body.appendChild(d);
 }
-function irApp(){ location.href = APP_URL; }
+function cerrarModal(){ var d = $('modalK'); if(d) d.remove(); }
+function listaVentaHtml(editable){
+  var c = leerCarrito();
+  return c.map(function(x, i){
+    return '<div style="display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)"><div style="flex:1"><b>' + esc(x.medida) + ' ' + esc(x.marca) + ' ' + esc(x.modelo) + '</b><div style="font-size:12px;color:var(--mut)">' + esc(x.desc) + '</div></div>' +
+      (editable ? '<div class="qty"><button onclick="qtyVenta(' + i + ',-1)">−</button><span>' + x.cantidad + '</span><button onclick="qtyVenta(' + i + ',1)">+</button></div><button class="btn sec sm" onclick="quitarVenta(' + i + ')">✖</button>' : '<b>' + x.cantidad + ' pzas</b>') + '</div>';
+  }).join('');
+}
+function verPedidoRapido(){
+  modal('<h2 style="margin-top:0">🛒 Venta en curso</h2>' + listaVentaHtml(true) +
+    '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button class="btn blue" onclick="cerrarVenta()">➡️ Cerrar la venta</button><button class="btn sec" onclick="cerrarModal()">Seguir buscando</button></div>');
+}
+function qtyVenta(i, d){ var c = leerCarrito(); if(!c[i]) return; c[i].cantidad = Math.max(1, Math.min(40, (+c[i].cantidad || 1) + d)); guardarJSON('kiosko_cart', c); pintarCarrito(); verPedidoRapido(); }
+function quitarVenta(i){ var c = leerCarrito(); c.splice(i, 1); guardarJSON('kiosko_cart', c); pintarCarrito(); if(c.length) verPedidoRapido(); else cerrarModal(); }
+function nuevoCliente(){
+  if(leerCarrito().length && !confirm('¿Borrar la venta en curso para atender a otro cliente?')) return;
+  guardarJSON('kiosko_cart', []); pintarCarrito(); irInicio(); toast('🧹 Listo para el siguiente cliente');
+}
+function cerrarVenta(){
+  if(!leerCarrito().length){ toast('Primero agrega llantas a la venta'); return; }
+  var quien = user.kiosko ? '<label style="font-size:14px;color:var(--mut)">¿Quién está vendiendo? Escribe <b>tu clave personal</b> de la app:</label>' +
+      '<input id="cvClave" type="password" autocomplete="off" style="width:100%;background:var(--bg);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:13px;font-size:18px;margin:8px 0;font-family:inherit" onkeydown="if(event.key===\'Enter\')confirmarVenta()">'
+    : '<p>Vendedor: <b>' + esc(user.nombre) + '</b></p>';
+  modal('<h2 style="margin-top:0">➡️ Cerrar la venta</h2>' + listaVentaHtml(false) + '<div style="margin-top:14px">' + quien + '</div><div class="err" id="cvErr"></div>' +
+    '<p class="sub" style="font-size:13px">Se abre la app con <b>solo estos productos</b> y a tu nombre para generar el vale. Al terminar, regresa al asistente.</p>' +
+    '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn blue" onclick="confirmarVenta()">Continuar en la app</button><button class="btn sec" onclick="cerrarModal()">Cancelar</button></div>');
+  setTimeout(function(){ var i = $('cvClave'); if(i) i.focus(); }, 50);
+}
+function confirmarVenta(){
+  var u;
+  if(user.kiosko){
+    u = vendedorPorClave(($('cvClave').value || '').trim());
+    if(!u){ $('cvErr').textContent = 'Clave incorrecta. Usa tu clave personal de la app.'; return; }
+  } else u = user.user;
+  /* Lo que hubiera en el pedido de la app en este equipo (de otra venta) se guarda aparte,
+     para que NO se mezcle con esta venta. */
+  var previo = leerJSON('utl_cart');
+  if(previo.length){ var resp = leerJSON('kiosko_respaldos'); resp.unshift({fecha:new Date().toLocaleString('es-MX'), vendedor:lsGet('utl_vendedor', ''), items:previo}); guardarJSON('kiosko_respaldos', resp.slice(0, 20)); }
+  guardarJSON('utl_cart', leerCarrito());
+  lsSet('utl_vendedor', u.nombre);
+  ssSet('utl_auth', '1'); ssSet('utl_user', JSON.stringify(u));
+  ssSet('kiosko_handoff', JSON.stringify({vendedor:u.nombre, ts:Date.now()}));
+  guardarJSON('kiosko_cart', []);
+  location.href = APP_URL + '?desde=kiosko';
+}
 window.addEventListener('focus', pintarCarrito);
 
 function copiarCliente(id){
