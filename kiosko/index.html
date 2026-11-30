@@ -163,7 +163,7 @@ var VEHICULOS = [
   ['Suzuki','Swift','2018–2023',[['Rin 15','175/65R15'],['Rin 16','185/55R16']]]
 ];
 
-var APP_VERSION = '30/11/2026 10:38';
+var APP_VERSION = '30/11/2026 10:55';
 var PFX = 'pruebas_';                       // en producción: ''
 /* Claves de kiosko: entran una vez al día y SOLO consultan. La venta se cierra con la clave
    personal del vendedor. (En producción se cambia por la clave real del kiosko.) */
@@ -281,7 +281,7 @@ function extraerUsuarios(html){
   try{ return (new Function('return ' + html.slice(a, j + 2)))(); }catch(e){ return null; }
 }
 function cargar(){
-  fetch(APP_URL + '?k=' + Date.now(), {cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }).then(function(html){
+  fetch(APP_URL + '?__ver=' + Date.now(), {cache:'no-store'})  /* __ver= : el sw.js de la app lo manda directo a la red (sin copia guardada) */.then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }).then(function(html){
     DB = extraerArreglo(html, 'datos').filter(function(r){ return r.tipo === 'PCR'; });
     CAT = extraerArreglo(html, 'catalogoDatos').filter(function(r){ return r.tipo === 'PCR'; });
     var m = html.match(/Lista (\d{2}\/\d{2}\/\d{4})/); LISTA = m ? m[1] : '';
@@ -313,9 +313,15 @@ function pantallaLogin(){
     '<div class="err" id="lgErr"></div><button class="btn" style="width:100%" onclick="entrar()">Entrar</button></div>';
   setTimeout(function(){ var i = $('lgIn'); if(i) i.focus(); }, 50);
 }
-function vendedorPorClave(v){ var u = USERS && USERS[v]; return (u && u.rol !== 'rh') ? u : null; }
+function vendedorPorClave(v){
+  if(!USERS) return null;
+  var u = USERS[v];
+  if(!u){ var lv = v.toLowerCase(); Object.keys(USERS).forEach(function(k){ if(k.toLowerCase() === lv) u = USERS[k]; }); }  /* tolera mayúsculas/minúsculas del teclado del celular */
+  return (u && u.rol !== 'rh') ? u : null;
+}
 function entrar(){
   var v = $('lgIn').value.trim(), u;
+  Object.keys(KIOSKO_CLAVES).forEach(function(k){ if(k.toLowerCase() === v.toLowerCase()) v = k; });
   if(KIOSKO_CLAVES[v]) u = {nombre:KIOSKO_CLAVES[v], kiosko:true};
   else if((u = vendedorPorClave(v))) u = {nombre:u.nombre, kiosko:false, user:u};
   if(!u){ $('lgErr').textContent = 'Clave incorrecta.'; return; }
