@@ -119,7 +119,8 @@ h2{font-size:20px;margin:22px 0 10px}
 .cartbar .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .cartbar .txt{font-size:15px;flex:1 1 200px}
 .cartbar .txt b{color:var(--acc)}
-.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#22c55e;color:#06210f;font-weight:800;padding:12px 18px;border-radius:12px;z-index:50;display:none;max-width:90vw;text-align:center}
+.toast{position:fixed;left:50%;top:84px;transform:translateX(-50%);background:#14261b;border:1px solid #1f6b3c;border-left:5px solid #22c55e;color:#d9f7e4;font-weight:700;font-size:15px;padding:12px 18px 12px 14px;border-radius:12px;z-index:80;display:none;max-width:90vw;box-shadow:0 12px 30px rgba(0,0,0,.45);pointer-events:none;animation:tin .25s ease-out}
+@keyframes tin{from{opacity:0;transform:translate(-50%,-10px)}to{opacity:1;transform:translate(-50%,0)}}
 /* login */
 .login{max-width:460px;box-shadow:0 20px 50px rgba(0,0,0,.4);margin:40px auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
 .login input{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:14px;font-size:18px;margin:10px 0 12px;font-family:inherit}
@@ -186,11 +187,11 @@ var VEHICULOS = [
   ['Suzuki','Swift','2018–2023',[['Rin 15','175/65R15'],['Rin 16','185/55R16']]]
 ];
 
-var APP_VERSION = '30/11/2026 11:19';
+var APP_VERSION = '30/11/2026 14:00';
 var PFX = 'pruebas_';                       // en producción: ''
 /* Claves de kiosko: entran una vez al día y SOLO consultan. La venta se cierra con la clave
-   personal del vendedor. (En producción se cambia por la clave real del kiosko.) */
-var KIOSKO_CLAVES = {'Pruebas.Kiosko': 'Kiosko (pruebas)'};
+   de vendedor. (En producción se cambia por la clave real del kiosko.) */
+var KIOSKO_CLAVES = {'Pruebas.Kiosko': 'Kiosko Matriz'};
 var APP_URL = '../consulta-precios-llantas.html';
 var DB = [], CAT = [], LISTA = '', USERS = null, user = null;
 var estado = {};
@@ -324,19 +325,51 @@ function extraerUsuarios(html){
   var a = html.indexOf('{', i), j = html.indexOf('\n};', a);
   try{ return (new Function('return ' + html.slice(a, j + 2)))(); }catch(e){ return null; }
 }
+var FIRMA_APP = '';
+function firmaApp(html){ var v = html.match(/var APP_VERSION = '([^']*)'/), l = html.match(/Lista (\d{2}\/\d{2}\/\d{4})/); return (v ? v[1] : '') + '|' + (l ? l[1] : ''); }
+function bajarApp(){
+  /* __ver= : el sw.js de la app lo manda directo a la red (sin copia guardada) */
+  return fetch(APP_URL + '?__ver=' + Date.now(), {cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.text(); });
+}
+function aplicarDatos(html){
+  DB = extraerArreglo(html, 'datos').filter(function(r){ return r.tipo === 'PCR'; });
+  CAT = extraerArreglo(html, 'catalogoDatos').filter(function(r){ return r.tipo === 'PCR'; });
+  var m = html.match(/Lista (\d{2}\/\d{2}\/\d{4})/); LISTA = m ? m[1] : '';
+  USERS = extraerUsuarios(html);
+  DB.forEach(function(r){ r._k = medKey(r.medida); r._s = specs(r); r._n = nivel(r.marca); });
+  CAT.forEach(function(r){ r._k = medKey(r.medida); r._s = specs(r); r._n = nivel(r.marca); });
+  FIRMA_APP = firmaApp(html);
+}
 function cargar(){
-  fetch(APP_URL + '?__ver=' + Date.now(), {cache:'no-store'})  /* __ver= : el sw.js de la app lo manda directo a la red (sin copia guardada) */.then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }).then(function(html){
-    DB = extraerArreglo(html, 'datos').filter(function(r){ return r.tipo === 'PCR'; });
-    CAT = extraerArreglo(html, 'catalogoDatos').filter(function(r){ return r.tipo === 'PCR'; });
-    var m = html.match(/Lista (\d{2}\/\d{2}\/\d{4})/); LISTA = m ? m[1] : '';
-    USERS = extraerUsuarios(html);
-    DB.forEach(function(r){ r._k = medKey(r.medida); r._s = specs(r); r._n = nivel(r.marca); });
-    CAT.forEach(function(r){ r._k = medKey(r.medida); r._s = specs(r); r._n = nivel(r.marca); });
-    revisarSesion();
-  }).catch(function(e){
+  bajarApp().then(function(html){ aplicarDatos(html); revisarSesion(); }).catch(function(e){
     $('main').innerHTML = '<div class="note warn">No se pudo cargar el inventario de la app (' + esc(e.message) + '). Revisa tu conexión y recarga.</div>';
   });
 }
+/* ---------- Lista de precios siempre al día ----------
+   Cada 10 minutos (y al regresar a la pestaña) revisa si en GitHub hay una app de vendedores
+   distinta (versión o fecha de lista). Si cambió, toma el inventario, precios y claves nuevos
+   sin recargar la página: la venta en curso y la pantalla donde está el vendedor se conservan;
+   solo se vuelven a pintar los precios. */
+var revisandoLista = false, ultimaRevLista = 0;
+function revisarLista(){
+  if(revisandoLista || !FIRMA_APP || Date.now() - ultimaRevLista < 60 * 1000) return;
+  revisandoLista = true; ultimaRevLista = Date.now();
+  bajarApp().then(function(html){
+    if(firmaApp(html) === FIRMA_APP) return;
+    var antes = LISTA;
+    aplicarDatos(html);
+    if(user){
+      arrancarHeader();
+      var y = window.scrollY;
+      if(estado && estado.k) pintarResultados();
+      else if($('main').querySelector('.hero')) irInicio();
+      window.scrollTo(0, y);
+      toast('🔄 Lista de precios actualizada' + (LISTA && LISTA !== antes ? ' (' + LISTA + ')' : ''));
+    }
+  }).catch(function(){}).then(function(){ revisandoLista = false; });
+}
+setInterval(revisarLista, 10 * 60 * 1000);
+document.addEventListener('visibilitychange', function(){ if(!document.hidden) revisarLista(); });
 function hoy(){ var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
 function revisarSesion(){
   /* Si se regresó de la app después de cerrar una venta, se cierra la sesión del vendedor en
@@ -352,7 +385,7 @@ function revisarSesion(){
 }
 var ventaPendiente = null;
 function pantallaLogin(){
-  $('main').innerHTML = '<div class="login"><div style="margin:-6px -6px 10px">' + HERO_SVG + '</div><h1>🔐 Abrir el asistente</h1><p class="sub">Clave del kiosko (se pide una vez al día) o tu clave personal de la app.</p>' +
+  $('main').innerHTML = '<div class="login"><div style="margin:-6px -6px 10px">' + HERO_SVG + '</div><h1>🔐 Abrir el asistente</h1><p class="sub">Clave del kiosko (se pide una vez al día) o tu clave de vendedor.</p>' +
     '<input id="lgIn" type="password" placeholder="Clave" autocomplete="off" onkeydown="if(event.key===\'Enter\')entrar()">' +
     '<div class="err" id="lgErr"></div><button class="btn" style="width:100%" onclick="entrar()">Entrar</button></div>';
   setTimeout(function(){ var i = $('lgIn'); if(i) i.focus(); }, 50);
@@ -374,10 +407,13 @@ function entrar(){
 }
 function salirKiosko(){ try{ localStorage.removeItem(PFX + 'kiosko_sesion'); }catch(e){} user = null; pantallaLogin(); $('hdrMeta').innerHTML = ''; $('cartbar').style.display = 'none'; }
 function arrancar(){
-  $('hdrMeta').innerHTML = (user.kiosko ? '🖥️ ' : '👤 ') + esc(user.nombre) + ' · <a href="#" style="color:var(--blue)" onclick="salirKiosko();return false">salir</a><br>Lista ' + esc(LISTA) + ' · ' + DB.filter(function(r){ return r.disp > 0; }).length + ' llantas con disponible';
+  arrancarHeader();
   pintarCarrito();
   irInicio();
   if(ventaPendiente) avisoPendiente();
+}
+function arrancarHeader(){
+  $('hdrMeta').innerHTML = (user.kiosko ? '🖥️ ' : '👤 ') + esc(user.nombre) + ' · <a href="#" style="color:var(--blue)" onclick="salirKiosko();return false">salir</a><br>Lista ' + esc(LISTA) + ' · ' + DB.filter(function(r){ return r.disp > 0; }).length + ' llantas con disponible';
 }
 function avisoPendiente(){
   var v = ventaPendiente;
@@ -385,8 +421,8 @@ function avisoPendiente(){
     '<p class="sub">Para que no se mezcle con el siguiente cliente, elige qué hacer:</p>' +
     '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" onclick="retomarPendiente()">↩️ Retomarla</button><button class="btn sec" onclick="descartarPendiente()">🗑️ Descartarla</button></div>', true);
 }
-function retomarPendiente(){ guardarJSON('kiosko_cart', ventaPendiente.items); guardarJSON('utl_cart', []); ventaPendiente = null; cerrarModal(); pintarCarrito(); toast('Venta recuperada en el asistente'); }
-function descartarPendiente(){ guardarJSON('utl_cart', []); ventaPendiente = null; cerrarModal(); toast('Venta descartada'); }
+function retomarPendiente(){ guardarJSON('kiosko_cart', ventaPendiente.items); guardarJSON('utl_cart', []); ventaPendiente = null; cerrarModal(); pintarCarrito(); toast('↩️ Venta recuperada en el asistente'); }
+function descartarPendiente(){ guardarJSON('utl_cart', []); ventaPendiente = null; cerrarModal(); toast('🗑️ Venta descartada'); }
 
 /* ---------- Pantallas ---------- */
 function irInicio(){
@@ -605,7 +641,7 @@ function nuevoCliente(){
 }
 function cerrarVenta(){
   if(!leerCarrito().length){ toast('Primero agrega llantas a la venta'); return; }
-  var quien = user.kiosko ? '<label style="font-size:14px;color:var(--mut)">¿Quién está vendiendo? Escribe <b>tu clave personal</b> de la app:</label>' +
+  var quien = user.kiosko ? '<label style="font-size:14px;color:var(--mut)">¿Quién está vendiendo? Escribe <b>tu clave de vendedor</b>:</label>' +
       '<input id="cvClave" type="password" autocomplete="off" style="width:100%;background:var(--bg);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:13px;font-size:18px;margin:8px 0;font-family:inherit" onkeydown="if(event.key===\'Enter\')confirmarVenta()">'
     : '<p>Vendedor: <b>' + esc(user.nombre) + '</b></p>';
   modal('<h2 style="margin-top:0">➡️ Cerrar la venta</h2>' + listaVentaHtml(false) + '<div style="margin-top:14px">' + quien + '</div><div class="err" id="cvErr"></div>' +
@@ -617,7 +653,7 @@ function confirmarVenta(){
   var u;
   if(user.kiosko){
     u = vendedorPorClave(($('cvClave').value || '').trim());
-    if(!u){ $('cvErr').textContent = 'Clave incorrecta. Usa tu clave personal de la app.'; return; }
+    if(!u){ $('cvErr').textContent = 'Clave incorrecta. Usa tu clave de vendedor.'; return; }
   } else u = user.user;
   /* Lo que hubiera en el pedido de la app en este equipo (de otra venta) se guarda aparte,
      para que NO se mezcle con esta venta. */
