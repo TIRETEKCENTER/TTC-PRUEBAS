@@ -1,0 +1,21 @@
+/* Service worker de la app de Asistente de venta (kiosko) (solo carpeta /kiosko/).
+ * - La página: red primero (así siempre llega la versión nueva); sin señal, abre la copia guardada.
+ * - Datos y fotos (Google) nunca se guardan: siempre van directo.
+ * - Solo borra sus propias cachés (prefijo kiosko-). */
+const CACHE = 'kiosko-v1';
+const SHELL = ['./', './favicon.png', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(p => fetch(new Request(p, {cache: 'reload'})).then(r => r.ok && c.put(p, r)).catch(() => {}))))); });
+self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.indexOf('kiosko-') === 0 && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener('fetch', e => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const u = new URL(req.url);
+  if (u.origin !== self.location.origin) return;            // Google, fuentes, CDN: directo
+  if (u.search.indexOf('__ver=') !== -1) return;            // revisión de versión: directo
+  if (req.mode === 'navigate' || u.pathname.endsWith('/kiosko/') || u.pathname.endsWith('/kiosko/index.html')) {
+    e.respondWith(fetch(req, {cache: 'no-store'}).then(r => { if (r.ok) caches.open(CACHE).then(c => c.put('./', r.clone())); return r; })
+      .catch(() => caches.match('./')));
+    return;
+  }
+  e.respondWith(caches.match(req).then(c => c || fetch(req).then(r => { if (r.ok) { const cl = r.clone(); caches.open(CACHE).then(ca => ca.put(req, cl)); } return r; })));
+});

@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PRUEBAS · Asistente de Venta Urbiola</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0d0d0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Asistente">
 <meta name="theme-color" content="#0b0d12">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -187,7 +194,7 @@ var VEHICULOS = [
   ['Suzuki','Swift','2018–2023',[['Rin 15','175/65R15'],['Rin 16','185/55R16']]]
 ];
 
-var APP_VERSION = '30/11/2026 14:00';
+var APP_VERSION = '10/12/2026 13:28';
 var PFX = 'pruebas_';                       // en producción: ''
 /* Claves de kiosko: entran una vez al día y SOLO consultan. La venta se cierra con la clave
    de vendedor. (En producción se cambia por la clave real del kiosko.) */
@@ -742,5 +749,6 @@ revisarVersion(true).then(function(recargando){ if(!recargando) cargar(); });
 setInterval(function(){ revisarVersion(false); }, 3 * 60 * 1000);
 document.addEventListener('visibilitychange', function(){ if(!document.hidden) revisarVersion(false); });
 </script>
+<script>if("serviceWorker" in navigator){ window.addEventListener("load",function(){ navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){}); }); }</script>
 </body>
 </html>
