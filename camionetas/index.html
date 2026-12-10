@@ -2240,7 +2240,7 @@ $("barra").hidden=true;
 
 /* ======================= conexión con Google (Apps Script) ======================= */
 const API_URL="https://script.google.com/macros/s/AKfycbw45mEIhbFIdAOrdKNnM1H8qkvZ3_Xkt7QAgdZh4WHrDxFQdTNoVsxEj6GSBU652cv-/exec";
-const APP_VERSION="10/12/2026 15:10";
+const APP_VERSION="10/12/2026 17:00";
 const PRUEBAS=true;
 async function api(accion, datos){
   let r;
@@ -2277,7 +2277,7 @@ const DB=(()=>{
     finally{ corriendo=false; if(otra){ otra=false; sync(); } }
   }
   const pronto=()=>{ clearTimeout(pend); pend=setTimeout(sync,120); };
-  function vigilar(){ if(timer) return; timer=setInterval(()=>{ if(!document.hidden) sync(); },30000); document.addEventListener("visibilitychange",()=>{ if(!document.hidden) sync(); }); }
+  let tick=0; function vigilar(){ if(timer) return; timer=setInterval(()=>{ tick++; if(!document.hidden || tick%2===0) sync(); },30000);   /* en segundo plano: cada minuto, para poder avisar */ document.addEventListener("visibilitychange",()=>{ if(!document.hidden) sync(); }); }
   function collection(name){
     const q={ orderBy(){ return q; }, limit(){ return q; },
       onSnapshot(ok,err){ (subs[name]=subs[name]||[]).push({ok,err}); vigilar(); pronto(); return ()=>{}; },
@@ -2313,6 +2313,52 @@ function crearDictado(){
   };
 }
 
+/* ---------- avisos con tono para Logística (revisiones nuevas y daños reportados) ---------- */
+let AC=null; const AV_PREF="cam_avisos";
+const avOn=()=>{ try{ return localStorage.getItem(AV_PREF)!=="no"; }catch(_){ return true; } };
+function audio(){ try{ if(!AC){ const C=window.AudioContext||window.webkitAudioContext; if(C) AC=new C(); } if(AC&&AC.state==="suspended") AC.resume(); }catch(_){} return AC; }
+["pointerdown","keydown","touchstart"].forEach(t=>document.addEventListener(t,audio,{passive:true}));
+const TONOS={rojo:[[440,0],[880,.2],[440,.4],[880,.6],[440,.8]], amarillo:[[660,0],[880,.22]], verde:[[880,0]], dano:[[523,0],[523,.16],[784,.32]], prueba:[[784,0],[1047,.2]]};
+function tono(t){
+  if(!avOn()) return; const c=audio();
+  if(c) try{ (TONOS[t]||TONOS.prueba).forEach(([f,d])=>{ const o=c.createOscillator(), g=c.createGain(), x=c.currentTime+d; o.frequency.value=f; g.gain.setValueAtTime(.0001,x); g.gain.exponentialRampToValueAtTime(.4,x+.02); g.gain.exponentialRampToValueAtTime(.0001,x+.18); o.connect(g); g.connect(c.destination); o.start(x); o.stop(x+.2); }); }catch(_){}
+  try{ if(navigator.vibrate) navigator.vibrate(t==="rojo"?[400,150,400,150,400]:[200,100,200]); }catch(_){}
+}
+function avisar(t, titulo, cuerpo, abrir){
+  tono(t);
+  let el=$("camAviso");
+  if(!el){ el=document.createElement("div"); el.id="camAviso"; el.style.cssText="position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:50;border-radius:14px;padding:12px 14px;box-shadow:0 10px 30px rgba(0,0,0,.4);display:flex;gap:10px;align-items:center;font-weight:700;max-width:94vw;font-size:15px"; document.body.appendChild(el); }
+  const col={rojo:["var(--rojo)","#fff"],amarillo:["var(--ambar)","#1d1600"],verde:["var(--verde)","#fff"],dano:["var(--ambar)","#1d1600"]}[t]||["var(--accent)","#fff"];
+  el.style.background=col[0]; el.style.color=col[1];
+  el.innerHTML=`<span>${esc(titulo)}${cuerpo?"<br><small style='font-weight:500'>"+esc(cuerpo)+"</small>":""}</span><button type="button" style="border:0;border-radius:10px;padding:8px 12px;font-weight:800;background:rgba(0,0,0,.25);color:inherit;cursor:pointer">Ver</button><button type="button" style="border:0;background:none;color:inherit;font-size:18px;cursor:pointer">✕</button>`;
+  const [ver,cerrar]=el.querySelectorAll("button"); ver.onclick=()=>{ el.remove(); if(abrir) abrir(); }; cerrar.onclick=()=>el.remove();
+  try{ if(document.hidden && avOn() && "Notification" in window && Notification.permission==="granted" && navigator.serviceWorker) navigator.serviceWorker.ready.then(r=>r.showNotification(titulo,{body:cuerpo||"",icon:"icon-192.png",tag:"cam-"+t,renotify:true})); }catch(_){}
+}
+function bellHtml(){ const p=("Notification" in window)?Notification.permission:"na"; return avOn()?("🔔 Avisos"+(p==="granted"?" ✓":"")):"🔕 Silencio"; }
+function tocarBell(){
+  const p=("Notification" in window)?Notification.permission:"na";
+  if(avOn() && p!=="default"){ try{ localStorage.setItem(AV_PREF,"no"); }catch(_){} }
+  else{ try{ localStorage.setItem(AV_PREF,"si"); }catch(_){} audio(); tono("prueba"); if(p==="default") Notification.requestPermission().then(()=>{ const b=$("btn-bell"); if(b) b.textContent=bellHtml(); }); }
+  const b=$("btn-bell"); if(b) b.textContent=bellHtml();
+}
+let vistosRev=null, vistosAv=null;
+function revisarNuevos(){
+  if(!S.editor) return;
+  if(vistosRev===null){ vistosRev=new Set(S.insps.map(d=>d._id)); return; }
+  const nuevas=S.insps.filter(d=>!vistosRev.has(d._id)); nuevas.forEach(d=>vistosRev.add(d._id));
+  const ajenas=nuevas.filter(d=>d.choferId!==S.yo.id); if(!ajenas.length) return;
+  const orden={rojo:0,amarillo:1,verde:2}; ajenas.sort((a,b)=>orden[evaluar(a.respuestas,a.resultado).nivel]-orden[evaluar(b.respuestas,b.resultado).nivel]);
+  const d=ajenas[0], n=evaluar(d.respuestas,d.resultado).nivel;
+  avisar(n, `🚦 Revisión ${d.unidad}: ${n==="rojo"?"ROJO, necesita autorización":n==="amarillo"?"amarillo, atender pronto":"verde, en orden"}`, `${d.chofer} · ${TIPO_TXT[d.tipo]||""} · ${fmtFecha(d.ts)}`+(ajenas.length>1?` (+${ajenas.length-1} más)`:""), ()=>{ irTab("panel"); verDetalle(d._id); });
+}
+function revisarAvisos(){
+  if(!S.editor) return;
+  const rep=S.avisos.filter(a=>a.estado==="reportado"&&(a.clase==="dano"||a.clase==="faltante"));
+  if(vistosAv===null){ vistosAv=new Set(rep.map(a=>a._id)); return; }
+  const nv=rep.filter(a=>!vistosAv.has(a._id)); nv.forEach(a=>vistosAv.add(a._id));
+  if(nv.length && !nv.every(a=>a.chofer===S.yo.nombre)) setTimeout(()=>{ if(!$("camAviso")) avisar("dano", nv[0].clase==="dano"?`🚐 Daño nuevo en ${nv[0].unidad}`:`🧯 Faltante en ${nv[0].unidad}`, nv[0].clase==="dano"?txtDano(nv[0]):(P[nv[0].item]?P[nv[0].item].q:""), ()=>irTab("panel")); },1500);
+}
+
 /* ---------- entrar con clave personal ---------- */
 function mostrarLogin(msg){
   $("login").hidden=false; $("lg-err").textContent=msg||""; $("lg-ok").disabled=false; $("lg-ok").textContent="Entrar";
@@ -2334,8 +2380,9 @@ function salir(expirada){
 }
 function pintarYo(){
   const rolTxt={CHOFER:"Chofer",LOGISTICA:"Logística",SISTEMAS:"Sistemas"}[S.yo.rol]||S.yo.rol;
-  $("yo").innerHTML=`${PRUEBAS?'<span class="pruebas">PRUEBAS</span>':""}<span>🔐 ${esc(S.yo.nombre)} · ${esc(rolTxt)}</span><button type="button" id="btn-instalar" hidden>📲 Instalar</button><button type="button" id="btn-salir">Salir</button>`;
+  $("yo").innerHTML=`${PRUEBAS?'<span class="pruebas">PRUEBAS</span>':""}<span>🔐 ${esc(S.yo.nombre)} · ${esc(rolTxt)}</span>${S.editor?'<button type="button" id="btn-bell"></button>':""}<button type="button" id="btn-instalar" hidden>📲 Instalar</button><button type="button" id="btn-salir">Salir</button>`;
   $("yo").hidden=false; $("btn-salir").onclick=()=>salir(false); pintarInstalar();
+  const bb=$("btn-bell"); if(bb){ bb.textContent=bellHtml(); bb.onclick=tocarBell; }
 }
 let arrancada=false;
 function arrancar(){
@@ -2355,7 +2402,7 @@ function arrancar(){
     S.cargado=true; clearTimeout(timer);
     const unidades=[...new Set(S.insps.map(d=>d.unidad))].sort();
     $("dl-unidades").innerHTML=unidades.map(u=>`<option value="${esc(u)}">`).join("");
-    renderPanel(); renderFlotaForm(); kmHint();
+    renderPanel(); renderFlotaForm(); kmHint(); revisarNuevos();
   }, err=>{ if(!S.cargado){ clearTimeout(timer); $("hero-titulo").textContent="Las revisiones no están disponibles"; $("hero-sub").textContent="Revisa tu conexión; se vuelve a intentar sola."; } });
   db.collection("unidades").onSnapshot(snap=>{
     S.flota=snap.docs.filter(x=>x.exists).map(x=>({...x.data(),_id:x.id})).filter(u=>u.num&&u.activa!==false)
@@ -2366,7 +2413,7 @@ function arrancar(){
   }, err=>{ if(!S.flotaCargada){ S.flotaCargada=true; renderFlotaForm(); } });
   db.collection("avisos").onSnapshot(snap=>{
     S.avisos=snap.docs.filter(x=>x.exists).map(x=>({...x.data(),_id:x.id}));
-    renderPanel(); refrescarFormAvisos();
+    renderPanel(); refrescarFormAvisos(); revisarAvisos();
     if(S.ficha && S.dlgModo==="ficha" && $("dlg").open) verFicha(S.ficha);
   }, err=>{});
   actualizarRol();
