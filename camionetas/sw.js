@@ -2,8 +2,8 @@
  * - La página: red primero (así siempre llega la versión nueva); sin señal, abre la copia guardada.
  * - Datos y fotos (Google) nunca se guardan: siempre van directo.
  * - Solo borra sus propias cachés (prefijo camionetas-). */
-const CACHE = 'camionetas-v2';
-const SHELL = ['./', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+const CACHE = 'camionetas-v3';
+const SHELL = ['./', './favicon.png', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(p => fetch(new Request(p, {cache: 'reload'})).then(r => r.ok && c.put(p, r)).catch(() => {}))))); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.indexOf('camionetas-') === 0 && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
