@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Revisión de camionetas</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#111115">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Camionetas">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
@@ -380,6 +386,7 @@ body.con-dict #mic-tip{display:none}
 .login-box p{color:var(--muted);margin:0 0 14px;font-size:15.5px}
 .login-box .field{text-align:left}
 .login-box .btn{width:100%;margin-top:12px}
+.instalar{margin-top:10px!important}
 .usr-row{display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
 .usr-row.baja{opacity:.55}
 .usr-rol{display:inline-block;font-size:12px;font-weight:700;border-radius:4px;padding:0 6px;background:var(--surface-2);border:1px solid var(--line);margin-left:6px}
@@ -522,6 +529,8 @@ body.con-dict #mic-tip{display:none}
   <button type="submit" class="btn" id="lg-ok">Entrar</button>
   <p class="foto-err" id="lg-err"></p>
   <p class="uc-meta" style="margin:10px 0 0">¿No tienes clave? Pídela a Logística.</p>
+  <button type="button" class="btn sec instalar" hidden>📲 Instalar en este celular</button>
+  <p class="uc-meta ios-tip" hidden style="margin:8px 0 0">En iPhone: abre este link en Safari, toca <b>Compartir</b> ⬆️ y luego <b>Agregar a pantalla de inicio</b>.</p>
 </form></div>
 <dialog id="zoom"><img id="zoom-img" alt="Foto de evidencia"><button type="button" id="zoom-cerrar">Cerrar</button></dialog>
 <dialog id="dlg"><div class="dlg-in" id="dlg-body"></div><div class="dlg-acc" id="dlg-acc"></div></dialog>
@@ -2230,7 +2239,7 @@ $("barra").hidden=true;
 
 /* ======================= conexión con Google (Apps Script) ======================= */
 const API_URL="https://script.google.com/macros/s/AKfycbw45mEIhbFIdAOrdKNnM1H8qkvZ3_Xkt7QAgdZh4WHrDxFQdTNoVsxEj6GSBU652cv-/exec";
-const APP_VERSION="10/12/2026 12:00";
+const APP_VERSION="10/12/2026 13:45";
 const PRUEBAS=true;
 async function api(accion, datos){
   let r;
@@ -2312,7 +2321,7 @@ $("lg-form").addEventListener("submit",async e=>{
   e.preventDefault(); const c=$("lg-clave").value.trim(); if(!c){ $("lg-err").textContent="Escribe tu clave."; return; }
   $("lg-ok").disabled=true; $("lg-ok").textContent="Entrando…"; $("lg-err").textContent="";
   try{ await entrar(c); $("login").hidden=true; $("lg-clave").value=""; }
-  catch(x){ $("lg-ok").disabled=false; $("lg-ok").textContent="Entrar"; $("lg-err").textContent = x.code==="sesion" ? "Clave incorrecta o dada de baja." : "No hay conexión con el sistema. Revisa tu internet e intenta otra vez."; S.clave=""; }
+  catch(x){ $("lg-ok").disabled=false; $("lg-ok").textContent="Entrar"; $("lg-err").textContent = x.code==="sesion" ? "Clave incorrecta o dada de baja." : x.code==="server" ? "El sistema respondió con un error: "+x.message : "No hay conexión con el sistema (el script no respondió con datos). Revisa tu internet o avisa a Sistemas."; S.clave=""; }
 });
 async function entrar(clave){
   S.clave=clave; const j=await api("entrar",{});
@@ -2324,8 +2333,8 @@ function salir(expirada){
 }
 function pintarYo(){
   const rolTxt={CHOFER:"Chofer",LOGISTICA:"Logística",SISTEMAS:"Sistemas"}[S.yo.rol]||S.yo.rol;
-  $("yo").innerHTML=`${PRUEBAS?'<span class="pruebas">PRUEBAS</span>':""}<span>🔐 ${esc(S.yo.nombre)} · ${esc(rolTxt)}</span><button type="button" id="btn-salir">Salir</button>`;
-  $("yo").hidden=false; $("btn-salir").onclick=()=>salir(false);
+  $("yo").innerHTML=`${PRUEBAS?'<span class="pruebas">PRUEBAS</span>':""}<span>🔐 ${esc(S.yo.nombre)} · ${esc(rolTxt)}</span><button type="button" id="btn-instalar" hidden>📲 Instalar</button><button type="button" id="btn-salir">Salir</button>`;
+  $("yo").hidden=false; $("btn-salir").onclick=()=>salir(false); pintarInstalar();
 }
 let arrancada=false;
 function arrancar(){
@@ -2401,22 +2410,44 @@ document.addEventListener("click",async e=>{
 });
 function alertaDlg(m){ const el=$("u-err"); if(el) el.textContent=m||"No se pudo guardar."; }
 
-/* ---------- actualización automática de la app ---------- */
+/* ---------- instalar en el celular ---------- */
+let pedirInstalar=null;
+const yaInstalada=()=>window.matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+function pintarInstalar(){
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  document.querySelectorAll(".instalar").forEach(b=>b.hidden=yaInstalada()||!pedirInstalar);
+  document.querySelectorAll(".ios-tip").forEach(p=>p.hidden=yaInstalada()||!ios);
+  const y=$("btn-instalar"); if(y) y.hidden=yaInstalada()||!pedirInstalar;
+}
+window.addEventListener("beforeinstallprompt",e=>{ e.preventDefault(); pedirInstalar=e; pintarInstalar(); });
+window.addEventListener("appinstalled",()=>{ pedirInstalar=null; pintarInstalar(); });
+document.addEventListener("click",async e=>{ if(!e.target.closest(".instalar,#btn-instalar")||!pedirInstalar) return; pedirInstalar.prompt(); try{ await pedirInstalar.userChoice; }catch(_){} pedirInstalar=null; pintarInstalar(); });
+if("serviceWorker" in navigator){ window.addEventListener("load",()=>{ navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(()=>{}); }); }
+
+/* ---------- actualización automática de la app ----------
+   Revisa si hay versión nueva al abrir, al volver a la app y cada 10 min. Si la hay, recarga con un
+   parámetro nuevo en la dirección para que GitHub no entregue la copia vieja de su caché. */
 async function revisarVersion(){
   try{
     const r=await fetch(location.pathname+"?__ver="+Date.now(),{cache:"no-store"}); if(!r.ok) return;
     const t=await r.text(), m=/const APP_VERSION="([^"]+)"/.exec(t);
-    if(m && m[1]!==APP_VERSION && !S.enviando && !Object.keys(S.resp).length) location.reload();
+    if(!m || m[1]===APP_VERSION) return;
+    if(S.enviando || Object.keys(S.resp||{}).length || S.subiendo) return;   // no interrumpir una revisión a medias
+    const k="cam_recarga_"+m[1]; let n=0; try{ n=+sessionStorage.getItem(k)||0; sessionStorage.setItem(k,n+1); }catch(_){}
+    if(n>=3) return;                                                          // evita recargar en ciclo
+    location.replace(location.pathname+"?v="+encodeURIComponent(m[1].replace(/\D/g,""))+location.hash);
   }catch(_){}
 }
 setInterval(()=>{ if(!document.hidden) revisarVersion(); },10*60*1000);
+document.addEventListener("visibilitychange",()=>{ if(!document.hidden) revisarVersion(); });
 
 (async function init(){
+  revisarVersion();
   document.querySelectorAll("img[data-logo]").forEach(i=>i.src=LOGO_DATA);
   if(!API_URL || API_URL.indexOf("PEGA_AQUI")===0){ mostrarLogin("Falta configurar la conexión con el Google Sheet (API_URL). Avisa a Sistemas."); $("lg-ok").disabled=true; return; }
   const c=lsGet("cam_clave");
-  if(c){ try{ await entrar(c); return; }catch(x){ if(x.code!=="sesion"){ mostrarLogin("No hay conexión con el sistema. Revisa tu internet e intenta otra vez."); $("lg-clave").value=c; return; } try{ localStorage.removeItem("cam_clave"); }catch(_){} } }
-  mostrarLogin();
+  if(c){ try{ await entrar(c); return; }catch(x){ if(x.code!=="sesion"){ mostrarLogin(x.code==="server"?"El sistema respondió con un error: "+x.message:"No hay conexión con el sistema (el script no respondió con datos). Revisa tu internet o avisa a Sistemas."); $("lg-clave").value=c; return; } try{ localStorage.removeItem("cam_clave"); }catch(_){} } }
+  mostrarLogin(); pintarInstalar();
 })();
 </script>
 </body>
