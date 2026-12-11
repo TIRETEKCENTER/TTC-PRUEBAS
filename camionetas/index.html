@@ -508,7 +508,7 @@ body.con-dict #mic-tip{display:none}
     <h2 class="hist">Historial de revisiones</h2>
     <div class="tabla-wrap">
       <table>
-        <thead><tr><th>Fecha</th><th>Folio</th><th>Unidad</th><th>Tipo</th><th>Chofer</th><th>Km</th><th>Resultado</th><th>Atendida</th></tr></thead>
+        <thead><tr><th>Fecha</th><th>Folio</th><th>Unidad</th><th>Tipo</th><th>Chofer</th><th>Km</th><th>Tiempo</th><th>Resultado</th><th>Atendida</th></tr></thead>
         <tbody id="hist"></tbody>
       </table>
     </div>
@@ -1353,7 +1353,8 @@ async function enviar(){
     if(an.fugas.length) respuestas.ll_fuga={v:"revisar", nota:an.fugas.map(txtFuga).join("; ").slice(0,500)};
   }
   const ev=evaluar(respuestas);
-  const doc={llantas, tipo:S.tipo, unidad:v.unidad, chofer:v.chofer.slice(0,80), choferId:S.uid||null, km:v.km, gasolina:v.gas, gasNivel:S.gas, salida:v.salida, destino:v.salida==="foraneo"?v.destino.slice(0,120):"",
+  const durSeg=S.tIni?Math.max(1,Math.round((Date.now()-S.tIni)/1000)):null;
+  const doc={inicioTs:S.tIni||null, duracionSeg:durSeg, llantas, tipo:S.tipo, unidad:v.unidad, chofer:v.chofer.slice(0,80), choferId:S.uid||null, km:v.km, gasolina:v.gas, gasNivel:S.gas, salida:v.salida, destino:v.salida==="foraneo"?v.destino.slice(0,120):"",
     ts:Date.now(), resultado:ev.nivel, respuestas, comentarios:$("f-com").value.trim().slice(0,1000), fotos:S.fotosGen.map(f=>f.id), fotosLados:Object.fromEntries(LADOS.map(([k])=>[k,(S.fotosLados["lado-"+k]||[]).map(f=>f.id)])), sinFotosLados:!S.assets, atendido:false, atendidoNota:"", atendidoTs:null};
   S.enviando=true; $("enviar").disabled=true; $("enviar").textContent="Guardando…";
   try{
@@ -1488,7 +1489,7 @@ function renderPanel(){
       ${nFotos?`<span class="tag" style="background:var(--surface-2);color:var(--ink)">📷 ${nFotos} ${nFotos===1?"foto":"fotos"}</span>`:""}
       ${(a=>a?`<span class="tag${a.est==="vencido"?" mal":a.est==="proximo"?" warn":""}">🛢 ${esc(txtAceite(a))}${barAceite(a)}</span>`:"")(aceite(u))}${(p=>p&&p.est!=="ok"?`<span class="tag ${p.est==="vencida"?"mal":"warn"}">📄 ${esc(txtPoliza(p))}</span>`:"")(poliza(u))}${(b=>b.length?`<span class="tag mal">🔒 Bloqueada para choferes: ${esc(b.join(" y "))}</span>`:"")(u?bloqueoCam(u):[])}
       ${probs.length?`<ul class="probs">${probs.map(p=>`<li class="${p.r.v}"><b>${esc(etq(p.it)[p.r.v])}</b>: ${esc(p.it.q)}${p.r.litros?` (+${esc(fmtL(p.r.litros))})`:""}${p.r.fotos&&p.r.fotos.length?" 📷":""}${p.r.nota?`<small>${esc(p.r.nota)}</small>`:""}</li>`).join("")}${ev.probs.length>4?`<li>y ${ev.probs.length-4} más</li>`:""}</ul>`:""}
-      <div class="uc-meta">${esc(Number(d.km).toLocaleString("es-MX"))} km · gasolina ${esc(d.gasolina||"")}</div>
+      <div class="uc-meta">${esc(Number(d.km).toLocaleString("es-MX"))} km · gasolina ${esc(d.gasolina||"")}${d.duracionSeg?" · ⏱ "+esc(fmtDur(d.duracionSeg)):""}</div>${rapida(d)?`<span class="tag warn">⚡ Revisión muy rápida: ${esc(fmtDur(d.duracionSeg))}</span>`:""}
       <div class="uc-acc"><button class="btn sec" data-ficha="${esc(num)}">Ficha</button><button class="btn sec" data-ver="${esc(d._id)}">Ver revisión</button>
       ${S.puedeAtender && ev.nivel!=="verde" && !d.atendido?`<button class="btn" data-atender="${esc(d._id)}">${ev.nivel==="rojo"?"Autorizar salida":"Marcar atendida"}</button>`:""}</div>
     </article>`;
@@ -1497,9 +1498,9 @@ function renderPanel(){
   $("hist").innerHTML = S.insps.slice(0,150).map(d=>{
     const n=evaluar(d.respuestas,d.resultado).nivel;
     const col={rojo:"var(--rojo)",amarillo:"var(--ambar)",verde:"var(--verde)"}[n];
-    return `<tr class="clk" data-ver="${esc(d._id)}"><td>${esc(fmtFecha(d.ts))}</td><td>${esc(folio(d))}</td><td><b>${esc(d.unidad)}</b></td><td>${esc(TIPO_TXT[d.tipo]||"Anterior")}</td><td>${esc(d.chofer)}</td><td>${esc(Number(d.km).toLocaleString("es-MX"))}</td>
+    return `<tr class="clk" data-ver="${esc(d._id)}"><td>${esc(fmtFecha(d.ts))}</td><td>${esc(folio(d))}</td><td><b>${esc(d.unidad)}</b></td><td>${esc(TIPO_TXT[d.tipo]||"Anterior")}</td><td>${esc(d.chofer)}</td><td>${esc(Number(d.km).toLocaleString("es-MX"))}</td><td${rapida(d)?' style="color:var(--rojo);font-weight:700"':""}>${d.duracionSeg?esc(fmtDur(d.duracionSeg)):"—"}</td>
       <td><span class="pill"><i style="background:${col}"></i>${n[0].toUpperCase()+n.slice(1)}</span></td><td>${n==="verde"?"—":(d.atendido?"Sí":"No")}</td></tr>`;
-  }).join("") || `<tr><td colspan="8" style="color:var(--muted)">${S.cargado?"Sin revisiones.":"Cargando…"}</td></tr>`;
+  }).join("") || `<tr><td colspan="9" style="color:var(--muted)">${S.cargado?"Sin revisiones.":"Cargando…"}</td></tr>`;
 }
 
 function verDetalle(id){ S.dlgModo="det";
@@ -1510,6 +1511,7 @@ function verDetalle(id){ S.dlgModo="det";
   if(d.atendido) h+=`<p class="tag" style="margin-top:6px">Atendida${d.atendidoNota?": "+esc(d.atendidoNota):""}${d.atendidoTs?" ("+esc(fmtFecha(d.atendidoTs))+")":""}${d.atendidoPor?" · autorizó "+esc(d.atendidoPor):""}</p>`;
   if(d.detenida&&!d.atendido) h+=`<p class="tag mal" style="margin-top:6px">NO SALE: ${esc(d.detenidaNota||"")}${d.detenidaPor?" · decidió "+esc(d.detenidaPor):""}</p>`;
   h+=`<p class="uc-meta" style="margin:6px 0 0">🔐 Registrada con la clave de <b>${esc(d.chofer)}</b> · fecha y hora del sistema</p>`;
+  if(d.duracionSeg) h+=`<p class="uc-meta" style="margin:4px 0 0">⏱ Tiempo de la revisión: <b>${esc(fmtDur(d.duracionSeg))}</b>${d.inicioTs?" (empezó "+esc(horaC(d.inicioTs))+", envió "+esc(horaC(d.ts))+")":""}${rapida(d)?' · <b style="color:var(--rojo)">muy rápida</b>':""}</p>`;
   if(d.comentarios) h+=`<div class="dlg-sec">Comentarios del chofer</div><p style="margin:4px 0">${esc(d.comentarios)}</p>`;
   const thumbsVer = ids => (ids&&ids.length)?`<div class="dlg-fotos">${ids.map(i=>`<span class="th"><img src="${esc(FOTO(i))}" alt="Foto de evidencia" data-zoom="${esc(i)}"></span>`).join("")}</div>`:"";
   if(d.fotosLados && Object.values(d.fotosLados).some(l=>l.length)) h+=`<div class="dlg-sec">Fotos de los 4 lados</div><div class="lados-ver">${LADOS.map(([k,n])=>`<div><b>${n}</b>${thumbsVer(d.fotosLados[k])||'<span class="uc-meta">Sin foto</span>'}</div>`).join("")}</div>`;
@@ -1834,6 +1836,7 @@ async function generarReporte(d, opts){
   const datos=[["Chofer",d.chofer],["Fecha y hora",fTxt],["Kilometraje",Number(d.km).toLocaleString("es-MX")+" km"],["Gasolina al revisar",d.gasolina||"—"],
     ["Salida",txtSalida(d)||"—"],["Cambio de aceite",ac?txtAceite(ac):"Sin registro"],["Póliza de seguro",(p=>p?txtPoliza(p):"Sin registro")(poliza(u))]];
   datos.splice(1,0,["Registrada con la clave de",d.chofer+" (hora del sistema)"]);
+  if(d.duracionSeg) datos.splice(2,0,["Tiempo de la revisión",fmtDur(d.duracionSeg)+(d.inicioTs?" (de "+horaC(d.inicioTs)+" a "+horaC(d.ts)+")":"")+(rapida(d)?" · MUY RÁPIDA":"")]);
   if(d.atendido) datos.push(["Atención de Logística",(d.atendidoNota||"Atendida")+(d.atendidoPor?" · autorizó "+d.atendidoPor:"")+(d.atendidoTs?" ("+new Date(d.atendidoTs).toLocaleDateString("es-MX")+")":"")]);
   if(d.detenida&&!d.atendido) datos.push(["Detenida por Logística",(d.detenidaNota||"")+(d.detenidaPor?" · decidió "+d.detenidaPor:"")]);
   const cw2=(CW-16)/2;
@@ -1970,7 +1973,7 @@ function elegirCamioneta(num){
   const u=unidadDe(num); if(!u) return;
   const bl=bloqueoCam(u);
   if(bl.length && !S.panel){ $("ini-s").textContent=`La camioneta ${u.num} está bloqueada por ${bl.join(" y ")}. Avisa a Logística.`; $("ini-s").classList.add("g-bloq"); try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){} return; }
-  S.unidadSel=u.num; $("f-unidad").value=u.num; S.avSig=sigAvisos();
+  S.unidadSel=u.num; $("f-unidad").value=u.num; S.avSig=sigAvisos(); S.tIni=Date.now();
   if(u.choferAsig && !$("f-chofer").value.trim()) setChofer(u.choferAsig);
   construirForm(); renderFlotaForm(); sugerirTipo(); kmHint();
   try{ history.replaceState(null,"","#camioneta-"+slugCam(u.num)); }catch(e){}
@@ -2062,6 +2065,10 @@ $("f-km").addEventListener("input",kmHint);
 $("f-unidad").addEventListener("input",kmHint);
 
 /* ---------- ficha de cada camioneta ---------- */
+const MIN_SEG={diaria:180, semanal:60, preventivo:60};   // menos de esto = "muy rápida": vale la pena revisar si de verdad se hizo
+function fmtDur(s){ s=Math.round(s); if(s<60) return s+" s"; const m=Math.floor(s/60), r=s%60; if(m<60) return m+" min"+(r?" "+r+" s":""); return Math.floor(m/60)+" h "+(m%60)+" min"; }
+function horaC(ts){ return new Date(ts).toLocaleTimeString("es-MX",{hour:"numeric",minute:"2-digit"}); }
+function rapida(d){ return !!(d && d.duracionSeg && d.duracionSeg < (MIN_SEG[d.tipo]||60)); }
 function stat(v,l){ return `<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`; }
 function verFicha(num){
   S.ficha=num; S.admOpen=false; S.dlgModo="ficha";
@@ -2078,7 +2085,7 @@ function verFicha(num){
   let h=`<h3>${esc(num)}</h3><div class="uc-meta">${esc(u?(descUnidad(u)||"Sin datos de la unidad"):"No registrada en el catálogo de camionetas")}</div>${u&&u.choferAsig?`<div class="g-as">Chofer asignado: ${esc(u.choferAsig)}</div>`:""}`;
   if(d) h+=`<div class="ficha-est">${semSm(ev.nivel)}<div><div class="estado ${ev.nivel}">${esc(NIVEL_TXT[ev.nivel])}</div><div class="uc-meta">Última revisión: ${esc(fmtFecha(d.ts))}, ${esc(d.chofer)}${d.atendido?" · atendida":""}</div></div></div>`;
   else h+=`<p class="uc-meta" style="margin-top:12px">Esta camioneta todavía no tiene revisiones.</p>`;
-  h+=`<div class="stats">${stat(d?Number(d.km).toLocaleString("es-MX"):"—","Último km registrado")}${stat(km7!=null?km7.toLocaleString("es-MX"):"—","Km recorridos en 7 días")}${stat(r30.length,"Revisiones en 30 días")}${stat(sem?(diasDesde(sem.ts)===0?"Hoy":`Hace ${diasDesde(sem.ts)} d`):"Nunca","Última semanal")}</div>`;
+  h+=`<div class="stats">${stat(d?Number(d.km).toLocaleString("es-MX"):"—","Último km registrado")}${stat(km7!=null?km7.toLocaleString("es-MX"):"—","Km recorridos en 7 días")}${stat(r30.length,"Revisiones en 30 días")}${stat(sem?(diasDesde(sem.ts)===0?"Hoy":`Hace ${diasDesde(sem.ts)} d`):"Nunca","Última semanal")}${(l=>l.length?stat(fmtDur(Math.round(l.reduce((a,b)=>a+b,0)/l.length)),"Tiempo promedio de revisión (30 días)"):"")(r30.map(x=>x.duracionSeg).filter(Boolean))}</div>`;
   if(u){ const a=aceite(u);
     const po=poliza(u);
     h+=`<div class="dlg-sec">Póliza de seguro</div><p style="margin:4px 0" class="${po&&po.est!=="ok"?"g-est alerta":""}">📄 ${esc(po?txtPoliza(po):"Sin fecha de vencimiento registrada. Agrégala en Editar datos de la camioneta.")}</p>`;
@@ -2240,7 +2247,7 @@ $("barra").hidden=true;
 
 /* ======================= conexión con Google (Apps Script) ======================= */
 const API_URL="https://script.google.com/macros/s/AKfycbw45mEIhbFIdAOrdKNnM1H8qkvZ3_Xkt7QAgdZh4WHrDxFQdTNoVsxEj6GSBU652cv-/exec";
-const APP_VERSION="10/12/2026 17:00";
+const APP_VERSION="10/12/2026 17:30";
 const PRUEBAS=true;
 async function api(accion, datos){
   let r;
