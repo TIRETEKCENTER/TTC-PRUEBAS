@@ -1932,7 +1932,7 @@ function estadoCam(num){
   if(d){
     if(d.detenida && !d.atendido){ t="NO SALE por indicación de Logística: "+(d.detenidaNota||""); alerta=true; }
     else if(n==="rojo" && !d.atendido){ t=`Detenida por falla (${fmtFecha(d.ts).toLowerCase()}). Avisa a Logística.`; alerta=true; }
-    else t = esHoy(d.ts) ? `Revisada hoy por ${d.chofer}` : `Última revisión: ${fmtFecha(d.ts)}`;
+    else t = (esHoy(d.ts) ? `Revisada hoy a las ${horaC(d.ts)} por ${d.chofer}` : `Última revisión: ${fmtFecha(d.ts)} · ${d.chofer}`) + (d.duracionSeg ? ` · tardó ${fmtDur(d.duracionSeg)}` : "");
   }
   return {n, t, alerta};
 }
@@ -2083,7 +2083,7 @@ function verFicha(num){
   const sem=revs.find(x=>x.tipo==="semanal");
   const fore=r30.filter(x=>x.salida==="foraneo");
   let h=`<h3>${esc(num)}</h3><div class="uc-meta">${esc(u?(descUnidad(u)||"Sin datos de la unidad"):"No registrada en el catálogo de camionetas")}</div>${u&&u.choferAsig?`<div class="g-as">Chofer asignado: ${esc(u.choferAsig)}</div>`:""}`;
-  if(d) h+=`<div class="ficha-est">${semSm(ev.nivel)}<div><div class="estado ${ev.nivel}">${esc(NIVEL_TXT[ev.nivel])}</div><div class="uc-meta">Última revisión: ${esc(fmtFecha(d.ts))}, ${esc(d.chofer)}${d.atendido?" · atendida":""}</div></div></div>`;
+  if(d) h+=`<div class="ficha-est">${semSm(ev.nivel)}<div><div class="estado ${ev.nivel}">${esc(NIVEL_TXT[ev.nivel])}</div><div class="uc-meta">Última revisión: ${esc(fmtFecha(d.ts))}, ${esc(d.chofer)}${d.duracionSeg?" · tardó "+esc(fmtDur(d.duracionSeg)):""}${d.atendido?" · atendida":""}</div></div></div>`;
   else h+=`<p class="uc-meta" style="margin-top:12px">Esta camioneta todavía no tiene revisiones.</p>`;
   h+=`<div class="stats">${stat(d?Number(d.km).toLocaleString("es-MX"):"—","Último km registrado")}${stat(km7!=null?km7.toLocaleString("es-MX"):"—","Km recorridos en 7 días")}${stat(r30.length,"Revisiones en 30 días")}${stat(sem?(diasDesde(sem.ts)===0?"Hoy":`Hace ${diasDesde(sem.ts)} d`):"Nunca","Última semanal")}${(l=>l.length?stat(fmtDur(Math.round(l.reduce((a,b)=>a+b,0)/l.length)),"Tiempo promedio de revisión (30 días)"):"")(r30.map(x=>x.duracionSeg).filter(Boolean))}</div>`;
   if(u){ const a=aceite(u);
@@ -2247,7 +2247,7 @@ $("barra").hidden=true;
 
 /* ======================= conexión con Google (Apps Script) ======================= */
 const API_URL="https://script.google.com/macros/s/AKfycbw45mEIhbFIdAOrdKNnM1H8qkvZ3_Xkt7QAgdZh4WHrDxFQdTNoVsxEj6GSBU652cv-/exec";
-const APP_VERSION="10/12/2026 17:30";
+const APP_VERSION="11/12/2026 14:10";
 const PRUEBAS=true;
 async function api(accion, datos){
   let r;
