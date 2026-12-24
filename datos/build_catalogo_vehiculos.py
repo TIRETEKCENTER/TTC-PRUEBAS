@@ -206,11 +206,8 @@ def main():
 def emparejar(out, marca, modelo):
     """Misma lógica que usará la app: marca por alias y modelo por el alias más largo que empate."""
     nm, nmod = norm(marca), norm(modelo)
-    marca_ok = None
-    for m in out['marcas']:
-        if nm in m['alias_norm']:
-            marca_ok = m['marca']; break
-    cands = [g for g in out['vehiculos'] if (marca_ok is None or g['marca'] == marca_ok)]
+    marcas_ok = [m['marca'] for m in out['marcas'] if nm in m['alias_norm']]   # ej. DODGE -> Dodge y RAM
+    cands = [g for g in out['vehiculos'] if (not marcas_ok or g['marca'] in marcas_ok)]
     mejor, largo = [], 0
     for g in cands:
         for al in g['alias_norm']:

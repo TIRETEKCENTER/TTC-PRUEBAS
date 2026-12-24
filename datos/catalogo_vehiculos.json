@@ -25,6 +25,24 @@
    ]
   },
   {
+   "marca": "Chrysler",
+   "alias": [
+    "CHRYSLER"
+   ],
+   "alias_norm": [
+    "CHRYSLER"
+   ]
+  },
+  {
+   "marca": "Dodge",
+   "alias": [
+    "DODGE"
+   ],
+   "alias_norm": [
+    "DODGE"
+   ]
+  },
+  {
    "marca": "Ford",
    "alias": [
     "FORD"
@@ -54,6 +72,19 @@
    ]
   },
   {
+   "marca": "Hyundai",
+   "alias": [
+    "HYUNDAI",
+    "HYUNDAY",
+    "HIUNDAI"
+   ],
+   "alias_norm": [
+    "HIUNDAI",
+    "HYUNDAY",
+    "HYUNDAI"
+   ]
+  },
+  {
    "marca": "Isuzu",
    "alias": [
     "ISUZU"
@@ -69,6 +100,37 @@
    ],
    "alias_norm": [
     "JAC"
+   ]
+  },
+  {
+   "marca": "Jeep",
+   "alias": [
+    "JEEP",
+    "JEEP CHRYSLER"
+   ],
+   "alias_norm": [
+    "JEEPCHRYSLER",
+    "JEEP"
+   ]
+  },
+  {
+   "marca": "Kia",
+   "alias": [
+    "KIA"
+   ],
+   "alias_norm": [
+    "KIA"
+   ]
+  },
+  {
+   "marca": "MG",
+   "alias": [
+    "MG",
+    "MORRIS GARAGES"
+   ],
+   "alias_norm": [
+    "MORRISGARAGES",
+    "MG"
    ]
   },
   {
@@ -94,6 +156,15 @@
     "MERCEDES",
     "BENZ",
     "MB"
+   ]
+  },
+  {
+   "marca": "Mercury",
+   "alias": [
+    "MERCURY"
+   ],
+   "alias_norm": [
+    "MERCURY"
    ]
   },
   {
@@ -127,14 +198,30 @@
    "alias": [
     "RAM",
     "DODGE",
-    "DODGE RAM",
-    "CHRYSLER"
+    "DODGE RAM"
    ],
    "alias_norm": [
     "DODGERAM",
-    "CHRYSLER",
     "DODGE",
     "RAM"
+   ]
+  },
+  {
+   "marca": "Seat",
+   "alias": [
+    "SEAT"
+   ],
+   "alias_norm": [
+    "SEAT"
+   ]
+  },
+  {
+   "marca": "Suzuki",
+   "alias": [
+    "SUZUKI"
+   ],
+   "alias_norm": [
+    "SUZUKI"
    ]
   },
   {
@@ -160,8 +247,8 @@
    ],
    "alias_norm": [
     "VOLKSWAGUEN",
-    "VOLKSVAGEN",
     "VOLKSWAGEN",
+    "VOLKSVAGEN",
     "VW"
    ]
   }
@@ -209,9 +296,9 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "AVEONG",
     "AVEOLS",
     "AVEOLT",
+    "AVEONG",
     "AVEOHB",
     "AVEO"
    ]
@@ -258,9 +345,9 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "AVEONG",
     "AVEOLS",
     "AVEOLT",
+    "AVEONG",
     "AVEOHB",
     "AVEO"
    ]
@@ -307,11 +394,341 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "AVEONG",
     "AVEOLS",
     "AVEOLT",
+    "AVEONG",
     "AVEOHB",
     "AVEO"
+   ]
+  },
+  {
+   "id": "chevrolet-beat",
+   "marca": "Chevrolet",
+   "modelo": "Beat",
+   "segmento": "auto",
+   "anios": [
+    2018,
+    2021
+   ],
+   "alias": [
+    "BEAT",
+    "BEAT LT",
+    "BEAT LTZ",
+    "BEAT NB"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "165/65R14",
+      "carga": "79",
+      "carga_min": 79,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 570,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": 2.3
+      },
+      {
+       "medida": "165/70R14",
+       "dif_diametro_pct": 2.9
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "BEATLTZ",
+    "BEATNB",
+    "BEATLT",
+    "BEAT"
+   ]
+  },
+  {
+   "id": "chevrolet-captiva",
+   "marca": "Chevrolet",
+   "modelo": "Captiva",
+   "segmento": "suv",
+   "anios": [
+    2018,
+    2026
+   ],
+   "alias": [
+    "CAPTIVA",
+    "CAPTIVA LT",
+    "CAPTIVA PREMIER"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "215/55R18",
+      "carga": "95",
+      "carga_min": 95,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 694,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/55R18",
+       "dif_diametro_pct": 1.6
+      },
+      {
+       "medida": "225/50R18",
+       "dif_diametro_pct": -1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CAPTIVAPREMIER",
+    "CAPTIVALT",
+    "CAPTIVA"
+   ]
+  },
+  {
+   "id": "chevrolet-cavalier-3g",
+   "marca": "Chevrolet",
+   "modelo": "Cavalier",
+   "segmento": "auto",
+   "anios": [
+    1995,
+    2005
+   ],
+   "alias": [
+    "CAVALIER",
+    "CAVALIER LS",
+    "CAVALIER LT",
+    "CAVALIER PREMIER"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "195/70R14",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 629,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/70R14",
+       "dif_diametro_pct": -2.2
+      },
+      {
+       "medida": "205/70R14",
+       "dif_diametro_pct": 2.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Cavalier anterior"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CAVALIERPREMIER",
+    "CAVALIERLT",
+    "CAVALIERLS",
+    "CAVALIER"
+   ]
+  },
+  {
+   "id": "chevrolet-cavalier-2018",
+   "marca": "Chevrolet",
+   "modelo": "Cavalier",
+   "segmento": "auto",
+   "anios": [
+    2018,
+    2023
+   ],
+   "alias": [
+    "CAVALIER",
+    "CAVALIER LS",
+    "CAVALIER LT",
+    "CAVALIER PREMIER"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "195/55R16",
+      "carga": "87",
+      "carga_min": 87,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 621,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "185/55R16",
+       "dif_diametro_pct": -1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CAVALIERPREMIER",
+    "CAVALIERLT",
+    "CAVALIERLS",
+    "CAVALIER"
+   ]
+  },
+  {
+   "id": "chevrolet-chevy",
+   "marca": "Chevrolet",
+   "modelo": "Chevy",
+   "segmento": "auto",
+   "anios": [
+    1994,
+    2012
+   ],
+   "alias": [
+    "CHEVY",
+    "CHEVY C2",
+    "CHEVY MONZA",
+    "MONZA",
+    "CHEVY SWING",
+    "CHEVY POP",
+    "C2"
+   ],
+   "versiones": [
+    {
+     "nombre": "Rin 13",
+     "oem": {
+      "medida": "175/70R13",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 575,
+      "rin": "13"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/70R13",
+       "dif_diametro_pct": 2.4
+      },
+      {
+       "medida": "165/70R13",
+       "dif_diametro_pct": -2.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Rin 14",
+     "oem": {
+      "medida": "175/70R14",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 601,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": -2.9
+      },
+      {
+       "medida": "185/65R14",
+       "dif_diametro_pct": -0.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CHEVYSWING",
+    "CHEVYMONZA",
+    "CHEVYPOP",
+    "CHEVYC2",
+    "CHEVY",
+    "MONZA",
+    "C2"
+   ]
+  },
+  {
+   "id": "chevrolet-colorado-1g",
+   "marca": "Chevrolet",
+   "modelo": "Colorado",
+   "segmento": "pickup",
+   "anios": [
+    2004,
+    2012
+   ],
+   "alias": [
+    "COLORADO",
+    "COLORADO Z71",
+    "COLORADO LT"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "235/75R15",
+      "carga": "108",
+      "carga_min": 108,
+      "velocidad": "S",
+      "tipo": "P",
+      "diametro_mm": 734,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/75R15",
+       "dif_diametro_pct": -2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "1a generación; muchos montan 31X10.5R15"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "COLORADOZ71",
+    "COLORADOLT",
+    "COLORADO"
    ]
   },
   {
@@ -379,6 +796,529 @@
     "COLORADOZ71",
     "COLORADOLT",
     "COLORADO"
+   ]
+  },
+  {
+   "id": "chevrolet-corsa",
+   "marca": "Chevrolet",
+   "modelo": "Corsa",
+   "segmento": "auto",
+   "anios": [
+    2002,
+    2008
+   ],
+   "alias": [
+    "CORSA",
+    "CORSA SEDAN",
+    "CORSA HB"
+   ],
+   "versiones": [
+    {
+     "nombre": "Base",
+     "oem": {
+      "medida": "175/65R14",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 583,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/60R14",
+       "dif_diametro_pct": -0.9
+      },
+      {
+       "medida": "185/65R14",
+       "dif_diametro_pct": 2.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Comfort",
+     "oem": {
+      "medida": "185/60R14",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 578,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": 1.0
+      },
+      {
+       "medida": "195/60R14",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CORSASEDAN",
+    "CORSAHB",
+    "CORSA"
+   ]
+  },
+  {
+   "id": "chevrolet-equinox-2g",
+   "marca": "Chevrolet",
+   "modelo": "Equinox",
+   "segmento": "suv",
+   "anios": [
+    2010,
+    2017
+   ],
+   "alias": [
+    "EQUINOX",
+    "EQUINOX LS",
+    "EQUINOX LT",
+    "EQUINOX LTZ",
+    "EQUINOX PREMIER"
+   ],
+   "versiones": [
+    {
+     "nombre": "LS / LT",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    },
+    {
+     "nombre": "LTZ",
+     "oem": {
+      "medida": "235/55R18",
+      "carga": "100",
+      "carga_min": 100,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 716,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/55R18",
+       "dif_diametro_pct": -1.5
+      },
+      {
+       "medida": "225/60R18",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "EQUINOXPREMIER",
+    "EQUINOXLTZ",
+    "EQUINOXLS",
+    "EQUINOXLT",
+    "EQUINOX"
+   ]
+  },
+  {
+   "id": "chevrolet-equinox-3g",
+   "marca": "Chevrolet",
+   "modelo": "Equinox",
+   "segmento": "suv",
+   "anios": [
+    2018,
+    2024
+   ],
+   "alias": [
+    "EQUINOX",
+    "EQUINOX LS",
+    "EQUINOX LT",
+    "EQUINOX LTZ",
+    "EQUINOX PREMIER"
+   ],
+   "versiones": [
+    {
+     "nombre": "LS / LT",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    },
+    {
+     "nombre": "Premier",
+     "oem": {
+      "medida": "235/50R19",
+      "carga": "99",
+      "carga_min": 99,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 718,
+      "rin": "19"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/55R19",
+       "dif_diametro_pct": 1.7
+      },
+      {
+       "medida": "245/45R19",
+       "dif_diametro_pct": -2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "EQUINOXPREMIER",
+    "EQUINOXLTZ",
+    "EQUINOXLS",
+    "EQUINOXLT",
+    "EQUINOX"
+   ]
+  },
+  {
+   "id": "chevrolet-malibu-6g",
+   "marca": "Chevrolet",
+   "modelo": "Malibu",
+   "segmento": "auto",
+   "anios": [
+    2004,
+    2007
+   ],
+   "alias": [
+    "MALIBU",
+    "MALIBU LS",
+    "MALIBU LT",
+    "MALIBU LTZ",
+    "MALIBU PREMIER"
+   ],
+   "versiones": [
+    {
+     "nombre": "LS",
+     "oem": {
+      "medida": "205/65R15",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 648,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/65R15",
+       "dif_diametro_pct": -2.0
+      },
+      {
+       "medida": "215/60R15",
+       "dif_diametro_pct": -1.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "6a generación"
+    },
+    {
+     "nombre": "LT / LTZ",
+     "oem": {
+      "medida": "215/60R16",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 664,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "225/60R16",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "6a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MALIBUPREMIER",
+    "MALIBULTZ",
+    "MALIBULS",
+    "MALIBULT",
+    "MALIBU"
+   ]
+  },
+  {
+   "id": "chevrolet-malibu-7g",
+   "marca": "Chevrolet",
+   "modelo": "Malibu",
+   "segmento": "auto",
+   "anios": [
+    2008,
+    2012
+   ],
+   "alias": [
+    "MALIBU",
+    "MALIBU LS",
+    "MALIBU LT",
+    "MALIBU LTZ",
+    "MALIBU PREMIER"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "215/60R16",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 664,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "225/60R16",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "7a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MALIBUPREMIER",
+    "MALIBULTZ",
+    "MALIBULS",
+    "MALIBULT",
+    "MALIBU"
+   ]
+  },
+  {
+   "id": "chevrolet-malibu-8g",
+   "marca": "Chevrolet",
+   "modelo": "Malibu",
+   "segmento": "auto",
+   "anios": [
+    2013,
+    2015
+   ],
+   "alias": [
+    "MALIBU",
+    "MALIBU LS",
+    "MALIBU LT",
+    "MALIBU LTZ",
+    "MALIBU PREMIER"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "225/55R17",
+      "carga": "97",
+      "carga_min": 97,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 679,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R17",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "215/60R17",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "8a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MALIBUPREMIER",
+    "MALIBULTZ",
+    "MALIBULS",
+    "MALIBULT",
+    "MALIBU"
+   ]
+  },
+  {
+   "id": "chevrolet-malibu-9g",
+   "marca": "Chevrolet",
+   "modelo": "Malibu",
+   "segmento": "auto",
+   "anios": [
+    2016,
+    2024
+   ],
+   "alias": [
+    "MALIBU",
+    "MALIBU LS",
+    "MALIBU LT",
+    "MALIBU LTZ",
+    "MALIBU PREMIER"
+   ],
+   "versiones": [
+    {
+     "nombre": "LS",
+     "oem": {
+      "medida": "205/65R16",
+      "carga": "95",
+      "carga_min": 95,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 673,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/65R16",
+       "dif_diametro_pct": 1.9
+      },
+      {
+       "medida": "215/60R16",
+       "dif_diametro_pct": -1.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "9a generación"
+    },
+    {
+     "nombre": "LT",
+     "oem": {
+      "medida": "225/55R17",
+      "carga": "97",
+      "carga_min": 97,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 679,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R17",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "215/60R17",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "9a generación"
+    },
+    {
+     "nombre": "Premier",
+     "oem": {
+      "medida": "245/45R18",
+      "carga": "96",
+      "carga_min": 96,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 678,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/45R18",
+       "dif_diametro_pct": -1.3
+      },
+      {
+       "medida": "235/50R18",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "9a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MALIBUPREMIER",
+    "MALIBULTZ",
+    "MALIBULS",
+    "MALIBULT",
+    "MALIBU"
    ]
   },
   {
@@ -516,8 +1456,8 @@
    "alias_norm": [
     "SILVERADOCUSTOM",
     "SILVERADO1500",
-    "SILVERADOWT",
     "SILVERADOLT",
+    "SILVERADOWT",
     "SILVERADO",
     "CHEYENNE"
    ]
@@ -589,8 +1529,8 @@
    "alias_norm": [
     "SILVERADOCUSTOM",
     "SILVERADO1500",
-    "SILVERADOWT",
     "SILVERADOLT",
+    "SILVERADOWT",
     "SILVERADO",
     "CHEYENNE"
    ]
@@ -640,8 +1580,8 @@
    "verificado": false,
    "alias_norm": [
     "SILVERADO25003500HD",
-    "SILVERADO2500",
     "SILVERADO3500",
+    "SILVERADO2500",
     "CHEYENNE2500",
     "SILVERADOHD",
     "3500",
@@ -693,12 +1633,245 @@
    "verificado": false,
    "alias_norm": [
     "SILVERADO25003500HD",
-    "SILVERADO2500",
     "SILVERADO3500",
+    "SILVERADO2500",
     "CHEYENNE2500",
     "SILVERADOHD",
     "3500",
     "2500"
+   ]
+  },
+  {
+   "id": "chevrolet-sonic",
+   "marca": "Chevrolet",
+   "modelo": "Sonic",
+   "segmento": "auto",
+   "anios": [
+    2012,
+    2017
+   ],
+   "alias": [
+    "SONIC",
+    "SONIC LT",
+    "SONIC LTZ"
+   ],
+   "versiones": [
+    {
+     "nombre": "LS / LT",
+     "oem": {
+      "medida": "195/65R15",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 634,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/65R15",
+       "dif_diametro_pct": -2.0
+      },
+      {
+       "medida": "205/60R15",
+       "dif_diametro_pct": -1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "LTZ",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SONICLTZ",
+    "SONICLT",
+    "SONIC"
+   ]
+  },
+  {
+   "id": "chevrolet-spark-m300",
+   "marca": "Chevrolet",
+   "modelo": "Spark",
+   "segmento": "auto",
+   "anios": [
+    2011,
+    2015
+   ],
+   "alias": [
+    "SPARK",
+    "SPARK LT",
+    "SPARK LTZ",
+    "SPARK CLASSIC",
+    "MATIZ"
+   ],
+   "versiones": [
+    {
+     "nombre": "LS / LT",
+     "oem": {
+      "medida": "155/70R14",
+      "carga": "77",
+      "carga_min": 77,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 573,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "165/70R14",
+       "dif_diametro_pct": 2.4
+      },
+      {
+       "medida": "165/65R14",
+       "dif_diametro_pct": -0.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "LTZ",
+     "oem": {
+      "medida": "165/60R15",
+      "carga": "77",
+      "carga_min": 77,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 579,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/60R15",
+       "dif_diametro_pct": 2.1
+      },
+      {
+       "medida": "165/65R15",
+       "dif_diametro_pct": 2.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SPARKCLASSIC",
+    "SPARKLTZ",
+    "SPARKLT",
+    "MATIZ",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "chevrolet-spark-m400",
+   "marca": "Chevrolet",
+   "modelo": "Spark",
+   "segmento": "auto",
+   "anios": [
+    2016,
+    2022
+   ],
+   "alias": [
+    "SPARK",
+    "SPARK LT",
+    "SPARK LTZ",
+    "SPARK CLASSIC",
+    "MATIZ"
+   ],
+   "versiones": [
+    {
+     "nombre": "LT",
+     "oem": {
+      "medida": "165/65R14",
+      "carga": "79",
+      "carga_min": 79,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 570,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": 2.3
+      },
+      {
+       "medida": "165/70R14",
+       "dif_diametro_pct": 2.9
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "LTZ / Activ",
+     "oem": {
+      "medida": "185/55R15",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 584,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": 1.9
+      },
+      {
+       "medida": "195/50R15",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SPARKCLASSIC",
+    "SPARKLTZ",
+    "SPARKLT",
+    "MATIZ",
+    "SPARK"
    ]
   },
   {
@@ -853,7 +2026,7 @@
    "modelo": "Tornado (pickup)",
    "segmento": "pickup",
    "anios": [
-    2016,
+    2004,
     2020
    ],
    "alias": [
@@ -891,8 +2064,8 @@
    "verificado": false,
    "alias_norm": [
     "TORNADOPICKUP",
-    "TORNADOLS",
     "TORNADOLT",
+    "TORNADOLS",
     "TORNADO"
    ]
   },
@@ -933,8 +2106,875 @@
    "verificado": false,
    "alias_norm": [
     "TORNADOCARGO",
-    "TORNADOVAN",
-    "VANTORNADO"
+    "VANTORNADO",
+    "TORNADOVAN"
+   ]
+  },
+  {
+   "id": "chevrolet-tracker-2021",
+   "marca": "Chevrolet",
+   "modelo": "Tracker",
+   "segmento": "suv",
+   "anios": [
+    2021,
+    2026
+   ],
+   "alias": [
+    "TRACKER",
+    "TRACKER LS",
+    "TRACKER LT",
+    "TRACKER PREMIER",
+    "TRACKER RS"
+   ],
+   "versiones": [
+    {
+     "nombre": "LS / LT",
+     "oem": {
+      "medida": "215/60R16",
+      "carga": "95",
+      "carga_min": 95,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 664,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "225/60R16",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Premier / RS",
+     "oem": {
+      "medida": "215/55R17",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 668,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R17",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "225/55R17",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "TRACKERPREMIER",
+    "TRACKERLS",
+    "TRACKERLT",
+    "TRACKERRS",
+    "TRACKER"
+   ]
+  },
+  {
+   "id": "chevrolet-trax",
+   "marca": "Chevrolet",
+   "modelo": "Trax",
+   "segmento": "suv",
+   "anios": [
+    2013,
+    2020
+   ],
+   "alias": [
+    "TRAX",
+    "TRAX LS",
+    "TRAX LT",
+    "TRAX LTZ"
+   ],
+   "versiones": [
+    {
+     "nombre": "LS / LT",
+     "oem": {
+      "medida": "215/70R16",
+      "carga": "100",
+      "carga_min": 100,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 707,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/65R16",
+       "dif_diametro_pct": -1.2
+      },
+      {
+       "medida": "205/75R16",
+       "dif_diametro_pct": 0.9
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "LTZ",
+     "oem": {
+      "medida": "215/55R18",
+      "carga": "95",
+      "carga_min": 95,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 694,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/55R18",
+       "dif_diametro_pct": 1.6
+      },
+      {
+       "medida": "225/50R18",
+       "dif_diametro_pct": -1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "TRAXLTZ",
+    "TRAXLS",
+    "TRAXLT",
+    "TRAX"
+   ]
+  },
+  {
+   "id": "chrysler-town-country",
+   "marca": "Chrysler",
+   "modelo": "Town & Country",
+   "segmento": "van",
+   "anios": [
+    2008,
+    2016
+   ],
+   "alias": [
+    "TOWN & COUNTRY",
+    "TOWN COUNTRY",
+    "TOWN AND COUNTRY",
+    "TOWN&COUNTRY"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "TOWNANDCOUNTRY",
+    "TOWNCOUNTRY"
+   ]
+  },
+  {
+   "id": "dodge-atos",
+   "marca": "Dodge",
+   "modelo": "Atos",
+   "segmento": "auto",
+   "anios": [
+    2001,
+    2012
+   ],
+   "alias": [
+    "ATOS",
+    "ATOS GL",
+    "ATOS GLS"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "155/70R13",
+      "carga": "75",
+      "carga_min": 75,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 547,
+      "rin": "13"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "165/70R13",
+       "dif_diametro_pct": 2.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Hyundai Atos"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ATOSGLS",
+    "ATOSGL",
+    "ATOS"
+   ]
+  },
+  {
+   "id": "dodge-attitude-1",
+   "marca": "Dodge",
+   "modelo": "Attitude",
+   "segmento": "auto",
+   "anios": [
+    2006,
+    2014
+   ],
+   "alias": [
+    "ATTITUDE",
+    "ATITUDE",
+    "ATTITUDE SE",
+    "ATTITUDE SXT"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/65R14",
+      "carga": "86",
+      "carga_min": 86,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 596,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/70R14",
+       "dif_diametro_pct": 0.8
+      },
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": -2.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Hyundai Accent"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ATTITUDESXT",
+    "ATTITUDESE",
+    "ATTITUDE",
+    "ATITUDE"
+   ]
+  },
+  {
+   "id": "dodge-attitude-2",
+   "marca": "Dodge",
+   "modelo": "Attitude",
+   "segmento": "auto",
+   "anios": [
+    2015,
+    2024
+   ],
+   "alias": [
+    "ATTITUDE",
+    "ATITUDE",
+    "ATTITUDE SE",
+    "ATTITUDE SXT"
+   ],
+   "versiones": [
+    {
+     "nombre": "SE",
+     "oem": {
+      "medida": "175/65R14",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 583,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/60R14",
+       "dif_diametro_pct": -0.9
+      },
+      {
+       "medida": "185/65R14",
+       "dif_diametro_pct": 2.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Mitsubishi Mirage G4"
+    },
+    {
+     "nombre": "SXT",
+     "oem": {
+      "medida": "185/55R15",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 584,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": 1.9
+      },
+      {
+       "medida": "195/50R15",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Mitsubishi Mirage G4"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ATTITUDESXT",
+    "ATTITUDESE",
+    "ATTITUDE",
+    "ATITUDE"
+   ]
+  },
+  {
+   "id": "dodge-grand-caravan",
+   "marca": "Dodge",
+   "modelo": "Grand Caravan",
+   "segmento": "van",
+   "anios": [
+    2008,
+    2020
+   ],
+   "alias": [
+    "GRAND CARAVAN",
+    "CARAVAN",
+    "GRANDCARAVAN",
+    "CARAVAN SXT"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "GRANDCARAVAN",
+    "CARAVANSXT",
+    "CARAVAN"
+   ]
+  },
+  {
+   "id": "dodge-journey",
+   "marca": "Dodge",
+   "modelo": "Journey",
+   "segmento": "suv",
+   "anios": [
+    2009,
+    2020
+   ],
+   "alias": [
+    "JOURNEY",
+    "JOURNEY SXT",
+    "JOURNEY RT",
+    "JOURNEY SE"
+   ],
+   "versiones": [
+    {
+     "nombre": "SE / SXT",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "R/T / Crossroad",
+     "oem": {
+      "medida": "225/55R19",
+      "carga": "99",
+      "carga_min": 99,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 730,
+      "rin": "19"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/50R19",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "235/55R19",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "JOURNEYSXT",
+    "JOURNEYRT",
+    "JOURNEYSE",
+    "JOURNEY"
+   ]
+  },
+  {
+   "id": "dodge-neon-1",
+   "marca": "Dodge",
+   "modelo": "Neon",
+   "segmento": "auto",
+   "anios": [
+    1995,
+    2005
+   ],
+   "alias": [
+    "NEON",
+    "NEON SE",
+    "NEON SXT",
+    "NEON RT"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/65R14",
+      "carga": "86",
+      "carga_min": 86,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 596,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/70R14",
+       "dif_diametro_pct": 0.8
+      },
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": -2.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Neon anterior"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "NEONSXT",
+    "NEONSE",
+    "NEONRT",
+    "NEON"
+   ]
+  },
+  {
+   "id": "dodge-neon-2",
+   "marca": "Dodge",
+   "modelo": "Neon",
+   "segmento": "auto",
+   "anios": [
+    2017,
+    2020
+   ],
+   "alias": [
+    "NEON",
+    "NEON SE",
+    "NEON SXT",
+    "NEON RT"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Neon (Fiat Tipo)"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "NEONSXT",
+    "NEONSE",
+    "NEONRT",
+    "NEON"
+   ]
+  },
+  {
+   "id": "dodge-stratus",
+   "marca": "Dodge",
+   "modelo": "Stratus",
+   "segmento": "auto",
+   "anios": [
+    1995,
+    2006
+   ],
+   "alias": [
+    "STRATUS",
+    "STRATUS SE",
+    "STRATUS ES"
+   ],
+   "versiones": [
+    {
+     "nombre": "Rin 14",
+     "oem": {
+      "medida": "195/70R14",
+      "carga": "90",
+      "carga_min": 90,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 629,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/70R14",
+       "dif_diametro_pct": -2.2
+      },
+      {
+       "medida": "205/70R14",
+       "dif_diametro_pct": 2.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Rin 15",
+     "oem": {
+      "medida": "205/65R15",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 648,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/65R15",
+       "dif_diametro_pct": -2.0
+      },
+      {
+       "medida": "215/60R15",
+       "dif_diametro_pct": -1.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "STRATUSES",
+    "STRATUSSE",
+    "STRATUS"
+   ]
+  },
+  {
+   "id": "ford-econoline",
+   "marca": "Ford",
+   "modelo": "Econoline E-350",
+   "segmento": "van",
+   "anios": [
+    1992,
+    2014
+   ],
+   "alias": [
+    "ECONOLINE E-350",
+    "E350",
+    "E-350",
+    "E 350",
+    "ECONOLINE",
+    "VAN",
+    "E250",
+    "CLUB WAGON"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "LT225/75R16",
+      "carga": "115/112",
+      "carga_min": 115,
+      "velocidad": "R",
+      "tipo": "LT",
+      "diametro_mm": 744,
+      "rin": "16"
+     },
+     "requiere_carga": true,
+     "equivalentes": [
+      {
+       "medida": "215/75R16C",
+       "dif_diametro_pct": -2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta LT de carga."
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ECONOLINEE350",
+    "CLUBWAGON",
+    "ECONOLINE",
+    "E250",
+    "E350",
+    "VAN"
+   ]
+  },
+  {
+   "id": "ford-edge-1g",
+   "marca": "Ford",
+   "modelo": "Edge",
+   "segmento": "suv",
+   "anios": [
+    2007,
+    2014
+   ],
+   "alias": [
+    "EDGE",
+    "EDGE SEL",
+    "EDGE LIMITED",
+    "EDGE TITANIUM",
+    "EDGE SPORT"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "245/60R18",
+      "carga": "105",
+      "carga_min": 105,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 751,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/60R18",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "235/65R18",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "1a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "EDGETITANIUM",
+    "EDGELIMITED",
+    "EDGESPORT",
+    "EDGESEL",
+    "EDGE"
+   ]
+  },
+  {
+   "id": "ford-edge-2g",
+   "marca": "Ford",
+   "modelo": "Edge",
+   "segmento": "suv",
+   "anios": [
+    2015,
+    2023
+   ],
+   "alias": [
+    "EDGE",
+    "EDGE SEL",
+    "EDGE LIMITED",
+    "EDGE TITANIUM",
+    "EDGE SPORT"
+   ],
+   "versiones": [
+    {
+     "nombre": "SEL",
+     "oem": {
+      "medida": "245/60R18",
+      "carga": "105",
+      "carga_min": 105,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 751,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/60R18",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "235/65R18",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    },
+    {
+     "nombre": "Titanium / ST",
+     "oem": {
+      "medida": "245/50R20",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 753,
+      "rin": "20"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/55R20",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "255/50R20",
+       "dif_diametro_pct": 1.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "EDGETITANIUM",
+    "EDGELIMITED",
+    "EDGESPORT",
+    "EDGESEL",
+    "EDGE"
    ]
   },
   {
@@ -983,8 +3023,8 @@
     "ESCAPETITANIUM",
     "ESCAPELIMITED",
     "ESCAPEHYBRID",
-    "ESCAPEXLT",
     "ESCAPEXLS",
+    "ESCAPEXLT",
     "ESCAPE"
    ]
   },
@@ -1034,8 +3074,8 @@
     "ESCAPETITANIUM",
     "ESCAPELIMITED",
     "ESCAPEHYBRID",
-    "ESCAPEXLT",
     "ESCAPEXLS",
+    "ESCAPEXLT",
     "ESCAPE"
    ]
   },
@@ -1107,8 +3147,8 @@
     "ESCAPETITANIUM",
     "ESCAPELIMITED",
     "ESCAPEHYBRID",
-    "ESCAPEXLT",
     "ESCAPEXLS",
+    "ESCAPEXLT",
     "ESCAPE"
    ]
   },
@@ -1180,9 +3220,269 @@
     "ESCAPETITANIUM",
     "ESCAPELIMITED",
     "ESCAPEHYBRID",
-    "ESCAPEXLT",
     "ESCAPEXLS",
+    "ESCAPEXLT",
     "ESCAPE"
+   ]
+  },
+  {
+   "id": "ford-explorer-3g",
+   "marca": "Ford",
+   "modelo": "Explorer",
+   "segmento": "suv",
+   "anios": [
+    2002,
+    2005
+   ],
+   "alias": [
+    "EXPLORER",
+    "EXPLORER XLT",
+    "EXPLORER LIMITED",
+    "EXPLORER SPORT",
+    "EXPLORER PLATINUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "255/70R16",
+      "carga": "109",
+      "carga_min": 109,
+      "velocidad": "S",
+      "tipo": "P",
+      "diametro_mm": 763,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "245/75R16",
+       "dif_diametro_pct": 1.4
+      },
+      {
+       "medida": "245/70R16",
+       "dif_diametro_pct": -1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "EXPLORERPLATINUM",
+    "EXPLORERLIMITED",
+    "EXPLORERSPORT",
+    "EXPLORERXLT",
+    "EXPLORER"
+   ]
+  },
+  {
+   "id": "ford-explorer-4g",
+   "marca": "Ford",
+   "modelo": "Explorer",
+   "segmento": "suv",
+   "anios": [
+    2006,
+    2010
+   ],
+   "alias": [
+    "EXPLORER",
+    "EXPLORER XLT",
+    "EXPLORER LIMITED",
+    "EXPLORER SPORT",
+    "EXPLORER PLATINUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "245/65R17",
+      "carga": "105",
+      "carga_min": 105,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 750,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "255/60R17",
+       "dif_diametro_pct": -1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "4a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "EXPLORERPLATINUM",
+    "EXPLORERLIMITED",
+    "EXPLORERSPORT",
+    "EXPLORERXLT",
+    "EXPLORER"
+   ]
+  },
+  {
+   "id": "ford-explorer-5g",
+   "marca": "Ford",
+   "modelo": "Explorer",
+   "segmento": "suv",
+   "anios": [
+    2011,
+    2019
+   ],
+   "alias": [
+    "EXPLORER",
+    "EXPLORER XLT",
+    "EXPLORER LIMITED",
+    "EXPLORER SPORT",
+    "EXPLORER PLATINUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "XLT",
+     "oem": {
+      "medida": "245/60R18",
+      "carga": "104",
+      "carga_min": 104,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 751,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/60R18",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "235/65R18",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "5a generación"
+    },
+    {
+     "nombre": "Limited / Sport",
+     "oem": {
+      "medida": "255/50R20",
+      "carga": "105",
+      "carga_min": 105,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 763,
+      "rin": "20"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "265/50R20",
+       "dif_diametro_pct": 1.3
+      },
+      {
+       "medida": "245/50R20",
+       "dif_diametro_pct": -1.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "5a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "EXPLORERPLATINUM",
+    "EXPLORERLIMITED",
+    "EXPLORERSPORT",
+    "EXPLORERXLT",
+    "EXPLORER"
+   ]
+  },
+  {
+   "id": "ford-explorer-6g",
+   "marca": "Ford",
+   "modelo": "Explorer",
+   "segmento": "suv",
+   "anios": [
+    2020,
+    2026
+   ],
+   "alias": [
+    "EXPLORER",
+    "EXPLORER XLT",
+    "EXPLORER LIMITED",
+    "EXPLORER SPORT",
+    "EXPLORER PLATINUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "XLT",
+     "oem": {
+      "medida": "255/65R18",
+      "carga": "111",
+      "carga_min": 111,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 789,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "265/60R18",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "265/65R18",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "6a generación"
+    },
+    {
+     "nombre": "Limited / Platinum",
+     "oem": {
+      "medida": "255/55R20",
+      "carga": "107",
+      "carga_min": 107,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 788,
+      "rin": "20"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "265/50R20",
+       "dif_diametro_pct": -2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "6a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "EXPLORERPLATINUM",
+    "EXPLORERLIMITED",
+    "EXPLORERSPORT",
+    "EXPLORERXLT",
+    "EXPLORER"
    ]
   },
   {
@@ -1560,6 +3860,321 @@
    ]
   },
   {
+   "id": "ford-fiesta-mk5",
+   "marca": "Ford",
+   "modelo": "Fiesta",
+   "segmento": "auto",
+   "anios": [
+    2003,
+    2010
+   ],
+   "alias": [
+    "FIESTA",
+    "FIESTA SE",
+    "FIESTA S",
+    "FIESTA ST",
+    "FIESTA IKON",
+    "IKON"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/60R14",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 578,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": 1.0
+      },
+      {
+       "medida": "195/60R14",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "FIESTAIKON",
+    "FIESTASE",
+    "FIESTAST",
+    "FIESTAS",
+    "FIESTA",
+    "IKON"
+   ]
+  },
+  {
+   "id": "ford-fiesta-mk6",
+   "marca": "Ford",
+   "modelo": "Fiesta",
+   "segmento": "auto",
+   "anios": [
+    2011,
+    2019
+   ],
+   "alias": [
+    "FIESTA",
+    "FIESTA SE",
+    "FIESTA S",
+    "FIESTA ST",
+    "FIESTA IKON",
+    "IKON"
+   ],
+   "versiones": [
+    {
+     "nombre": "S / SE",
+     "oem": {
+      "medida": "185/60R15",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 603,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": -1.2
+      },
+      {
+       "medida": "195/60R15",
+       "dif_diametro_pct": 2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Titanium",
+     "oem": {
+      "medida": "195/50R16",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 601,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/55R16",
+       "dif_diametro_pct": 1.4
+      },
+      {
+       "medida": "205/50R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "FIESTAIKON",
+    "FIESTASE",
+    "FIESTAST",
+    "FIESTAS",
+    "FIESTA",
+    "IKON"
+   ]
+  },
+  {
+   "id": "ford-focus-1g",
+   "marca": "Ford",
+   "modelo": "Focus",
+   "segmento": "auto",
+   "anios": [
+    2000,
+    2007
+   ],
+   "alias": [
+    "FOCUS",
+    "FOCUS SE",
+    "FOCUS TITANIUM",
+    "FOCUS ST"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "195/60R15",
+      "carga": "88",
+      "carga_min": 88,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 615,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/60R15",
+       "dif_diametro_pct": -2.0
+      },
+      {
+       "medida": "185/65R15",
+       "dif_diametro_pct": 1.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "1a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "FOCUSTITANIUM",
+    "FOCUSST",
+    "FOCUSSE",
+    "FOCUS"
+   ]
+  },
+  {
+   "id": "ford-focus-2g",
+   "marca": "Ford",
+   "modelo": "Focus",
+   "segmento": "auto",
+   "anios": [
+    2008,
+    2011
+   ],
+   "alias": [
+    "FOCUS",
+    "FOCUS SE",
+    "FOCUS TITANIUM",
+    "FOCUS ST"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "FOCUSTITANIUM",
+    "FOCUSST",
+    "FOCUSSE",
+    "FOCUS"
+   ]
+  },
+  {
+   "id": "ford-focus-3g",
+   "marca": "Ford",
+   "modelo": "Focus",
+   "segmento": "auto",
+   "anios": [
+    2012,
+    2018
+   ],
+   "alias": [
+    "FOCUS",
+    "FOCUS SE",
+    "FOCUS TITANIUM",
+    "FOCUS ST"
+   ],
+   "versiones": [
+    {
+     "nombre": "S / SE",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    },
+    {
+     "nombre": "Titanium",
+     "oem": {
+      "medida": "215/50R17",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 647,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/45R17",
+       "dif_diametro_pct": -1.9
+      },
+      {
+       "medida": "205/55R17",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "FOCUSTITANIUM",
+    "FOCUSST",
+    "FOCUSSE",
+    "FOCUS"
+   ]
+  },
+  {
    "id": "ford-ranger",
    "marca": "Ford",
    "modelo": "Ranger",
@@ -1742,8 +4357,412 @@
    "alias_norm": [
     "SIERRADENALI",
     "SIERRA1500",
-    "DENALI",
-    "SIERRA"
+    "SIERRA",
+    "DENALI"
+   ]
+  },
+  {
+   "id": "gmc-terrain-1g",
+   "marca": "GMC",
+   "modelo": "Terrain",
+   "segmento": "suv",
+   "anios": [
+    2010,
+    2017
+   ],
+   "alias": [
+    "TERRAIN",
+    "TERRAIN SLE",
+    "TERRAIN SLT",
+    "TERRAIN DENALI"
+   ],
+   "versiones": [
+    {
+     "nombre": "SLE",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "SLT / Denali",
+     "oem": {
+      "medida": "235/55R18",
+      "carga": "100",
+      "carga_min": 100,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 716,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/55R18",
+       "dif_diametro_pct": -1.5
+      },
+      {
+       "medida": "225/60R18",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "TERRAINDENALI",
+    "TERRAINSLE",
+    "TERRAINSLT",
+    "TERRAIN"
+   ]
+  },
+  {
+   "id": "gmc-terrain-2g",
+   "marca": "GMC",
+   "modelo": "Terrain",
+   "segmento": "suv",
+   "anios": [
+    2018,
+    2026
+   ],
+   "alias": [
+    "TERRAIN",
+    "TERRAIN SLE",
+    "TERRAIN SLT",
+    "TERRAIN DENALI"
+   ],
+   "versiones": [
+    {
+     "nombre": "SLE",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "SLT / Denali",
+     "oem": {
+      "medida": "235/50R19",
+      "carga": "99",
+      "carga_min": 99,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 718,
+      "rin": "19"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/55R19",
+       "dif_diametro_pct": 1.7
+      },
+      {
+       "medida": "245/45R19",
+       "dif_diametro_pct": -2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "TERRAINDENALI",
+    "TERRAINSLE",
+    "TERRAINSLT",
+    "TERRAIN"
+   ]
+  },
+  {
+   "id": "honda-accord-8g",
+   "marca": "Honda",
+   "modelo": "Accord",
+   "segmento": "auto",
+   "anios": [
+    2008,
+    2012
+   ],
+   "alias": [
+    "ACCORD",
+    "ACCORD EX",
+    "ACCORD LX",
+    "ACCORD EXL",
+    "ACCORD TOURING"
+   ],
+   "versiones": [
+    {
+     "nombre": "LX",
+     "oem": {
+      "medida": "215/60R16",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 664,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "225/60R16",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "EX / EXL",
+     "oem": {
+      "medida": "225/50R17",
+      "carga": "93",
+      "carga_min": 93,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 657,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "215/50R17",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ACCORDTOURING",
+    "ACCORDEXL",
+    "ACCORDEX",
+    "ACCORDLX",
+    "ACCORD"
+   ]
+  },
+  {
+   "id": "honda-brv",
+   "marca": "Honda",
+   "modelo": "BR-V",
+   "segmento": "suv",
+   "anios": [
+    2017,
+    2022
+   ],
+   "alias": [
+    "BR-V",
+    "BRV",
+    "BR V"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "195/60R16",
+      "carga": "89",
+      "carga_min": 89,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 640,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R16",
+       "dif_diametro_pct": -1.3
+      },
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": 1.9
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "BRV"
+   ]
+  },
+  {
+   "id": "honda-crv-3g",
+   "marca": "Honda",
+   "modelo": "CR-V",
+   "segmento": "suv",
+   "anios": [
+    2007,
+    2011
+   ],
+   "alias": [
+    "CR-V",
+    "CRV",
+    "CR V",
+    "CRV HYBRID"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CRVHYBRID",
+    "CRV"
+   ]
+  },
+  {
+   "id": "honda-crv-4g",
+   "marca": "Honda",
+   "modelo": "CR-V",
+   "segmento": "suv",
+   "anios": [
+    2012,
+    2016
+   ],
+   "alias": [
+    "CR-V",
+    "CRV",
+    "CR V",
+    "CRV HYBRID"
+   ],
+   "versiones": [
+    {
+     "nombre": "LX",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "4a generación"
+    },
+    {
+     "nombre": "EX / EXL",
+     "oem": {
+      "medida": "225/60R18",
+      "carga": "100",
+      "carga_min": 100,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 727,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/60R18",
+       "dif_diametro_pct": 1.7
+      },
+      {
+       "medida": "235/55R18",
+       "dif_diametro_pct": -1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "4a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CRVHYBRID",
+    "CRV"
    ]
   },
   {
@@ -1859,6 +4878,715 @@
    ]
   },
   {
+   "id": "honda-city",
+   "marca": "Honda",
+   "modelo": "City",
+   "segmento": "auto",
+   "anios": [
+    2014,
+    2026
+   ],
+   "alias": [
+    "CITY",
+    "CITY LX",
+    "CITY EX",
+    "CITY PRIME"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/55R16",
+      "carga": "83",
+      "carga_min": 83,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 610,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "195/50R16",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CITYPRIME",
+    "CITYEX",
+    "CITYLX",
+    "CITY"
+   ]
+  },
+  {
+   "id": "honda-civic-8g",
+   "marca": "Honda",
+   "modelo": "Civic",
+   "segmento": "auto",
+   "anios": [
+    2006,
+    2011
+   ],
+   "alias": [
+    "CIVIC",
+    "CIVIC EX",
+    "CIVIC LX",
+    "CIVIC TURBO",
+    "CIVIC SI",
+    "CIVIC TOURING",
+    "CIVIC I-STYLE"
+   ],
+   "versiones": [
+    {
+     "nombre": "LX",
+     "oem": {
+      "medida": "195/65R15",
+      "carga": "89",
+      "carga_min": 89,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 634,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/65R15",
+       "dif_diametro_pct": -2.0
+      },
+      {
+       "medida": "205/60R15",
+       "dif_diametro_pct": -1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "8a generación"
+    },
+    {
+     "nombre": "EX",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "89",
+      "carga_min": 89,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "8a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CIVICTOURING",
+    "CIVICISTYLE",
+    "CIVICTURBO",
+    "CIVICLX",
+    "CIVICEX",
+    "CIVICSI",
+    "CIVIC"
+   ]
+  },
+  {
+   "id": "honda-civic-9g",
+   "marca": "Honda",
+   "modelo": "Civic",
+   "segmento": "auto",
+   "anios": [
+    2012,
+    2015
+   ],
+   "alias": [
+    "CIVIC",
+    "CIVIC EX",
+    "CIVIC LX",
+    "CIVIC TURBO",
+    "CIVIC SI",
+    "CIVIC TOURING",
+    "CIVIC I-STYLE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "9a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CIVICTOURING",
+    "CIVICISTYLE",
+    "CIVICTURBO",
+    "CIVICLX",
+    "CIVICEX",
+    "CIVICSI",
+    "CIVIC"
+   ]
+  },
+  {
+   "id": "honda-civic-10g",
+   "marca": "Honda",
+   "modelo": "Civic",
+   "segmento": "auto",
+   "anios": [
+    2016,
+    2021
+   ],
+   "alias": [
+    "CIVIC",
+    "CIVIC EX",
+    "CIVIC LX",
+    "CIVIC TURBO",
+    "CIVIC SI",
+    "CIVIC TOURING",
+    "CIVIC I-STYLE"
+   ],
+   "versiones": [
+    {
+     "nombre": "EX / i-Style",
+     "oem": {
+      "medida": "215/55R16",
+      "carga": "93",
+      "carga_min": 93,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 643,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "10a generación"
+    },
+    {
+     "nombre": "Turbo / Touring",
+     "oem": {
+      "medida": "215/50R17",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 647,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/45R17",
+       "dif_diametro_pct": -1.9
+      },
+      {
+       "medida": "205/55R17",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "10a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CIVICTOURING",
+    "CIVICISTYLE",
+    "CIVICTURBO",
+    "CIVICLX",
+    "CIVICEX",
+    "CIVICSI",
+    "CIVIC"
+   ]
+  },
+  {
+   "id": "honda-civic-11g",
+   "marca": "Honda",
+   "modelo": "Civic",
+   "segmento": "auto",
+   "anios": [
+    2022,
+    2026
+   ],
+   "alias": [
+    "CIVIC",
+    "CIVIC EX",
+    "CIVIC LX",
+    "CIVIC TURBO",
+    "CIVIC SI",
+    "CIVIC TOURING",
+    "CIVIC I-STYLE"
+   ],
+   "versiones": [
+    {
+     "nombre": "i-Style",
+     "oem": {
+      "medida": "215/55R16",
+      "carga": "93",
+      "carga_min": 93,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 643,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "11a generación"
+    },
+    {
+     "nombre": "Touring",
+     "oem": {
+      "medida": "235/40R18",
+      "carga": "95",
+      "carga_min": 95,
+      "velocidad": "W",
+      "tipo": "P",
+      "diametro_mm": 645,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/45R18",
+       "dif_diametro_pct": 2.2
+      },
+      {
+       "medida": "245/40R18",
+       "dif_diametro_pct": 1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "11a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CIVICTOURING",
+    "CIVICISTYLE",
+    "CIVICTURBO",
+    "CIVICLX",
+    "CIVICEX",
+    "CIVICSI",
+    "CIVIC"
+   ]
+  },
+  {
+   "id": "honda-fit-2g",
+   "marca": "Honda",
+   "modelo": "Fit",
+   "segmento": "auto",
+   "anios": [
+    2009,
+    2014
+   ],
+   "alias": [
+    "FIT",
+    "FIT LX",
+    "FIT EX",
+    "FIT SPORT",
+    "FIT HIT"
+   ],
+   "versiones": [
+    {
+     "nombre": "LX",
+     "oem": {
+      "medida": "175/65R15",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 608,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/60R15",
+       "dif_diametro_pct": -0.9
+      },
+      {
+       "medida": "185/65R15",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Sport / EX",
+     "oem": {
+      "medida": "185/55R16",
+      "carga": "83",
+      "carga_min": 83,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 610,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "195/50R16",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "FITSPORT",
+    "FITHIT",
+    "FITEX",
+    "FITLX",
+    "FIT"
+   ]
+  },
+  {
+   "id": "honda-fit-3g",
+   "marca": "Honda",
+   "modelo": "Fit",
+   "segmento": "auto",
+   "anios": [
+    2015,
+    2020
+   ],
+   "alias": [
+    "FIT",
+    "FIT LX",
+    "FIT EX",
+    "FIT SPORT",
+    "FIT HIT"
+   ],
+   "versiones": [
+    {
+     "nombre": "Fun / Cool",
+     "oem": {
+      "medida": "185/60R15",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 603,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": -1.2
+      },
+      {
+       "medida": "195/60R15",
+       "dif_diametro_pct": 2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Hit / Sport",
+     "oem": {
+      "medida": "185/55R16",
+      "carga": "83",
+      "carga_min": 83,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 610,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "195/50R16",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "FITSPORT",
+    "FITHIT",
+    "FITEX",
+    "FITLX",
+    "FIT"
+   ]
+  },
+  {
+   "id": "honda-hrv-2g",
+   "marca": "Honda",
+   "modelo": "HR-V",
+   "segmento": "suv",
+   "anios": [
+    2016,
+    2021
+   ],
+   "alias": [
+    "HR-V",
+    "HRV",
+    "HR V"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "215/55R17",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 668,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R17",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "225/55R17",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "HRV"
+   ]
+  },
+  {
+   "id": "honda-hrv-3g",
+   "marca": "Honda",
+   "modelo": "HR-V",
+   "segmento": "suv",
+   "anios": [
+    2022,
+    2026
+   ],
+   "alias": [
+    "HR-V",
+    "HRV",
+    "HR V"
+   ],
+   "versiones": [
+    {
+     "nombre": "Uniq",
+     "oem": {
+      "medida": "215/60R17",
+      "carga": "96",
+      "carga_min": 96,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 690,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/60R17",
+       "dif_diametro_pct": 1.7
+      },
+      {
+       "medida": "225/55R17",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Touring",
+     "oem": {
+      "medida": "225/50R18",
+      "carga": "95",
+      "carga_min": 95,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 682,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/45R18",
+       "dif_diametro_pct": -2.0
+      },
+      {
+       "medida": "235/50R18",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "HRV"
+   ]
+  },
+  {
+   "id": "hyundai-santafe-3g",
+   "marca": "Hyundai",
+   "modelo": "Santa Fe",
+   "segmento": "suv",
+   "anios": [
+    2013,
+    2018
+   ],
+   "alias": [
+    "SANTA FE",
+    "SANTAFE",
+    "SANTA FE SPORT"
+   ],
+   "versiones": [
+    {
+     "nombre": "GLS",
+     "oem": {
+      "medida": "235/65R17",
+      "carga": "104",
+      "carga_min": 104,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 737,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/65R17",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "245/65R17",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Limited",
+     "oem": {
+      "medida": "235/60R18",
+      "carga": "103",
+      "carga_min": 103,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 739,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/60R18",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "245/60R18",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SANTAFESPORT",
+    "SANTAFE"
+   ]
+  },
+  {
    "id": "isuzu-dmax",
    "marca": "Isuzu",
    "modelo": "D-Max",
@@ -1901,6 +5629,52 @@
    "alias_norm": [
     "DMAXISUZU",
     "DMAX"
+   ]
+  },
+  {
+   "id": "isuzu-elf300",
+   "marca": "Isuzu",
+   "modelo": "ELF 300",
+   "segmento": "carga",
+   "anios": [
+    2008,
+    2026
+   ],
+   "alias": [
+    "ELF 300",
+    "ELF300",
+    "ELF",
+    "ELF 300 CHASIS"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "205/75R16C",
+      "carga": "110/108",
+      "carga_min": 110,
+      "velocidad": "R",
+      "tipo": "C",
+      "diametro_mm": 714,
+      "rin": "16"
+     },
+     "requiere_carga": true,
+     "equivalentes": [
+      {
+       "medida": "215/75R16C",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta de carga (C). Rodada doble atrás."
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ELF300CHASIS",
+    "ELF300",
+    "ELF"
    ]
   },
   {
@@ -1950,6 +5724,970 @@
     "FRISON",
     "JACT8",
     "T8"
+   ]
+  },
+  {
+   "id": "jeep-cherokee-kj",
+   "marca": "Jeep",
+   "modelo": "Cherokee",
+   "segmento": "suv",
+   "anios": [
+    2002,
+    2007
+   ],
+   "alias": [
+    "CHEROKEE",
+    "CHEROKE",
+    "LIBERTY",
+    "CHEROKEE SPORT",
+    "CHEROKEE LIMITED",
+    "CHEROKEE LATITUDE",
+    "CHEROKEE TRAILHAWK"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "235/70R16",
+      "carga": "104",
+      "carga_min": 104,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 735,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "245/70R16",
+       "dif_diametro_pct": 1.9
+      },
+      {
+       "medida": "225/75R16",
+       "dif_diametro_pct": 1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Liberty / Cherokee KJ"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CHEROKEETRAILHAWK",
+    "CHEROKEELATITUDE",
+    "CHEROKEELIMITED",
+    "CHEROKEESPORT",
+    "CHEROKEE",
+    "CHEROKE",
+    "LIBERTY"
+   ]
+  },
+  {
+   "id": "jeep-cherokee-kk",
+   "marca": "Jeep",
+   "modelo": "Cherokee",
+   "segmento": "suv",
+   "anios": [
+    2008,
+    2012
+   ],
+   "alias": [
+    "CHEROKEE",
+    "CHEROKE",
+    "LIBERTY",
+    "CHEROKEE SPORT",
+    "CHEROKEE LIMITED",
+    "CHEROKEE LATITUDE",
+    "CHEROKEE TRAILHAWK"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "235/70R16",
+      "carga": "104",
+      "carga_min": 104,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 735,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "245/70R16",
+       "dif_diametro_pct": 1.9
+      },
+      {
+       "medida": "225/75R16",
+       "dif_diametro_pct": 1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Cherokee KK"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CHEROKEETRAILHAWK",
+    "CHEROKEELATITUDE",
+    "CHEROKEELIMITED",
+    "CHEROKEESPORT",
+    "CHEROKEE",
+    "CHEROKE",
+    "LIBERTY"
+   ]
+  },
+  {
+   "id": "jeep-cherokee-kl",
+   "marca": "Jeep",
+   "modelo": "Cherokee",
+   "segmento": "suv",
+   "anios": [
+    2014,
+    2023
+   ],
+   "alias": [
+    "CHEROKEE",
+    "CHEROKE",
+    "LIBERTY",
+    "CHEROKEE SPORT",
+    "CHEROKEE LIMITED",
+    "CHEROKEE LATITUDE",
+    "CHEROKEE TRAILHAWK"
+   ],
+   "versiones": [
+    {
+     "nombre": "Latitude / Limited",
+     "oem": {
+      "medida": "225/60R17",
+      "carga": "99",
+      "carga_min": 99,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 702,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/60R17",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Cherokee KL"
+    },
+    {
+     "nombre": "Trailhawk",
+     "oem": {
+      "medida": "245/65R17",
+      "carga": "107",
+      "carga_min": 107,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 750,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "255/60R17",
+       "dif_diametro_pct": -1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Cherokee KL"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CHEROKEETRAILHAWK",
+    "CHEROKEELATITUDE",
+    "CHEROKEELIMITED",
+    "CHEROKEESPORT",
+    "CHEROKEE",
+    "CHEROKE",
+    "LIBERTY"
+   ]
+  },
+  {
+   "id": "jeep-grand-cherokee-wk",
+   "marca": "Jeep",
+   "modelo": "Grand Cherokee",
+   "segmento": "suv",
+   "anios": [
+    2005,
+    2010
+   ],
+   "alias": [
+    "GRAND CHEROKEE",
+    "GRANDCHEROKEE",
+    "GRAND CHEROKEE LAREDO",
+    "GRAND CHEROKEE LIMITED"
+   ],
+   "versiones": [
+    {
+     "nombre": "Laredo",
+     "oem": {
+      "medida": "245/65R17",
+      "carga": "105",
+      "carga_min": 105,
+      "velocidad": "S",
+      "tipo": "P",
+      "diametro_mm": 750,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "255/60R17",
+       "dif_diametro_pct": -1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Limited",
+     "oem": {
+      "medida": "265/60R18",
+      "carga": "109",
+      "carga_min": 109,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 775,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "255/60R18",
+       "dif_diametro_pct": -1.5
+      },
+      {
+       "medida": "255/65R18",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "GRANDCHEROKEELIMITED",
+    "GRANDCHEROKEELAREDO",
+    "GRANDCHEROKEE"
+   ]
+  },
+  {
+   "id": "jeep-grand-cherokee-wk2",
+   "marca": "Jeep",
+   "modelo": "Grand Cherokee",
+   "segmento": "suv",
+   "anios": [
+    2011,
+    2021
+   ],
+   "alias": [
+    "GRAND CHEROKEE",
+    "GRANDCHEROKEE",
+    "GRAND CHEROKEE LAREDO",
+    "GRAND CHEROKEE LIMITED"
+   ],
+   "versiones": [
+    {
+     "nombre": "Laredo",
+     "oem": {
+      "medida": "245/70R17",
+      "carga": "108",
+      "carga_min": 108,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 775,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "255/65R17",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Limited",
+     "oem": {
+      "medida": "265/60R18",
+      "carga": "109",
+      "carga_min": 109,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 775,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "255/60R18",
+       "dif_diametro_pct": -1.5
+      },
+      {
+       "medida": "255/65R18",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "GRANDCHEROKEELIMITED",
+    "GRANDCHEROKEELAREDO",
+    "GRANDCHEROKEE"
+   ]
+  },
+  {
+   "id": "jeep-patriot",
+   "marca": "Jeep",
+   "modelo": "Patriot",
+   "segmento": "suv",
+   "anios": [
+    2007,
+    2017
+   ],
+   "alias": [
+    "PATRIOT",
+    "PATRIOT SPORT",
+    "PATRIOT LATITUDE",
+    "PATRIOT LIMITED"
+   ],
+   "versiones": [
+    {
+     "nombre": "Sport",
+     "oem": {
+      "medida": "205/70R15",
+      "carga": "96",
+      "carga_min": 96,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 668,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/70R15",
+       "dif_diametro_pct": 2.1
+      },
+      {
+       "medida": "215/65R15",
+       "dif_diametro_pct": -1.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Latitude / Limited",
+     "oem": {
+      "medida": "215/60R17",
+      "carga": "96",
+      "carga_min": 96,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 690,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/60R17",
+       "dif_diametro_pct": 1.7
+      },
+      {
+       "medida": "225/55R17",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "PATRIOTLATITUDE",
+    "PATRIOTLIMITED",
+    "PATRIOTSPORT",
+    "PATRIOT"
+   ]
+  },
+  {
+   "id": "jeep-wrangler-tj",
+   "marca": "Jeep",
+   "modelo": "Wrangler",
+   "segmento": "suv",
+   "anios": [
+    1997,
+    2006
+   ],
+   "alias": [
+    "WRANGLER",
+    "WRANGLER TJ",
+    "TJ",
+    "SAHARA"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "225/75R15",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "S",
+      "tipo": "P",
+      "diametro_mm": 718,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/75R15",
+       "dif_diametro_pct": 2.1
+      },
+      {
+       "medida": "215/75R15",
+       "dif_diametro_pct": -2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Muchos clientes montan 30X9.5R15 a 33X12.5R15"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "WRANGLERTJ",
+    "WRANGLER",
+    "SAHARA",
+    "TJ"
+   ]
+  },
+  {
+   "id": "kia-forte-2g",
+   "marca": "Kia",
+   "modelo": "Forte",
+   "segmento": "auto",
+   "anios": [
+    2014,
+    2018
+   ],
+   "alias": [
+    "FORTE",
+    "FORTE LX",
+    "FORTE EX",
+    "FORTE GT",
+    "FORTE SX"
+   ],
+   "versiones": [
+    {
+     "nombre": "LX / EX",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "SX",
+     "oem": {
+      "medida": "225/45R17",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 634,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/50R17",
+       "dif_diametro_pct": 2.0
+      },
+      {
+       "medida": "235/45R17",
+       "dif_diametro_pct": 1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "FORTEEX",
+    "FORTELX",
+    "FORTEGT",
+    "FORTESX",
+    "FORTE"
+   ]
+  },
+  {
+   "id": "kia-forte-3g",
+   "marca": "Kia",
+   "modelo": "Forte",
+   "segmento": "auto",
+   "anios": [
+    2019,
+    2026
+   ],
+   "alias": [
+    "FORTE",
+    "FORTE LX",
+    "FORTE EX",
+    "FORTE GT",
+    "FORTE SX"
+   ],
+   "versiones": [
+    {
+     "nombre": "LX / EX",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "GT / GT Line",
+     "oem": {
+      "medida": "225/45R17",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 634,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/50R17",
+       "dif_diametro_pct": 2.0
+      },
+      {
+       "medida": "235/45R17",
+       "dif_diametro_pct": 1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "FORTEEX",
+    "FORTELX",
+    "FORTEGT",
+    "FORTESX",
+    "FORTE"
+   ]
+  },
+  {
+   "id": "kia-k3",
+   "marca": "Kia",
+   "modelo": "K3",
+   "segmento": "auto",
+   "anios": [
+    2024,
+    2026
+   ],
+   "alias": [
+    "K3",
+    "K3 SEDAN",
+    "K3 HB",
+    "K 3"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/65R15",
+      "carga": "88",
+      "carga_min": 88,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 622,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/60R15",
+       "dif_diametro_pct": -3.0
+      },
+      {
+       "medida": "195/65R15",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "K3SEDAN",
+    "K3HB",
+    "K3"
+   ]
+  },
+  {
+   "id": "kia-rio-4g",
+   "marca": "Kia",
+   "modelo": "Rio",
+   "segmento": "auto",
+   "anios": [
+    2018,
+    2023
+   ],
+   "alias": [
+    "RIO",
+    "RIO LX",
+    "RIO EX",
+    "RIO SX",
+    "RIO SEDAN",
+    "RIO HB"
+   ],
+   "versiones": [
+    {
+     "nombre": "LX / EX",
+     "oem": {
+      "medida": "185/65R15",
+      "carga": "88",
+      "carga_min": 88,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 622,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/60R15",
+       "dif_diametro_pct": -3.0
+      },
+      {
+       "medida": "195/65R15",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "SX",
+     "oem": {
+      "medida": "205/45R17",
+      "carga": "88",
+      "carga_min": 88,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 616,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/40R17",
+       "dif_diametro_pct": -2.0
+      },
+      {
+       "medida": "215/45R17",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "RIOSEDAN",
+    "RIOEX",
+    "RIOLX",
+    "RIOHB",
+    "RIOSX",
+    "RIO"
+   ]
+  },
+  {
+   "id": "kia-seltos",
+   "marca": "Kia",
+   "modelo": "Seltos",
+   "segmento": "suv",
+   "anios": [
+    2020,
+    2026
+   ],
+   "alias": [
+    "SELTOS",
+    "SELTOS LX",
+    "SELTOS EX",
+    "SELTOS SX"
+   ],
+   "versiones": [
+    {
+     "nombre": "LX",
+     "oem": {
+      "medida": "205/60R16",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 652,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/60R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "EX / SX",
+     "oem": {
+      "medida": "215/60R17",
+      "carga": "96",
+      "carga_min": 96,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 690,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/60R17",
+       "dif_diametro_pct": 1.7
+      },
+      {
+       "medida": "225/55R17",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SELTOSSX",
+    "SELTOSEX",
+    "SELTOSLX",
+    "SELTOS"
+   ]
+  },
+  {
+   "id": "kia-sorento-3g",
+   "marca": "Kia",
+   "modelo": "Sorento",
+   "segmento": "suv",
+   "anios": [
+    2016,
+    2020
+   ],
+   "alias": [
+    "SORENTO",
+    "SORENTO LX",
+    "SORENTO EX",
+    "SORENTO SXL"
+   ],
+   "versiones": [
+    {
+     "nombre": "LX / EX",
+     "oem": {
+      "medida": "235/65R17",
+      "carga": "104",
+      "carga_min": 104,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 737,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/65R17",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "245/65R17",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "SXL",
+     "oem": {
+      "medida": "235/55R19",
+      "carga": "101",
+      "carga_min": 101,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 741,
+      "rin": "19"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/55R19",
+       "dif_diametro_pct": -1.5
+      },
+      {
+       "medida": "245/55R19",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SORENTOSXL",
+    "SORENTOLX",
+    "SORENTOEX",
+    "SORENTO"
+   ]
+  },
+  {
+   "id": "mg-5",
+   "marca": "MG",
+   "modelo": "MG5",
+   "segmento": "auto",
+   "anios": [
+    2021,
+    2026
+   ],
+   "alias": [
+    "MG5",
+    "5",
+    "MG 5"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MG5",
+    "5"
    ]
   },
   {
@@ -2039,6 +6777,506 @@
    ]
   },
   {
+   "id": "mazda-cx3",
+   "marca": "Mazda",
+   "modelo": "CX-3",
+   "segmento": "suv",
+   "anios": [
+    2016,
+    2022
+   ],
+   "alias": [
+    "CX-3",
+    "CX3",
+    "CX 3"
+   ],
+   "versiones": [
+    {
+     "nombre": "i Sport",
+     "oem": {
+      "medida": "215/60R16",
+      "carga": "95",
+      "carga_min": 95,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 664,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "225/60R16",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "i Grand Touring",
+     "oem": {
+      "medida": "215/50R18",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 672,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/45R18",
+       "dif_diametro_pct": -1.9
+      },
+      {
+       "medida": "225/50R18",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CX3"
+   ]
+  },
+  {
+   "id": "mazda-cx5-1",
+   "marca": "Mazda",
+   "modelo": "CX-5",
+   "segmento": "suv",
+   "anios": [
+    2013,
+    2016
+   ],
+   "alias": [
+    "CX-5",
+    "CX5",
+    "CX 5"
+   ],
+   "versiones": [
+    {
+     "nombre": "Sport",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "1a generación"
+    },
+    {
+     "nombre": "Grand Touring",
+     "oem": {
+      "medida": "225/55R19",
+      "carga": "99",
+      "carga_min": 99,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 730,
+      "rin": "19"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/50R19",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "235/55R19",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "1a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CX5"
+   ]
+  },
+  {
+   "id": "mazda-cx5-2",
+   "marca": "Mazda",
+   "modelo": "CX-5",
+   "segmento": "suv",
+   "anios": [
+    2017,
+    2026
+   ],
+   "alias": [
+    "CX-5",
+    "CX5",
+    "CX 5"
+   ],
+   "versiones": [
+    {
+     "nombre": "i Sport",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    },
+    {
+     "nombre": "Grand Touring / Signature",
+     "oem": {
+      "medida": "225/55R19",
+      "carga": "99",
+      "carga_min": 99,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 730,
+      "rin": "19"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/50R19",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "235/55R19",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CX5"
+   ]
+  },
+  {
+   "id": "mazda-3-bm",
+   "marca": "Mazda",
+   "modelo": "Mazda 3",
+   "segmento": "auto",
+   "anios": [
+    2014,
+    2018
+   ],
+   "alias": [
+    "MAZDA 3",
+    "3",
+    "MAZDA3",
+    "M3",
+    "MAZDA 3 SEDAN",
+    "MAZDA 3 HB"
+   ],
+   "versiones": [
+    {
+     "nombre": "i",
+     "oem": {
+      "medida": "205/60R16",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 652,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/60R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "s / Grand Touring",
+     "oem": {
+      "medida": "215/45R18",
+      "carga": "89",
+      "carga_min": 89,
+      "velocidad": "W",
+      "tipo": "P",
+      "diametro_mm": 651,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/45R18",
+       "dif_diametro_pct": 1.4
+      },
+      {
+       "medida": "225/40R18",
+       "dif_diametro_pct": -2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MAZDA3SEDAN",
+    "MAZDA3HB",
+    "MAZDA3",
+    "M3",
+    "3"
+   ]
+  },
+  {
+   "id": "mazda-3-bp",
+   "marca": "Mazda",
+   "modelo": "Mazda 3",
+   "segmento": "auto",
+   "anios": [
+    2019,
+    2026
+   ],
+   "alias": [
+    "MAZDA 3",
+    "3",
+    "MAZDA3",
+    "M3",
+    "MAZDA 3 SEDAN",
+    "MAZDA 3 HB"
+   ],
+   "versiones": [
+    {
+     "nombre": "i",
+     "oem": {
+      "medida": "205/60R16",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 652,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/60R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "s / Signature",
+     "oem": {
+      "medida": "215/45R18",
+      "carga": "89",
+      "carga_min": 89,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 651,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/45R18",
+       "dif_diametro_pct": 1.4
+      },
+      {
+       "medida": "225/40R18",
+       "dif_diametro_pct": -2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MAZDA3SEDAN",
+    "MAZDA3HB",
+    "MAZDA3",
+    "M3",
+    "3"
+   ]
+  },
+  {
+   "id": "mazda-6-gj",
+   "marca": "Mazda",
+   "modelo": "Mazda 6",
+   "segmento": "auto",
+   "anios": [
+    2014,
+    2021
+   ],
+   "alias": [
+    "MAZDA 6",
+    "6",
+    "MAZDA6",
+    "M6"
+   ],
+   "versiones": [
+    {
+     "nombre": "i Sport / Grand Touring",
+     "oem": {
+      "medida": "225/55R17",
+      "carga": "97",
+      "carga_min": 97,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 679,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R17",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "215/60R17",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Signature",
+     "oem": {
+      "medida": "225/45R19",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "W",
+      "tipo": "P",
+      "diametro_mm": 685,
+      "rin": "19"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/40R19",
+       "dif_diametro_pct": -2.1
+      },
+      {
+       "medida": "235/45R19",
+       "dif_diametro_pct": 1.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MAZDA6",
+    "M6",
+    "6"
+   ]
+  },
+  {
+   "id": "mazda-tribute",
+   "marca": "Mazda",
+   "modelo": "Tribute",
+   "segmento": "suv",
+   "anios": [
+    2001,
+    2011
+   ],
+   "alias": [
+    "TRIBUTE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "235/70R16",
+      "carga": "104",
+      "carga_min": 104,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 735,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "245/70R16",
+       "dif_diametro_pct": 1.9
+      },
+      {
+       "medida": "225/75R16",
+       "dif_diametro_pct": 1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Gemela del Ford Escape"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "TRIBUTE"
+   ]
+  },
+  {
    "id": "mercedes-sprinter-ns2",
    "marca": "Mercedes-Benz",
    "modelo": "Sprinter",
@@ -2080,9 +7318,9 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "SPRINTER415",
     "SPRINTER311",
     "SPRINTER515",
+    "SPRINTER415",
     "SPRINTERVAN",
     "SPRINTER"
    ]
@@ -2129,11 +7367,56 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "SPRINTER415",
     "SPRINTER311",
     "SPRINTER515",
+    "SPRINTER415",
     "SPRINTERVAN",
     "SPRINTER"
+   ]
+  },
+  {
+   "id": "mercury-mariner",
+   "marca": "Mercury",
+   "modelo": "Mariner",
+   "segmento": "suv",
+   "anios": [
+    2005,
+    2011
+   ],
+   "alias": [
+    "MARINER"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "235/70R16",
+      "carga": "104",
+      "carga_min": 104,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 735,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "245/70R16",
+       "dif_diametro_pct": 1.9
+      },
+      {
+       "medida": "225/75R16",
+       "dif_diametro_pct": 1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Gemela del Ford Escape"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MARINER"
    ]
   },
   {
@@ -2206,6 +7489,580 @@
    ]
   },
   {
+   "id": "mitsubishi-mirage",
+   "marca": "Mitsubishi",
+   "modelo": "Mirage",
+   "segmento": "auto",
+   "anios": [
+    2014,
+    2026
+   ],
+   "alias": [
+    "MIRAGE",
+    "MIRAGE GLX",
+    "MIRAGE GLS",
+    "MIRAGE G4"
+   ],
+   "versiones": [
+    {
+     "nombre": "GLX",
+     "oem": {
+      "medida": "175/65R14",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 583,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/60R14",
+       "dif_diametro_pct": -0.9
+      },
+      {
+       "medida": "185/65R14",
+       "dif_diametro_pct": 2.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "GLS",
+     "oem": {
+      "medida": "185/55R15",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 584,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": 1.9
+      },
+      {
+       "medida": "195/50R15",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MIRAGEGLS",
+    "MIRAGEGLX",
+    "MIRAGEG4",
+    "MIRAGE"
+   ]
+  },
+  {
+   "id": "nissan-altima-l31",
+   "marca": "Nissan",
+   "modelo": "Altima",
+   "segmento": "auto",
+   "anios": [
+    2002,
+    2006
+   ],
+   "alias": [
+    "ALTIMA",
+    "ALTIMA SENSE",
+    "ALTIMA ADVANCE",
+    "ALTIMA EXCLUSIVE",
+    "ALTIMA SR"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "215/60R16",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 664,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "225/60R16",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación L31"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ALTIMAEXCLUSIVE",
+    "ALTIMAADVANCE",
+    "ALTIMASENSE",
+    "ALTIMASR",
+    "ALTIMA"
+   ]
+  },
+  {
+   "id": "nissan-altima-l32",
+   "marca": "Nissan",
+   "modelo": "Altima",
+   "segmento": "auto",
+   "anios": [
+    2007,
+    2012
+   ],
+   "alias": [
+    "ALTIMA",
+    "ALTIMA SENSE",
+    "ALTIMA ADVANCE",
+    "ALTIMA EXCLUSIVE",
+    "ALTIMA SR"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "215/60R16",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 664,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "225/60R16",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación L32"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ALTIMAEXCLUSIVE",
+    "ALTIMAADVANCE",
+    "ALTIMASENSE",
+    "ALTIMASR",
+    "ALTIMA"
+   ]
+  },
+  {
+   "id": "nissan-altima-l33",
+   "marca": "Nissan",
+   "modelo": "Altima",
+   "segmento": "auto",
+   "anios": [
+    2013,
+    2018
+   ],
+   "alias": [
+    "ALTIMA",
+    "ALTIMA SENSE",
+    "ALTIMA ADVANCE",
+    "ALTIMA EXCLUSIVE",
+    "ALTIMA SR"
+   ],
+   "versiones": [
+    {
+     "nombre": "Sense / Advance",
+     "oem": {
+      "medida": "215/60R16",
+      "carga": "95",
+      "carga_min": 95,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 664,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "225/60R16",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación L33"
+    },
+    {
+     "nombre": "Exclusive",
+     "oem": {
+      "medida": "235/45R18",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 669,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/45R18",
+       "dif_diametro_pct": -1.3
+      },
+      {
+       "medida": "225/50R18",
+       "dif_diametro_pct": 2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación L33"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ALTIMAEXCLUSIVE",
+    "ALTIMAADVANCE",
+    "ALTIMASENSE",
+    "ALTIMASR",
+    "ALTIMA"
+   ]
+  },
+  {
+   "id": "nissan-altima-l34",
+   "marca": "Nissan",
+   "modelo": "Altima",
+   "segmento": "auto",
+   "anios": [
+    2019,
+    2026
+   ],
+   "alias": [
+    "ALTIMA",
+    "ALTIMA SENSE",
+    "ALTIMA ADVANCE",
+    "ALTIMA EXCLUSIVE",
+    "ALTIMA SR"
+   ],
+   "versiones": [
+    {
+     "nombre": "Advance",
+     "oem": {
+      "medida": "215/55R17",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 668,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R17",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "225/55R17",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación L34"
+    },
+    {
+     "nombre": "Exclusive / SR",
+     "oem": {
+      "medida": "235/40R19",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 671,
+      "rin": "19"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "245/40R19",
+       "dif_diametro_pct": 1.2
+      },
+      {
+       "medida": "225/40R19",
+       "dif_diametro_pct": -1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación L34"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ALTIMAEXCLUSIVE",
+    "ALTIMAADVANCE",
+    "ALTIMASENSE",
+    "ALTIMASR",
+    "ALTIMA"
+   ]
+  },
+  {
+   "id": "nissan-kicks",
+   "marca": "Nissan",
+   "modelo": "Kicks",
+   "segmento": "suv",
+   "anios": [
+    2017,
+    2026
+   ],
+   "alias": [
+    "KICKS",
+    "KICKS SENSE",
+    "KICKS ADVANCE",
+    "KICKS EXCLUSIVE",
+    "KIKS"
+   ],
+   "versiones": [
+    {
+     "nombre": "Sense",
+     "oem": {
+      "medida": "205/60R16",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 652,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/60R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Advance / Exclusive",
+     "oem": {
+      "medida": "205/55R17",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 657,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R17",
+       "dif_diametro_pct": 1.7
+      },
+      {
+       "medida": "215/50R17",
+       "dif_diametro_pct": -1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "KICKSEXCLUSIVE",
+    "KICKSADVANCE",
+    "KICKSSENSE",
+    "KICKS",
+    "KIKS"
+   ]
+  },
+  {
+   "id": "nissan-march-k13",
+   "marca": "Nissan",
+   "modelo": "March",
+   "segmento": "auto",
+   "anios": [
+    2012,
+    2020
+   ],
+   "alias": [
+    "MARCH",
+    "MARCH SENSE",
+    "MARCH ADVANCE",
+    "MARCH SR"
+   ],
+   "versiones": [
+    {
+     "nombre": "Sense",
+     "oem": {
+      "medida": "165/70R14",
+      "carga": "81",
+      "carga_min": 81,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 587,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/70R14",
+       "dif_diametro_pct": 2.4
+      },
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": -0.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Advance / SR",
+     "oem": {
+      "medida": "185/55R15",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 584,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": 1.9
+      },
+      {
+       "medida": "195/50R15",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MARCHADVANCE",
+    "MARCHSENSE",
+    "MARCHSR",
+    "MARCH"
+   ]
+  },
+  {
+   "id": "nissan-march-k13b",
+   "marca": "Nissan",
+   "modelo": "March",
+   "segmento": "auto",
+   "anios": [
+    2021,
+    2026
+   ],
+   "alias": [
+    "MARCH",
+    "MARCH SENSE",
+    "MARCH ADVANCE",
+    "MARCH SR"
+   ],
+   "versiones": [
+    {
+     "nombre": "Sense",
+     "oem": {
+      "medida": "165/70R14",
+      "carga": "81",
+      "carga_min": 81,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 587,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/70R14",
+       "dif_diametro_pct": 2.4
+      },
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": -0.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Advance / Exclusive",
+     "oem": {
+      "medida": "185/60R15",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 603,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": -1.2
+      },
+      {
+       "medida": "195/60R15",
+       "dif_diametro_pct": 2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "MARCHADVANCE",
+    "MARCHSENSE",
+    "MARCHSR",
+    "MARCH"
+   ]
+  },
+  {
    "id": "nissan-np300-chasis-d22",
    "marca": "Nissan",
    "modelo": "NP300 Chasis / Estacas",
@@ -2254,8 +8111,8 @@
    "verificado": false,
    "alias_norm": [
     "NP300CHASISESTACAS",
-    "PICKUPNISSAN",
     "NP300ESTACAS",
+    "PICKUPNISSAN",
     "CHASISCABINA",
     "NP300CHASIS",
     "ESTAQUITAS",
@@ -2335,8 +8192,8 @@
    "verificado": false,
    "alias_norm": [
     "NP300CHASISESTACAS",
-    "PICKUPNISSAN",
     "NP300ESTACAS",
+    "PICKUPNISSAN",
     "CHASISCABINA",
     "NP300CHASIS",
     "ESTAQUITAS",
@@ -2416,8 +8273,8 @@
    "verificado": false,
    "alias_norm": [
     "NP300FRONTIERLE",
-    "FRONTIERPRO4X",
     "NP300FRONTIER",
+    "FRONTIERPRO4X",
     "FRONTIERNP300",
     "FRONTIER",
     "NAVARA"
@@ -2498,6 +8355,81 @@
    ]
   },
   {
+   "id": "nissan-platina",
+   "marca": "Nissan",
+   "modelo": "Platina",
+   "segmento": "auto",
+   "anios": [
+    2002,
+    2010
+   ],
+   "alias": [
+    "PLATINA",
+    "PLATINA K",
+    "PLATINA Q"
+   ],
+   "versiones": [
+    {
+     "nombre": "Base",
+     "oem": {
+      "medida": "175/65R14",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 583,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/60R14",
+       "dif_diametro_pct": -0.9
+      },
+      {
+       "medida": "185/65R14",
+       "dif_diametro_pct": 2.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Q",
+     "oem": {
+      "medida": "185/60R14",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 578,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": 1.0
+      },
+      {
+       "medida": "195/60R14",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "PLATINAK",
+    "PLATINAQ",
+    "PLATINA"
+   ]
+  },
+  {
    "id": "nissan-sentra-b15",
    "marca": "Nissan",
    "modelo": "Sentra",
@@ -2541,8 +8473,8 @@
    "verificado": false,
    "alias_norm": [
     "SENTRAEXCLUSIVE",
-    "SENTRAEMOTION",
     "SENTRAADVANCE",
+    "SENTRAEMOTION",
     "SENTRASENSE",
     "SENTRASR",
     "SENTRA"
@@ -2592,8 +8524,8 @@
    "verificado": false,
    "alias_norm": [
     "SENTRAEXCLUSIVE",
-    "SENTRAEMOTION",
     "SENTRAADVANCE",
+    "SENTRAEMOTION",
     "SENTRASENSE",
     "SENTRASR",
     "SENTRA"
@@ -2665,8 +8597,8 @@
    "verificado": false,
    "alias_norm": [
     "SENTRAEXCLUSIVE",
-    "SENTRAEMOTION",
     "SENTRAADVANCE",
+    "SENTRAEMOTION",
     "SENTRASENSE",
     "SENTRASR",
     "SENTRA"
@@ -2738,11 +8670,88 @@
    "verificado": false,
    "alias_norm": [
     "SENTRAEXCLUSIVE",
-    "SENTRAEMOTION",
     "SENTRAADVANCE",
+    "SENTRAEMOTION",
     "SENTRASENSE",
     "SENTRASR",
     "SENTRA"
+   ]
+  },
+  {
+   "id": "nissan-tiida-c11",
+   "marca": "Nissan",
+   "modelo": "Tiida",
+   "segmento": "auto",
+   "anios": [
+    2007,
+    2018
+   ],
+   "alias": [
+    "TIIDA",
+    "TIIDA SEDAN",
+    "TIIDA HB",
+    "TIDA"
+   ],
+   "versiones": [
+    {
+     "nombre": "Custom / Emotion",
+     "oem": {
+      "medida": "185/65R15",
+      "carga": "88",
+      "carga_min": 88,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 622,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/60R15",
+       "dif_diametro_pct": -3.0
+      },
+      {
+       "medida": "195/65R15",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Premium",
+     "oem": {
+      "medida": "195/55R16",
+      "carga": "87",
+      "carga_min": 87,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 621,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "185/55R16",
+       "dif_diametro_pct": -1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "TIIDASEDAN",
+    "TIIDAHB",
+    "TIIDA",
+    "TIDA"
    ]
   },
   {
@@ -2812,10 +8821,10 @@
    "verificado": false,
    "alias_norm": [
     "TSURUGSII",
-    "TSURUGSI",
-    "TSURUIII",
     "TSURUGS2",
     "TSURUGS1",
+    "TSURUIII",
+    "TSURUGSI",
     "TSURUGS",
     "TSURU"
    ]
@@ -2863,9 +8872,9 @@
    "verificado": false,
    "alias_norm": [
     "URVANNV350",
+    "NV350",
     "URBAN",
-    "URVAN",
-    "NV350"
+    "URVAN"
    ]
   },
   {
@@ -3188,9 +9197,9 @@
    "verificado": false,
    "alias_norm": [
     "DODGERAM1500",
-    "RAM1500",
-    "BIGHORN",
     "LARAMIE",
+    "BIGHORN",
+    "RAM1500",
     "1500"
    ]
   },
@@ -3260,9 +9269,9 @@
    "verificado": false,
    "alias_norm": [
     "DODGERAM1500",
-    "RAM1500",
-    "BIGHORN",
     "LARAMIE",
+    "BIGHORN",
+    "RAM1500",
     "1500"
    ]
   },
@@ -3272,7 +9281,7 @@
    "modelo": "2500 / 4000",
    "segmento": "carga",
    "anios": [
-    2016,
+    2010,
     2026
    ],
    "alias": [
@@ -3284,7 +9293,11 @@
     "RAM2500",
     "RAM4000",
     "DODGE RAM 2500",
-    "DODGE RAM 4000"
+    "DODGE RAM 4000",
+    "RAM3500",
+    "3500",
+    "RAM 3500",
+    "DODGE RAM 3500"
    ],
    "versiones": [
     {
@@ -3334,13 +9347,16 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "DODGERAM2500",
     "DODGERAM4000",
+    "DODGERAM3500",
+    "DODGERAM2500",
     "25004000",
+    "RAM3500",
     "RAM4000",
     "RAM2500",
-    "2500",
-    "4000"
+    "4000",
+    "3500",
+    "2500"
    ]
   },
   {
@@ -3389,6 +9405,898 @@
     "RAM700",
     "STRADA",
     "700"
+   ]
+  },
+  {
+   "id": "seat-ibiza-4g",
+   "marca": "Seat",
+   "modelo": "Ibiza",
+   "segmento": "auto",
+   "anios": [
+    2009,
+    2017
+   ],
+   "alias": [
+    "IBIZA",
+    "IBIZA STYLE",
+    "IBIZA XCELLENCE",
+    "IBIZA FR"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/60R15",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 603,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": -1.2
+      },
+      {
+       "medida": "195/60R15",
+       "dif_diametro_pct": 2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "IBIZAXCELLENCE",
+    "IBIZASTYLE",
+    "IBIZAFR",
+    "IBIZA"
+   ]
+  },
+  {
+   "id": "seat-ibiza-5g",
+   "marca": "Seat",
+   "modelo": "Ibiza",
+   "segmento": "auto",
+   "anios": [
+    2018,
+    2021
+   ],
+   "alias": [
+    "IBIZA",
+    "IBIZA STYLE",
+    "IBIZA XCELLENCE",
+    "IBIZA FR"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "195/55R16",
+      "carga": "87",
+      "carga_min": 87,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 621,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "185/55R16",
+       "dif_diametro_pct": -1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "IBIZAXCELLENCE",
+    "IBIZASTYLE",
+    "IBIZAFR",
+    "IBIZA"
+   ]
+  },
+  {
+   "id": "suzuki-ertiga",
+   "marca": "Suzuki",
+   "modelo": "Ertiga",
+   "segmento": "van",
+   "anios": [
+    2019,
+    2026
+   ],
+   "alias": [
+    "ERTIGA",
+    "ERTIGA GLS",
+    "ERTIGA GLX"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/65R15",
+      "carga": "88",
+      "carga_min": 88,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 622,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/60R15",
+       "dif_diametro_pct": -3.0
+      },
+      {
+       "medida": "195/65R15",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ERTIGAGLS",
+    "ERTIGAGLX",
+    "ERTIGA"
+   ]
+  },
+  {
+   "id": "suzuki-xl7",
+   "marca": "Suzuki",
+   "modelo": "XL7",
+   "segmento": "suv",
+   "anios": [
+    2021,
+    2026
+   ],
+   "alias": [
+    "XL7",
+    "XL 7",
+    "XL-7"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "195/60R16",
+      "carga": "89",
+      "carga_min": 89,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 640,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R16",
+       "dif_diametro_pct": -1.3
+      },
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": 1.9
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "XL7"
+   ]
+  },
+  {
+   "id": "toyota-avanza-1",
+   "marca": "Toyota",
+   "modelo": "Avanza",
+   "segmento": "van",
+   "anios": [
+    2006,
+    2011
+   ],
+   "alias": [
+    "AVANZA",
+    "AVANZA LE",
+    "AVANZA XLE",
+    "AVANZA PREMIUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/70R14",
+      "carga": "88",
+      "carga_min": 88,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 615,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/70R14",
+       "dif_diametro_pct": -2.3
+      },
+      {
+       "medida": "195/70R14",
+       "dif_diametro_pct": 2.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "AVANZAPREMIUM",
+    "AVANZAXLE",
+    "AVANZALE",
+    "AVANZA"
+   ]
+  },
+  {
+   "id": "toyota-avanza-2",
+   "marca": "Toyota",
+   "modelo": "Avanza",
+   "segmento": "van",
+   "anios": [
+    2012,
+    2021
+   ],
+   "alias": [
+    "AVANZA",
+    "AVANZA LE",
+    "AVANZA XLE",
+    "AVANZA PREMIUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "195/70R14",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 629,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/70R14",
+       "dif_diametro_pct": -2.2
+      },
+      {
+       "medida": "205/70R14",
+       "dif_diametro_pct": 2.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "AVANZAPREMIUM",
+    "AVANZAXLE",
+    "AVANZALE",
+    "AVANZA"
+   ]
+  },
+  {
+   "id": "toyota-avanza-3",
+   "marca": "Toyota",
+   "modelo": "Avanza",
+   "segmento": "van",
+   "anios": [
+    2022,
+    2026
+   ],
+   "alias": [
+    "AVANZA",
+    "AVANZA LE",
+    "AVANZA XLE",
+    "AVANZA PREMIUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "205/60R16",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 652,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/60R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "AVANZAPREMIUM",
+    "AVANZAXLE",
+    "AVANZALE",
+    "AVANZA"
+   ]
+  },
+  {
+   "id": "toyota-camry-xv40",
+   "marca": "Toyota",
+   "modelo": "Camry",
+   "segmento": "auto",
+   "anios": [
+    2007,
+    2011
+   ],
+   "alias": [
+    "CAMRY",
+    "CAMRY LE",
+    "CAMRY XLE",
+    "CAMRY SE",
+    "CAMRY XSE",
+    "CAMRY HYBRID"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "215/60R16",
+      "carga": "95",
+      "carga_min": 95,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 664,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R16",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "225/60R16",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CAMRYHYBRID",
+    "CAMRYXSE",
+    "CAMRYXLE",
+    "CAMRYSE",
+    "CAMRYLE",
+    "CAMRY"
+   ]
+  },
+  {
+   "id": "toyota-camry-xv50",
+   "marca": "Toyota",
+   "modelo": "Camry",
+   "segmento": "auto",
+   "anios": [
+    2012,
+    2017
+   ],
+   "alias": [
+    "CAMRY",
+    "CAMRY LE",
+    "CAMRY XLE",
+    "CAMRY SE",
+    "CAMRY XSE",
+    "CAMRY HYBRID"
+   ],
+   "versiones": [
+    {
+     "nombre": "LE / XLE",
+     "oem": {
+      "medida": "215/55R17",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 668,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R17",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "225/55R17",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "SE",
+     "oem": {
+      "medida": "225/45R18",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 660,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/45R18",
+       "dif_diametro_pct": 1.4
+      },
+      {
+       "medida": "215/45R18",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CAMRYHYBRID",
+    "CAMRYXSE",
+    "CAMRYXLE",
+    "CAMRYSE",
+    "CAMRYLE",
+    "CAMRY"
+   ]
+  },
+  {
+   "id": "toyota-camry-xv70",
+   "marca": "Toyota",
+   "modelo": "Camry",
+   "segmento": "auto",
+   "anios": [
+    2018,
+    2026
+   ],
+   "alias": [
+    "CAMRY",
+    "CAMRY LE",
+    "CAMRY XLE",
+    "CAMRY SE",
+    "CAMRY XSE",
+    "CAMRY HYBRID"
+   ],
+   "versiones": [
+    {
+     "nombre": "LE / XLE",
+     "oem": {
+      "medida": "215/55R17",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 668,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R17",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "225/55R17",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "SE / XSE",
+     "oem": {
+      "medida": "235/45R18",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 669,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/45R18",
+       "dif_diametro_pct": -1.3
+      },
+      {
+       "medida": "225/50R18",
+       "dif_diametro_pct": 2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CAMRYHYBRID",
+    "CAMRYXSE",
+    "CAMRYXLE",
+    "CAMRYSE",
+    "CAMRYLE",
+    "CAMRY"
+   ]
+  },
+  {
+   "id": "toyota-corolla-e130",
+   "marca": "Toyota",
+   "modelo": "Corolla",
+   "segmento": "auto",
+   "anios": [
+    2003,
+    2008
+   ],
+   "alias": [
+    "COROLLA",
+    "COROLA",
+    "COROLLA LE",
+    "COROLLA SE",
+    "COROLLA XLE",
+    "COROLLA BASE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "195/65R15",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 634,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/65R15",
+       "dif_diametro_pct": -2.0
+      },
+      {
+       "medida": "205/60R15",
+       "dif_diametro_pct": -1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "COROLLABASE",
+    "COROLLAXLE",
+    "COROLLALE",
+    "COROLLASE",
+    "COROLLA",
+    "COROLA"
+   ]
+  },
+  {
+   "id": "toyota-corolla-e140",
+   "marca": "Toyota",
+   "modelo": "Corolla",
+   "segmento": "auto",
+   "anios": [
+    2009,
+    2013
+   ],
+   "alias": [
+    "COROLLA",
+    "COROLA",
+    "COROLLA LE",
+    "COROLLA SE",
+    "COROLLA XLE",
+    "COROLLA BASE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Base",
+     "oem": {
+      "medida": "195/65R15",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 634,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/65R15",
+       "dif_diametro_pct": -2.0
+      },
+      {
+       "medida": "205/60R15",
+       "dif_diametro_pct": -1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "LE / XLE",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "COROLLABASE",
+    "COROLLAXLE",
+    "COROLLALE",
+    "COROLLASE",
+    "COROLLA",
+    "COROLA"
+   ]
+  },
+  {
+   "id": "toyota-corolla-e170",
+   "marca": "Toyota",
+   "modelo": "Corolla",
+   "segmento": "auto",
+   "anios": [
+    2014,
+    2019
+   ],
+   "alias": [
+    "COROLLA",
+    "COROLA",
+    "COROLLA LE",
+    "COROLLA SE",
+    "COROLLA XLE",
+    "COROLLA BASE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Base",
+     "oem": {
+      "medida": "195/65R15",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 634,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/65R15",
+       "dif_diametro_pct": -2.0
+      },
+      {
+       "medida": "205/60R15",
+       "dif_diametro_pct": -1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "LE / XLE",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "S",
+     "oem": {
+      "medida": "215/45R17",
+      "carga": "87",
+      "carga_min": 87,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 625,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/45R17",
+       "dif_diametro_pct": 1.4
+      },
+      {
+       "medida": "205/50R17",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "COROLLABASE",
+    "COROLLAXLE",
+    "COROLLALE",
+    "COROLLASE",
+    "COROLLA",
+    "COROLA"
+   ]
+  },
+  {
+   "id": "toyota-corolla-e210",
+   "marca": "Toyota",
+   "modelo": "Corolla",
+   "segmento": "auto",
+   "anios": [
+    2020,
+    2026
+   ],
+   "alias": [
+    "COROLLA",
+    "COROLA",
+    "COROLLA LE",
+    "COROLLA SE",
+    "COROLLA XLE",
+    "COROLLA BASE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Base / LE",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "SE / XLE",
+     "oem": {
+      "medida": "225/40R18",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "W",
+      "tipo": "P",
+      "diametro_mm": 637,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/45R18",
+       "dif_diametro_pct": 2.1
+      },
+      {
+       "medida": "235/40R18",
+       "dif_diametro_pct": 1.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "COROLLABASE",
+    "COROLLAXLE",
+    "COROLLALE",
+    "COROLLASE",
+    "COROLLA",
+    "COROLA"
    ]
   },
   {
@@ -3481,6 +10389,209 @@
     "HIACESUPERLARGA",
     "HIACEVAN",
     "HIACE"
+   ]
+  },
+  {
+   "id": "toyota-highlander-2g",
+   "marca": "Toyota",
+   "modelo": "Highlander",
+   "segmento": "suv",
+   "anios": [
+    2008,
+    2013
+   ],
+   "alias": [
+    "HIGHLANDER",
+    "HIGLANDER",
+    "HIGHLANDER HYBRID",
+    "HIGHLANDER LIMITED",
+    "HIGHLANDER XLE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "245/65R17",
+      "carga": "107",
+      "carga_min": 107,
+      "velocidad": "S",
+      "tipo": "P",
+      "diametro_mm": 750,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/65R17",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "255/60R17",
+       "dif_diametro_pct": -1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "HIGHLANDERLIMITED",
+    "HIGHLANDERHYBRID",
+    "HIGHLANDERXLE",
+    "HIGHLANDER",
+    "HIGLANDER"
+   ]
+  },
+  {
+   "id": "toyota-highlander-3g",
+   "marca": "Toyota",
+   "modelo": "Highlander",
+   "segmento": "suv",
+   "anios": [
+    2014,
+    2019
+   ],
+   "alias": [
+    "HIGHLANDER",
+    "HIGLANDER",
+    "HIGHLANDER HYBRID",
+    "HIGHLANDER LIMITED",
+    "HIGHLANDER XLE"
+   ],
+   "versiones": [
+    {
+     "nombre": "XLE",
+     "oem": {
+      "medida": "245/60R18",
+      "carga": "104",
+      "carga_min": 104,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 751,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/60R18",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "235/65R18",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    },
+    {
+     "nombre": "Limited",
+     "oem": {
+      "medida": "245/55R19",
+      "carga": "103",
+      "carga_min": 103,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 752,
+      "rin": "19"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/55R19",
+       "dif_diametro_pct": -1.5
+      },
+      {
+       "medida": "255/55R19",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "HIGHLANDERLIMITED",
+    "HIGHLANDERHYBRID",
+    "HIGHLANDERXLE",
+    "HIGHLANDER",
+    "HIGLANDER"
+   ]
+  },
+  {
+   "id": "toyota-highlander-4g",
+   "marca": "Toyota",
+   "modelo": "Highlander",
+   "segmento": "suv",
+   "anios": [
+    2020,
+    2026
+   ],
+   "alias": [
+    "HIGHLANDER",
+    "HIGLANDER",
+    "HIGHLANDER HYBRID",
+    "HIGHLANDER LIMITED",
+    "HIGHLANDER XLE"
+   ],
+   "versiones": [
+    {
+     "nombre": "LE / XLE",
+     "oem": {
+      "medida": "235/65R18",
+      "carga": "106",
+      "carga_min": 106,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 763,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "245/60R18",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "4a generación"
+    },
+    {
+     "nombre": "Limited / Platinum",
+     "oem": {
+      "medida": "235/55R20",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 766,
+      "rin": "20"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "245/50R20",
+       "dif_diametro_pct": -1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "4a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "HIGHLANDERLIMITED",
+    "HIGHLANDERHYBRID",
+    "HIGHLANDERXLE",
+    "HIGHLANDER",
+    "HIGLANDER"
    ]
   },
   {
@@ -3716,6 +10827,217 @@
    ]
   },
   {
+   "id": "toyota-sienna-2g",
+   "marca": "Toyota",
+   "modelo": "Sienna",
+   "segmento": "van",
+   "anios": [
+    2004,
+    2010
+   ],
+   "alias": [
+    "SIENNA",
+    "SIENNA LE",
+    "SIENNA XLE",
+    "SIENNA LIMITED",
+    "SIENNA CE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "215/65R16",
+      "carga": "98",
+      "carga_min": 98,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 686,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/60R16",
+       "dif_diametro_pct": -1.4
+      },
+      {
+       "medida": "205/65R16",
+       "dif_diametro_pct": -1.9
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SIENNALIMITED",
+    "SIENNAXLE",
+    "SIENNALE",
+    "SIENNACE",
+    "SIENNA"
+   ]
+  },
+  {
+   "id": "toyota-sienna-3g",
+   "marca": "Toyota",
+   "modelo": "Sienna",
+   "segmento": "van",
+   "anios": [
+    2011,
+    2020
+   ],
+   "alias": [
+    "SIENNA",
+    "SIENNA LE",
+    "SIENNA XLE",
+    "SIENNA LIMITED",
+    "SIENNA CE"
+   ],
+   "versiones": [
+    {
+     "nombre": "LE / XLE",
+     "oem": {
+      "medida": "235/60R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 714,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/65R17",
+       "dif_diametro_pct": 1.5
+      },
+      {
+       "medida": "225/60R17",
+       "dif_diametro_pct": -1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    },
+    {
+     "nombre": "Limited / SE",
+     "oem": {
+      "medida": "235/55R18",
+      "carga": "100",
+      "carga_min": 100,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 716,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/55R18",
+       "dif_diametro_pct": -1.5
+      },
+      {
+       "medida": "225/60R18",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SIENNALIMITED",
+    "SIENNAXLE",
+    "SIENNALE",
+    "SIENNACE",
+    "SIENNA"
+   ]
+  },
+  {
+   "id": "toyota-sienna-4g",
+   "marca": "Toyota",
+   "modelo": "Sienna",
+   "segmento": "van",
+   "anios": [
+    2021,
+    2026
+   ],
+   "alias": [
+    "SIENNA",
+    "SIENNA LE",
+    "SIENNA XLE",
+    "SIENNA LIMITED",
+    "SIENNA CE"
+   ],
+   "versiones": [
+    {
+     "nombre": "LE",
+     "oem": {
+      "medida": "235/65R17",
+      "carga": "104",
+      "carga_min": 104,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 737,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/65R17",
+       "dif_diametro_pct": -1.8
+      },
+      {
+       "medida": "245/65R17",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "4a generación"
+    },
+    {
+     "nombre": "XLE / Limited",
+     "oem": {
+      "medida": "235/60R18",
+      "carga": "103",
+      "carga_min": 103,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 739,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/60R18",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "245/60R18",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "4a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SIENNALIMITED",
+    "SIENNAXLE",
+    "SIENNALE",
+    "SIENNACE",
+    "SIENNA"
+   ]
+  },
+  {
    "id": "toyota-tacoma",
    "marca": "Toyota",
    "modelo": "Tacoma",
@@ -3805,6 +11127,142 @@
    ]
   },
   {
+   "id": "toyota-yaris-1",
+   "marca": "Toyota",
+   "modelo": "Yaris",
+   "segmento": "auto",
+   "anios": [
+    2006,
+    2015
+   ],
+   "alias": [
+    "YARIS",
+    "YARIS SEDAN",
+    "YARIS HB",
+    "YARIS CORE",
+    "YARIS S",
+    "YARIS R"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/60R15",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 603,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": -1.2
+      },
+      {
+       "medida": "195/60R15",
+       "dif_diametro_pct": 2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "YARISSEDAN",
+    "YARISCORE",
+    "YARISHB",
+    "YARISR",
+    "YARISS",
+    "YARIS"
+   ]
+  },
+  {
+   "id": "toyota-yaris-2",
+   "marca": "Toyota",
+   "modelo": "Yaris",
+   "segmento": "auto",
+   "anios": [
+    2016,
+    2023
+   ],
+   "alias": [
+    "YARIS",
+    "YARIS SEDAN",
+    "YARIS HB",
+    "YARIS CORE",
+    "YARIS S",
+    "YARIS R"
+   ],
+   "versiones": [
+    {
+     "nombre": "Hatchback",
+     "oem": {
+      "medida": "185/60R15",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 603,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": -1.2
+      },
+      {
+       "medida": "195/60R15",
+       "dif_diametro_pct": 2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Sedán",
+     "oem": {
+      "medida": "185/60R16",
+      "carga": "86",
+      "carga_min": 86,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 628,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/55R16",
+       "dif_diametro_pct": -2.9
+      },
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "YARISSEDAN",
+    "YARISCORE",
+    "YARISHB",
+    "YARISR",
+    "YARISS",
+    "YARIS"
+   ]
+  },
+  {
    "id": "vw-amarok",
    "marca": "Volkswagen",
    "modelo": "Amarok",
@@ -3874,6 +11332,85 @@
    ]
   },
   {
+   "id": "vw-atlas",
+   "marca": "Volkswagen",
+   "modelo": "Atlas",
+   "segmento": "suv",
+   "anios": [
+    2018,
+    2026
+   ],
+   "alias": [
+    "ATLAS",
+    "ATLAS TRENDLINE",
+    "ATLAS COMFORTLINE",
+    "ATLAS HIGHLINE",
+    "ATLAS CROSS SPORT"
+   ],
+   "versiones": [
+    {
+     "nombre": "Trendline / Comfortline",
+     "oem": {
+      "medida": "245/60R18",
+      "carga": "105",
+      "carga_min": 105,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 751,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/60R18",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "235/65R18",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Highline / R-Line",
+     "oem": {
+      "medida": "255/50R20",
+      "carga": "109",
+      "carga_min": 109,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 763,
+      "rin": "20"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "265/50R20",
+       "dif_diametro_pct": 1.3
+      },
+      {
+       "medida": "245/50R20",
+       "dif_diametro_pct": -1.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ATLASCOMFORTLINE",
+    "ATLASCROSSSPORT",
+    "ATLASTRENDLINE",
+    "ATLASHIGHLINE",
+    "ATLAS"
+   ]
+  },
+  {
    "id": "vw-bora",
    "marca": "Volkswagen",
    "modelo": "Bora",
@@ -3914,6 +11451,195 @@
    "alias_norm": [
     "JETTABORA",
     "BORA"
+   ]
+  },
+  {
+   "id": "vw-crafter",
+   "marca": "Volkswagen",
+   "modelo": "Crafter",
+   "segmento": "van",
+   "anios": [
+    2018,
+    2026
+   ],
+   "alias": [
+    "CRAFTER",
+    "CRAFTER CARGO",
+    "CRAFTER PASAJEROS"
+   ],
+   "versiones": [
+    {
+     "nombre": "Rodada sencilla",
+     "oem": {
+      "medida": "235/65R16C",
+      "carga": "115/113",
+      "carga_min": 115,
+      "velocidad": "R",
+      "tipo": "C",
+      "diametro_mm": 712,
+      "rin": "16"
+     },
+     "requiere_carga": true,
+     "equivalentes": [],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta de carga (C)."
+    },
+    {
+     "nombre": "Rodada doble",
+     "oem": {
+      "medida": "205/75R16C",
+      "carga": "110/108",
+      "carga_min": 110,
+      "velocidad": "R",
+      "tipo": "C",
+      "diametro_mm": 714,
+      "rin": "16"
+     },
+     "requiere_carga": true,
+     "equivalentes": [
+      {
+       "medida": "215/75R16C",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta de carga (C)."
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CRAFTERPASAJEROS",
+    "CRAFTERCARGO",
+    "CRAFTER"
+   ]
+  },
+  {
+   "id": "vw-crossfox",
+   "marca": "Volkswagen",
+   "modelo": "CrossFox",
+   "segmento": "suv",
+   "anios": [
+    2006,
+    2018
+   ],
+   "alias": [
+    "CROSSFOX",
+    "CROSS FOX"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "205/60R15",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 627,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/65R15",
+       "dif_diametro_pct": 1.2
+      },
+      {
+       "medida": "195/60R15",
+       "dif_diametro_pct": -1.9
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "CROSSFOX"
+   ]
+  },
+  {
+   "id": "vw-gol",
+   "marca": "Volkswagen",
+   "modelo": "Gol",
+   "segmento": "auto",
+   "anios": [
+    2009,
+    2023
+   ],
+   "alias": [
+    "GOL",
+    "GOL SEDAN",
+    "GOL HB",
+    "GOL GT",
+    "GOL POWER",
+    "GOL TRENDLINE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Base / Trendline",
+     "oem": {
+      "medida": "175/70R14",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 601,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": -2.9
+      },
+      {
+       "medida": "185/65R14",
+       "dif_diametro_pct": -0.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "GT / Comfortline",
+     "oem": {
+      "medida": "195/55R15",
+      "carga": "85",
+      "carga_min": 85,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 596,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/60R15",
+       "dif_diametro_pct": 1.3
+      },
+      {
+       "medida": "185/55R15",
+       "dif_diametro_pct": -1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "GOLTRENDLINE",
+    "GOLPOWER",
+    "GOLSEDAN",
+    "GOLGT",
+    "GOLHB",
+    "GOL"
    ]
   },
   {
@@ -3986,9 +11712,9 @@
    "alias_norm": [
     "JETTASTYLE",
     "JETTASPORT",
-    "JETTAMK7",
-    "JETTAGLI",
     "JETTAMK6",
+    "JETTAGLI",
+    "JETTAMK7",
     "JETTAA7",
     "JETTAA6",
     "JETTA",
@@ -4065,9 +11791,9 @@
    "alias_norm": [
     "JETTASTYLE",
     "JETTASPORT",
-    "JETTAMK7",
-    "JETTAGLI",
     "JETTAMK6",
+    "JETTAGLI",
+    "JETTAMK7",
     "JETTAA7",
     "JETTAA6",
     "JETTA",
@@ -4117,9 +11843,163 @@
    "verificado": false,
    "alias_norm": [
     "JETTACLASICO",
-    "JETTAA4",
     "CLASICO",
+    "JETTAA4",
     "JETTACL"
+   ]
+  },
+  {
+   "id": "vw-passat",
+   "marca": "Volkswagen",
+   "modelo": "Passat",
+   "segmento": "auto",
+   "anios": [
+    2012,
+    2022
+   ],
+   "alias": [
+    "PASSAT",
+    "PASSAT CC",
+    "PASSAT TRENDLINE",
+    "PASSAT COMFORTLINE",
+    "PASSAT HIGHLINE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Comfortline",
+     "oem": {
+      "medida": "215/55R17",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 668,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R17",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "225/55R17",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Highline / R-Line",
+     "oem": {
+      "medida": "235/45R18",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 669,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/45R18",
+       "dif_diametro_pct": -1.3
+      },
+      {
+       "medida": "225/50R18",
+       "dif_diametro_pct": 2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "PASSATCOMFORTLINE",
+    "PASSATTRENDLINE",
+    "PASSATHIGHLINE",
+    "PASSATCC",
+    "PASSAT"
+   ]
+  },
+  {
+   "id": "vw-pointer",
+   "marca": "Volkswagen",
+   "modelo": "Pointer",
+   "segmento": "auto",
+   "anios": [
+    1997,
+    2009
+   ],
+   "alias": [
+    "POINTER",
+    "POINTER CITY",
+    "POINTER GTI"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "175/70R13",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 575,
+      "rin": "13"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/70R13",
+       "dif_diametro_pct": 2.4
+      },
+      {
+       "medida": "165/70R13",
+       "dif_diametro_pct": -2.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "GTI",
+     "oem": {
+      "medida": "185/60R14",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 578,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": 1.0
+      },
+      {
+       "medida": "195/60R14",
+       "dif_diametro_pct": 2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "POINTERCITY",
+    "POINTERGTI",
+    "POINTER"
    ]
   },
   {
@@ -4128,7 +12008,7 @@
    "modelo": "Saveiro",
    "segmento": "pickup",
    "anios": [
-    2016,
+    2009,
     2023
    ],
    "alias": [
@@ -4187,6 +12067,399 @@
     "SAVEIROROBUST",
     "SAVEIROCROSS",
     "SAVEIRO"
+   ]
+  },
+  {
+   "id": "vw-sedan",
+   "marca": "Volkswagen",
+   "modelo": "Sedán (Vocho)",
+   "segmento": "auto",
+   "anios": [
+    1990,
+    2003
+   ],
+   "alias": [
+    "SEDÁN (VOCHO)",
+    "SEDAN",
+    "VOCHO",
+    "BEETLE CLASICO",
+    "ESCARABAJO"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "155R15",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "S",
+      "tipo": "P",
+      "diametro_mm": 635,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "155/80R15",
+       "dif_diametro_pct": -1.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Original 155R15; muchos montan 165/80R15"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "BEETLECLASICO",
+    "SEDANVOCHO",
+    "ESCARABAJO",
+    "SEDAN",
+    "VOCHO"
+   ]
+  },
+  {
+   "id": "vw-taos",
+   "marca": "Volkswagen",
+   "modelo": "Taos",
+   "segmento": "suv",
+   "anios": [
+    2021,
+    2026
+   ],
+   "alias": [
+    "TAOS",
+    "TAOS TRENDLINE",
+    "TAOS COMFORTLINE",
+    "TAOS HIGHLINE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Trendline",
+     "oem": {
+      "medida": "205/60R16",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 652,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/60R16",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Comfortline",
+     "oem": {
+      "medida": "215/55R17",
+      "carga": "94",
+      "carga_min": 94,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 668,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/55R17",
+       "dif_diametro_pct": -1.6
+      },
+      {
+       "medida": "225/55R17",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Highline",
+     "oem": {
+      "medida": "215/50R18",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "W",
+      "tipo": "P",
+      "diametro_mm": 672,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/45R18",
+       "dif_diametro_pct": -1.9
+      },
+      {
+       "medida": "225/50R18",
+       "dif_diametro_pct": 1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "TAOSCOMFORTLINE",
+    "TAOSTRENDLINE",
+    "TAOSHIGHLINE",
+    "TAOS"
+   ]
+  },
+  {
+   "id": "vw-tiguan-1",
+   "marca": "Volkswagen",
+   "modelo": "Tiguan",
+   "segmento": "suv",
+   "anios": [
+    2009,
+    2017
+   ],
+   "alias": [
+    "TIGUAN",
+    "TIGUAN TRENDLINE",
+    "TIGUAN COMFORTLINE",
+    "TIGUAN HIGHLINE",
+    "TIGUAN R-LINE",
+    "TIGUAN ALLSPACE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "215/65R16",
+      "carga": "98",
+      "carga_min": 98,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 686,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/60R16",
+       "dif_diametro_pct": -1.4
+      },
+      {
+       "medida": "205/65R16",
+       "dif_diametro_pct": -1.9
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "1a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "TIGUANCOMFORTLINE",
+    "TIGUANTRENDLINE",
+    "TIGUANALLSPACE",
+    "TIGUANHIGHLINE",
+    "TIGUANRLINE",
+    "TIGUAN"
+   ]
+  },
+  {
+   "id": "vw-tiguan-2",
+   "marca": "Volkswagen",
+   "modelo": "Tiguan",
+   "segmento": "suv",
+   "anios": [
+    2018,
+    2026
+   ],
+   "alias": [
+    "TIGUAN",
+    "TIGUAN TRENDLINE",
+    "TIGUAN COMFORTLINE",
+    "TIGUAN HIGHLINE",
+    "TIGUAN R-LINE",
+    "TIGUAN ALLSPACE"
+   ],
+   "versiones": [
+    {
+     "nombre": "Trendline",
+     "oem": {
+      "medida": "215/65R17",
+      "carga": "99",
+      "carga_min": 99,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 711,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/65R17",
+       "dif_diametro_pct": 1.8
+      },
+      {
+       "medida": "225/60R17",
+       "dif_diametro_pct": -1.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    },
+    {
+     "nombre": "Comfortline",
+     "oem": {
+      "medida": "235/55R18",
+      "carga": "100",
+      "carga_min": 100,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 716,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/55R18",
+       "dif_diametro_pct": -1.5
+      },
+      {
+       "medida": "225/60R18",
+       "dif_diametro_pct": 1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    },
+    {
+     "nombre": "Highline / R-Line",
+     "oem": {
+      "medida": "235/50R19",
+      "carga": "99",
+      "carga_min": 99,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 718,
+      "rin": "19"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/55R19",
+       "dif_diametro_pct": 1.7
+      },
+      {
+       "medida": "245/45R19",
+       "dif_diametro_pct": -2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "TIGUANCOMFORTLINE",
+    "TIGUANTRENDLINE",
+    "TIGUANALLSPACE",
+    "TIGUANHIGHLINE",
+    "TIGUANRLINE",
+    "TIGUAN"
+   ]
+  },
+  {
+   "id": "vw-vento",
+   "marca": "Volkswagen",
+   "modelo": "Vento",
+   "segmento": "auto",
+   "anios": [
+    2014,
+    2022
+   ],
+   "alias": [
+    "VENTO",
+    "VENTO STARLINE",
+    "VENTO COMFORTLINE",
+    "VENTO HIGHLINE",
+    "VENTO GLI"
+   ],
+   "versiones": [
+    {
+     "nombre": "Starline / Comfortline",
+     "oem": {
+      "medida": "185/60R15",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 603,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": -1.2
+      },
+      {
+       "medida": "195/60R15",
+       "dif_diametro_pct": 2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "Highline / GLI",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R16",
+       "dif_diametro_pct": -1.7
+      },
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "VENTOCOMFORTLINE",
+    "VENTOSTARLINE",
+    "VENTOHIGHLINE",
+    "VENTOGLI",
+    "VENTO"
    ]
   }
  ]
