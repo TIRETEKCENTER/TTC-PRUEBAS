@@ -1,0 +1,132 @@
+CRUCE DEL HISTORIAL (vehiculos.js) CON EL CATÁLOGO MAESTRO — 2026-12-24
+
+Vehículos del historial: 120 (713 instalaciones)
+Empatan con el catálogo: 24 vehículos (235 instalaciones, 33 %)
+Empata el nombre pero son años de otra generación: 4
+No empatan: 92 vehículos — agregar el vehículo al Excel o un alias
+
+=== SÍ EMPATAN ===
+  Nissan       NP300                  2000–2023    35 inst.  ->  NP300 Chasis / Estacas
+  Chevrolet    Silverado              1994–2023    30 inst.  ->  Silverado 1500
+  Ford         F-150                  1975–2023    28 inst.  ->  F-150 / Lobo
+  Ford         Ranger                 1985–2019    20 inst.  ->  Ranger
+  Toyota       Hilux                  2008–2026    17 inst.  ->  Hilux
+  Honda        CR-V                   2000–2025    11 inst.  ->  CR-V
+  Toyota       Tacoma                 1998–2025    11 inst.  ->  Tacoma
+  Nissan       Frontier               1996–2024     9 inst.  ->  NP300 Frontier
+  Ford         Transit                2010–2023     8 inst.  ->  Transit
+  Chevrolet    Suburban               2005–2026     7 inst.  ->  Suburban / Tahoe
+  Nissan       Estaquitas             2001–2022     7 inst.  ->  NP300 Chasis / Estacas
+  Toyota       Hiace                  2015–2023     7 inst.  ->  Hiace
+  Nissan       X-TRAIL                2006–2020     6 inst.  ->  X-Trail
+  Toyota       RAV4                   2013–2024     6 inst.  ->  RAV4
+  GMC          Sierra                 1985–2023     5 inst.  ->  Sierra 1500
+  Nissan       Urvan                  2017–2020     5 inst.  ->  Urvan NV350
+  Dodge        RAM700                 2020–2022     4 inst.  ->  700
+  Mercedes Benz Sprinter               2010–2023     4 inst.  ->  Sprinter
+  Mitsubishi   L200                   2016–2024     4 inst.  ->  L200
+  Dodge        RAM1500                1998–2023     3 inst.  ->  1500
+  Chevrolet    3500                   2004–2018     2 inst.  ->  Silverado 2500 / 3500 HD
+  Chevrolet    Cheyenne               2020          2 inst.  ->  Silverado 1500
+  Dodge        RAM4000                2018–2020     2 inst.  ->  2500 / 4000
+  RAM          700                    2020–2025     2 inst.  ->  700
+
+=== EMPATA EL NOMBRE PERO NO LOS AÑOS (generación anterior; no se muestra) ===
+  Chevrolet    Colorado               2004–2012     5 inst.  (catálogo: Colorado 2016–2023)
+  Volkswagen   Saveiro                2009–2015     5 inst.  (catálogo: Saveiro 2016–2023)
+  Chevrolet    S10                    1997          3 inst.  (catálogo: S10 Max 2021–2026)
+  Chevrolet    Tornado                2005–2015     3 inst.  (catálogo: Tornado (pickup) 2016–2020)
+
+=== NO EMPATAN (ordenados por instalaciones) ===
+  Nissan       Versa                  2014–2023    43 inst.
+  Chevrolet    Aveo                   2004–2025    26 inst.
+  Nissan       Sentra                 1996–2021    20 inst.
+  Nissan       Tsuru                  1996–2020    20 inst.
+  Ford         Escape                 2004–2019    17 inst.
+  Nissan       D21                    1985–2020    14 inst.
+  Volkswagen   Jetta                  2004–2020    11 inst.
+  Dodge        RAM                    1985–2022    10 inst.
+  Nissan       March                  2014–2024    10 inst.
+  Volkswagen   Vento                  2007–2021    10 inst.
+  Chevrolet    Malibu                 2005–2018     9 inst.
+  Ford         Explorer               1997–2020     9 inst.
+  Toyota       Corolla                2004–2020     8 inst.
+  Toyota       Sienna                 2010–2024     8 inst.
+  Dodge        Journey                2009–2015     7 inst.
+  Ford         Focus                  2000–2018     7 inst.
+  Honda        Civic                  1993–2025     7 inst.
+  Nissan       Tiida                  2005–2016     7 inst.
+  Toyota       Yaris                  2005–2023     7 inst.
+  Chevrolet    Chevy                  1998–2015     6 inst.
+  Ford         F-350                  1993–2016     6 inst.
+  Nissan       Kicks                  2009–2022     6 inst.
+  Nissan       Pickup                 1996–2012     6 inst.
+  Chevrolet    Equinox                2005–2017     5 inst.
+  Ford         F-250                  1994–2018     5 inst.
+  Mazda        CX-5                   2018–2022     5 inst.
+  Toyota       Corola                 1995–2022     5 inst.
+  Chevrolet    Pickup                 1994–2016     4 inst.
+  Chevrolet    Spark                  2004–2015     4 inst.
+  Chrysler     Town Country           2010–2016     4 inst.
+  Ford         Fiesta                 2006–2013     4 inst.
+  Isuzu        ELF300                 2012–2016     4 inst.
+  Jeep         Cherokee               2002–2024     4 inst.
+  Kia          Forte                  2014–2020     4 inst.
+  Kia          RIO                    2017–2024     4 inst.
+  Toyota       Avanza                 2005–2024     4 inst.
+  Volkswagen   Passat                 2013–2022     4 inst.
+  Chevrolet    Captiva                2018–2022     3 inst.
+  Chevrolet    Sonic                  2015          3 inst.
+  Dodge        Neon                   1996–2015     3 inst.
+  Ford         E350                   1996–2015     3 inst.
+  Ford         Edge                   2009–2016     3 inst.
+  Ford         VAN                    2000          3 inst.
+  GMC          Terrain                2002–2015     3 inst.
+  Honda        BR-V                   2013–2020     3 inst.
+  Honda        HR-V                   2017–2024     3 inst.
+  Jeep         Cheroke                2002–2009     3 inst.
+  Jeep         Patriot                2009–2012     3 inst.
+  Mazda        3                      2016–2020     3 inst.
+  Mazda        6                      2014–2016     3 inst.
+  Nissan       Altima                 2004–2022     3 inst.
+  Seat         Ibiza                  2013–2021     3 inst.
+  Suzuki       Ertiga                 2022–2023     3 inst.
+  Toyota       Higlander              2009–2022     3 inst.
+  Volkswagen   Crossfox               2005–2015     3 inst.
+  Chevrolet    Beat                   2000–2015     2 inst.
+  Chevrolet    Cavalier               2005–2023     2 inst.
+  Chevrolet    Corsa                  2005–2008     2 inst.
+  Chevrolet    Tracker                1990–2023     2 inst.
+  Chevrolet    Trax                   2015–2017     2 inst.
+  Dodge        Atitude                2016          2 inst.
+  Dodge        Atos                   2004–2010     2 inst.
+  Dodge        Caravan                1993          2 inst.
+  Dodge        RAM3500                2005–2012     2 inst.
+  Dodge        Stratus                1996–1998     2 inst.
+  Honda        Accord                 2008–2011     2 inst.
+  Honda        City                   2019–2021     2 inst.
+  Honda        FIT                    2009–2015     2 inst.
+  Hyundai      Santa FE               2016–2018     2 inst.
+  Jeep         Wrangler               1995–1999     2 inst.
+  Kia          K3                     2020–2025     2 inst.
+  Kia          Seltos                 2018–2022     2 inst.
+  Kia          Sorento                2017–2020     2 inst.
+  MG           5                      2023          2 inst.
+  Mazda        CX-3                   2015–2022     2 inst.
+  Mazda        Tribute                2004          2 inst.
+  Mercury      Mariner                2008–2010     2 inst.
+  Mitsubishi   Mirage                 2019–2022     2 inst.
+  Nissan       Platina                2004–2006     2 inst.
+  Omoda        Troncomovil            años varios   2 inst.
+  Suzuki       XL7                    2023          2 inst.
+  Toyota       Camry                  2011–2017     2 inst.
+  Toyota       Highlander             2020–2022     2 inst.
+  Toyota       Pickup                 1985–1986     2 inst.
+  Volkswagen   Atlas                  2018          2 inst.
+  Volkswagen   Bora                   2006          2 inst.
+  Volkswagen   Crafter                2023–2024     2 inst.
+  Volkswagen   GOL                    2012–2013     2 inst.
+  Volkswagen   Pointer                2000–2004     2 inst.
+  Volkswagen   Sedan                  1985–2001     2 inst.
+  Volkswagen   Taos                   2020–2022     2 inst.
+  Volkswagen   Tiguan                 2018          2 inst.

@@ -140,13 +140,54 @@ h2{font-size:20px;margin:22px 0 10px}
 </style>
 <style>
 .k-top{display:flex;gap:14px;align-items:center}
+<<<<<<< Updated upstream
 .k-foto{width:104px;height:104px;flex:0 0 104px;object-fit:contain;background:#fff;border-radius:12px;border:1px solid var(--line);cursor:zoom-in}
+=======
+<<<<<<< HEAD
+.k-foto{width:104px;height:104px;flex:0 0 104px;object-fit:contain;background:#fff url(../llantas/llanta_generica.jpg) center/contain no-repeat;border-radius:12px;border:1px solid var(--line);cursor:zoom-in}
+=======
+.k-foto{width:104px;height:104px;flex:0 0 104px;object-fit:contain;background:#fff;border-radius:12px;border:1px solid var(--line);cursor:zoom-in}
+>>>>>>> b2bcc06a4099bdd09af4f2a3bd16bd216c59d838
+>>>>>>> Stashed changes
 @media (max-width:520px){.k-foto{width:84px;height:84px;flex-basis:84px}}
 #kFotoOv{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:70;display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px}
 #kFotoOv img{max-width:min(92vw,640px);max-height:72vh;background:#fff;border-radius:14px;object-fit:contain}
 #kFotoOv div{color:#fff;font-weight:700;font-size:16px;text-align:center}
 #kFotoOv button{background:#fff;color:#111;border:none;border-radius:10px;padding:10px 22px;font-weight:800;font-size:15px}
 </style>
+<<<<<<< Updated upstream
+=======
+<<<<<<< HEAD
+<style>
+.kv-steps{display:flex;gap:6px;margin:6px 0 14px;flex-wrap:wrap}
+.kv-steps button{flex:1 1 0;min-width:90px;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:12px;padding:9px 6px;font-size:14px;font-weight:700;cursor:pointer}
+.kv-steps button.on{background:#14532d;border-color:#22c55e;color:#bbf7d0}
+.kv-steps button.ok{color:var(--txt,#eee)}
+.kv-steps button:disabled{opacity:.45;cursor:default}
+.kv-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.kv-new{background:#1d4ed8;color:#fff;border:none;border-radius:12px;padding:12px 18px;font-weight:800;font-size:16px;cursor:pointer}
+.kv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0}
+.kv-grid .opt{min-height:72px;font-size:21px;font-weight:800;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px}
+.kv-grid .opt small{font-size:14px;font-weight:600;color:var(--mut)}
+.kv-grid.anios{grid-template-columns:repeat(4,1fr)}
+.kv-tag{display:inline-block;font-size:12px;font-weight:800;padding:2px 8px;border-radius:7px;background:#7c2d12;color:#fed7aa;margin-top:2px}
+.kv-oem{border:2px solid #22c55e;border-radius:16px;padding:14px 16px;margin:10px 0;background:#052e1655}
+.kv-oem .m{font-size:30px;font-weight:900;letter-spacing:.5px}
+.kv-sec{font-size:15px;font-weight:800;margin:16px 0 6px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.kv-med{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;min-height:68px;border:1px solid var(--line);background:var(--card);color:inherit;border-radius:14px;padding:12px 16px;margin-bottom:10px;font-size:20px;font-weight:800;cursor:pointer;text-align:left}
+.kv-med small{display:block;font-size:13.5px;font-weight:600;color:var(--mut)}
+.kv-med .n{font-size:15px;font-weight:800;padding:6px 12px;border-radius:10px;background:#14532d;color:#bbf7d0;white-space:nowrap}
+.kv-med .n.cero{background:#3f3f46;color:#d4d4d8}
+.kv-lock{border:1px solid #f97316;background:#7c2d1233;color:#fed7aa;border-radius:12px;padding:10px 12px;margin:10px 0;font-size:15px}
+.kv-lock button{margin-top:8px}
+#kvIdle{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:99999;display:none;align-items:center;justify-content:center;padding:16px}
+#kvIdle div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;max-width:420px;text-align:center;font-size:18px}
+#kvIdle b{font-size:46px;display:block;margin:8px 0}
+@media (max-width:640px){.kv-grid{grid-template-columns:repeat(2,1fr)}.kv-grid .opt{min-height:60px;font-size:18px}.kv-grid.anios{grid-template-columns:repeat(3,1fr)}.kv-oem .m{font-size:25px}.kv-med{font-size:18px}}
+</style>
+=======
+>>>>>>> b2bcc06a4099bdd09af4f2a3bd16bd216c59d838
+>>>>>>> Stashed changes
 </head>
 <body>
 <div class="banner">VERSIÓN DE PRUEBAS · PROTOTIPO ASISTENTE DE VENTA · <span id="verTxt"></span></div>
@@ -171,7 +212,15 @@ h2{font-size:20px;margin:22px 0 10px}
    Formato: [marca, modelo, años, [[etiqueta, medida], ...], instalaciones] */
 var VEHICULOS = [["Chevrolet", "Silverado", "1994–2023", [["⭐ La más instalada · 11 veces · 1994–2023", "265/70R17"], ["Instalada · 4 veces · 1996–2008", "265/75R16"], ["Instalada · 2 veces · 2005–2010", "275/65R18"], ["Instalada · 2 veces · 2004–2008", "275/55R20"], ["Instalada · 2 veces · 2018–2022", "235/80R17"]], 30], ["Chevrolet", "Aveo", "2004–2025", [["⭐ La más instalada · 9 veces · 2017–2025", "185/60R15"], ["Instalada · 6 veces · 2005–2024", "185/65R15"], ["Instalada · 3 veces · 2005–2023", "195/65R15"], ["Instalada · 3 veces · 2015–2022", "185/55R15"], ["Instalada · 2 veces · 2004–2015", "175/70R14"], ["Instalada · 2 veces · 2008–2009", "185/65R14"]], 26], ["Chevrolet", "Malibu", "2005–2018", [["Instalada · 3 veces · 2005–2010", "205/60R16"]], 9], ["Chevrolet", "Suburban", "2005–2026", [["⭐ La más instalada · 2 veces · 2006–2015", "245/75R16"], ["Instalada · 2 veces · 2005–2008", "275/55R20"]], 7], ["Chevrolet", "Chevy", "1998–2015", [["⭐ La más instalada · 3 veces · 1998–2008", "175/70R14"], ["Instalada · 2 veces · 1998–2015", "175/70R13"]], 6], ["Chevrolet", "Colorado", "2004–2012", [["Instalada · 3 veces · 2004–2012", "31X10.5R15"]], 5], ["Chevrolet", "Equinox", "2005–2017", [["⭐ La más instalada · 2 veces · 2015–2017", "225/65R17"], ["Instalada · 2 veces · 2013–2017", "235/55R18"]], 5], ["Chevrolet", "Pickup", "1994–2016", [["Instalada · 2 veces · 1994–1996", "31X10.5R15"]], 4], ["Chevrolet", "Spark", "2004–2015", [["⭐ La más instalada · 1 vez · 2004", "195/50R15"], ["Instalada · 1 vez · 2010", "185/60R14"], ["Instalada · 1 vez · 2005", "175/70R14"]], 4], ["Chevrolet", "Captiva", "2018–2022", [["Instalada · 3 veces · 2018–2022", "215/55R18"]], 3], ["Chevrolet", "S10", "1997", [["Instalada · 2 veces · 1997", "215/75R15"]], 3], ["Chevrolet", "Sonic", "2015", [["Instalada · 2 veces · 2015", "195/65R15"]], 3], ["Chevrolet", "Tornado", "2005–2015", [["⭐ La más instalada · 1 vez · 2005", "195/60R14"], ["Instalada · 1 vez · 2010", "185/70R14"], ["Instalada · 1 vez · 2015", "185/60R14"]], 3], ["Chevrolet", "3500", "2004–2018", [["⭐ La más instalada · 1 vez · 2018", "235/80R17"], ["Instalada · 1 vez · 2004", "215/85R16"]], 2], ["Chevrolet", "Beat", "2000–2015", [["⭐ La más instalada · 1 vez · 2000", "185/60R14"], ["Instalada · 1 vez · 2015", "165/65R14"]], 2], ["Chevrolet", "Cavalier", "2005–2023", [["⭐ La más instalada · 1 vez · 2005", "195/70R14"], ["Instalada · 1 vez · 2023", "195/55R16"]], 2], ["Chevrolet", "Cheyenne", "2020", [["⭐ La más instalada · 1 vez · 2020", "275/70R18"], ["Instalada · 1 vez · 2020", "33X12.5R20"]], 2], ["Chevrolet", "Corsa", "2005–2008", [["Instalada · 2 veces · 2005–2008", "185/60R14"]], 2], ["Chevrolet", "Tracker", "1990–2023", [["⭐ La más instalada · 1 vez · 1990", "235/75R15"], ["Instalada · 1 vez · 2023", "215/60R16"]], 2], ["Chevrolet", "Trax", "2015–2017", [["⭐ La más instalada · 1 vez · 2017", "215/55R18"], ["Instalada · 1 vez · 2015", "215/70R16"]], 2], ["Chrysler", "Town Country", "2010–2016", [["Instalada · 2 veces · 2010–2012", "225/65R17"]], 4], ["Dodge", "RAM", "1985–2022", [["⭐ La más instalada · 3 veces · 2020–2022", "235/80R17"], ["Instalada · 2 veces · 2015–2018", "35X12.5R17"]], 10], ["Dodge", "Journey", "2009–2015", [["Instalada · 6 veces · 2009–2015", "225/65R17"]], 7], ["Dodge", "RAM700", "2020–2022", [["Instalada · 2 veces · 2020–2021", "185/60R15"]], 4], ["Dodge", "Neon", "1996–2015", [["⭐ La más instalada · 1 vez · 1996", "185/65R14"], ["Instalada · 1 vez · 1998", "185/70R14"], ["Instalada · 1 vez · 2015", "205/55R16"]], 3], ["Dodge", "RAM1500", "1998–2023", [["⭐ La más instalada · 1 vez · 1998", "265/75R16"], ["Instalada · 1 vez · 2023", "35X12.5R22"], ["Instalada · 1 vez · 2021", "285/55R20"]], 3], ["Dodge", "Atitude", "2016", [["⭐ La más instalada · 1 vez · 2016", "185/65R14"], ["Instalada · 1 vez · 2016", "185/55R15"]], 2], ["Dodge", "Atos", "2004–2010", [["⭐ La más instalada · 1 vez · 2010", "155/70R13"], ["Instalada · 1 vez · 2004", "175/70R13"]], 2], ["Dodge", "Caravan", "1993", [["⭐ La más instalada · 1 vez · 1993", "27X8.5R14"], ["Instalada · 1 vez · 1993", "255/50R20"]], 2], ["Dodge", "RAM3500", "2005–2012", [["⭐ La más instalada · 1 vez · 2005", "285/70R17"], ["Instalada · 1 vez · 2012", "35X12.5R18"]], 2], ["Dodge", "RAM4000", "2018–2020", [["Instalada · 2 veces · 2018–2020", "235/80R17"]], 2], ["Dodge", "Stratus", "1996–1998", [["⭐ La más instalada · 1 vez · 1998", "205/70R14"], ["Instalada · 1 vez · 1996", "205/65R15"]], 2], ["Ford", "F-150", "1975–2023", [["⭐ La más instalada · 5 veces · 1998–2022", "265/70R17"], ["Instalada · 5 veces · 2005–2018", "275/65R18"], ["Instalada · 5 veces · 2002–2023", "285/70R17"], ["Instalada · 2 veces · 1975–2020", "31X10.5R15"], ["Instalada · 2 veces · 1998–2000", "245/75R16"]], 28], ["Ford", "Ranger", "1985–2019", [["⭐ La más instalada · 9 veces · 1995–2015", "235/75R15"], ["Instalada · 5 veces · 1985–1998", "27X8.5R14"], ["Instalada · 2 veces · 2018–2019", "265/70R17"], ["Instalada · 2 veces · 1998–1999", "31X10.5R15"]], 20], ["Ford", "Escape", "2004–2019", [["⭐ La más instalada · 8 veces · 2004–2008", "235/70R16"], ["Instalada · 3 veces · 2008–2010", "225/65R17"]], 17], ["Ford", "Explorer", "1997–2020", [["Instalada · 2 veces · 2002–2007", "255/70R16"]], 9], ["Ford", "Transit", "2010–2023", [["Instalada · 5 veces · 2010–2022", "235/65R16"]], 8], ["Ford", "Focus", "2000–2018", [["Instalada · 3 veces · 2000–2009", "195/60R15"]], 7], ["Ford", "F-350", "1993–2016", [["⭐ La más instalada · 1 vez · 1993", "235/85R16"], ["Instalada · 1 vez · 2004", "265/70R17"], ["Instalada · 1 vez · 2004", "265/75R16"]], 6], ["Ford", "F-250", "1994–2018", [["Instalada · 2 veces · 2016–2018", "265/70R17"]], 5], ["Ford", "Fiesta", "2006–2013", [["⭐ La más instalada · 1 vez · 2006", "185/60R14"], ["Instalada · 1 vez · 2013", "185/60R15"], ["Instalada · 1 vez · 2006", "185/65R14"]], 4], ["Ford", "E350", "1996–2015", [["Instalada · 2 veces · 2008–2015", "225/75R16"]], 3], ["Ford", "Edge", "2009–2016", [["Instalada · 2 veces · 2009–2013", "245/60R18"]], 3], ["Ford", "VAN", "2000", [["Instalada · 2 veces", "265/75R16"]], 3], ["GMC", "Sierra", "1985–2023", [["Instalada · 2 veces · 2003–2006", "265/70R17"]], 5], ["GMC", "Terrain", "2002–2015", [["⭐ La más instalada · 1 vez · 2011", "225/65R17"], ["Instalada · 1 vez · 2002", "235/60R18"], ["Instalada · 1 vez · 2015", "235/55R18"]], 3], ["Honda", "CR-V", "2000–2025", [["⭐ La más instalada · 6 veces · 2013–2022", "235/60R18"], ["Instalada · 2 veces · 2008–2018", "225/65R17"]], 11], ["Honda", "Civic", "1993–2025", [["⭐ La más instalada · 2 veces · 2015–2025", "215/55R17"], ["Instalada · 2 veces · 2018–2022", "215/55R16"]], 7], ["Honda", "BR-V", "2013–2020", [["Instalada · 2 veces · 2017–2020", "215/55R17"]], 3], ["Honda", "HR-V", "2017–2024", [["Instalada · 2 veces · 2017–2020", "215/55R17"]], 3], ["Honda", "Accord", "2008–2011", [["⭐ La más instalada · 1 vez · 2011", "225/50R17"], ["Instalada · 1 vez · 2008", "215/60R16"]], 2], ["Honda", "City", "2019–2021", [["Instalada · 2 veces · 2019–2021", "185/55R16"]], 2], ["Honda", "FIT", "2009–2015", [["⭐ La más instalada · 1 vez · 2009", "185/55R16"], ["Instalada · 1 vez · 2015", "185/60R15"]], 2], ["Hyundai", "Santa FE", "2016–2018", [["Instalada · 2 veces · 2016–2018", "225/65R17"]], 2], ["Isuzu", "ELF300", "2012–2016", [["⭐ La más instalada · 1 vez · 2012", "205/75R16C"], ["Instalada · 1 vez · 2012", "205/75R16"], ["Instalada · 1 vez · 2016", "225/75R16"]], 4], ["Jeep", "Cherokee", "2002–2024", [["Instalada · 3 veces · 2002–2012", "235/70R16"]], 4], ["Jeep", "Cheroke", "2002–2009", [["Instalada · 2 veces · 2009", "265/60R18"]], 3], ["Jeep", "Patriot", "2009–2012", [["Instalada · 3 veces · 2009–2012", "215/60R17"]], 3], ["Jeep", "Wrangler", "1995–1999", [["Instalada · 2 veces · 1995–1999", "33X12.5R15"]], 2], ["Kia", "Forte", "2014–2020", [["⭐ La más instalada · 2 veces · 2015–2020", "225/45R17"], ["Instalada · 2 veces · 2014–2017", "205/55R16"]], 4], ["Kia", "RIO", "2017–2024", [["Instalada · 3 veces · 2017–2022", "185/65R15"]], 4], ["Kia", "K3", "2020–2025", [["Instalada · 2 veces · 2020–2025", "185/65R15"]], 2], ["Kia", "Seltos", "2018–2022", [["⭐ La más instalada · 1 vez · 2018", "215/65R16"], ["Instalada · 1 vez · 2022", "215/60R17"]], 2], ["Kia", "Sorento", "2017–2020", [["Instalada · 2 veces · 2017–2020", "235/65R17"]], 2], ["MG", "5", "2023", [["Instalada · 2 veces · 2023", "205/55R16"]], 2], ["Mazda", "CX-5", "2018–2022", [["Instalada · 3 veces · 2020–2021", "225/55R19"]], 5], ["Mazda", "3", "2016–2020", [["Instalada · 2 veces · 2016–2020", "215/45R18"]], 3], ["Mazda", "6", "2014–2016", [["Instalada · 2 veces · 2014–2016", "225/55R17"]], 3], ["Mazda", "CX-3", "2015–2022", [["⭐ La más instalada · 1 vez · 2015", "215/45R18"], ["Instalada · 1 vez · 2022", "215/50R18"]], 2], ["Mazda", "Tribute", "2004", [["Instalada · 2 veces · 2004", "235/70R16"]], 2], ["Mercedes Benz", "Sprinter", "2010–2023", [["Instalada · 2 veces · 2010–2020", "225/75R16"]], 4], ["Mercury", "Mariner", "2008–2010", [["Instalada · 2 veces · 2008–2010", "235/70R16"]], 2], ["Mitsubishi", "L200", "2016–2024", [["⭐ La más instalada · 1 vez · 2022", "275/65R18"], ["Instalada · 1 vez · 2016", "255/70R16"], ["Instalada · 1 vez · 2024", "205R16C"]], 4], ["Mitsubishi", "Mirage", "2019–2022", [["⭐ La más instalada · 1 vez · 2022", "185/55R15"], ["Instalada · 1 vez · 2019", "175/65R14"]], 2], ["Nissan", "Versa", "2014–2023", [["⭐ La más instalada · 18 veces · 2015–2021", "185/65R15"], ["Instalada · 12 veces · 2016–2020", "205/55R16"], ["Instalada · 5 veces · 2014–2019", "195/65R15"], ["Instalada · 3 veces · 2017–2018", "195/55R16"], ["Instalada · 2 veces · 2020–2023", "205/65R15"]], 43], ["Nissan", "NP300", "2000–2023", [["⭐ La más instalada · 13 veces · 2012–2017", "195R15C"], ["Instalada · 4 veces · 2016–2023", "205R16"], ["Instalada · 4 veces · 2000–2017", "235/75R15"], ["Instalada · 2 veces · 2020–2023", "225/75R16"], ["Instalada · 2 veces · 2008", "225/60R16"], ["Instalada · 2 veces · 2020–2022", "245/75R16"], ["Instalada · 2 veces · 2015–2016", "215/75R15"]], 35], ["Nissan", "Sentra", "1996–2021", [["⭐ La más instalada · 12 veces · 2004–2017", "205/55R16"], ["Instalada · 2 veces · 2001", "185/65R14"], ["Instalada · 2 veces · 2020–2021", "205/60R16"]], 20], ["Nissan", "Tsuru", "1996–2020", [["⭐ La más instalada · 17 veces · 1996–2018", "185/70R13"], ["Instalada · 3 veces · 2008–2020", "175/70R13"]], 20], ["Nissan", "D21", "1985–2020", [["⭐ La más instalada · 4 veces · 2004–2020", "195R15C"], ["Instalada · 2 veces · 2009–2016", "235/75R15"], ["Instalada · 2 veces · 1985–2005", "185R14C"]], 14], ["Nissan", "March", "2014–2024", [["⭐ La más instalada · 2 veces · 2019–2020", "185/60R15"], ["Instalada · 2 veces · 2016–2024", "165/70R14"], ["Instalada · 2 veces · 2014–2018", "185/65R15"]], 10], ["Nissan", "Frontier", "1996–2024", [["Instalada · 2 veces · 2020–2021", "255/65R17"]], 9], ["Nissan", "Estaquitas", "2001–2022", [["Instalada · 3 veces · 2001–2016", "235/75R15"]], 7], ["Nissan", "Tiida", "2005–2016", [["⭐ La más instalada · 2 veces · 2010–2016", "195/65R15"], ["Instalada · 2 veces · 2005", "185/65R15"], ["Instalada · 2 veces · 2005–2010", "205/55R16"]], 7], ["Nissan", "Kicks", "2009–2022", [["Instalada · 6 veces · 2009–2022", "205/55R17"]], 6], ["Nissan", "Pickup", "1996–2012", [["Instalada · 2 veces · 2004–2007", "215/75R14"]], 6], ["Nissan", "X-TRAIL", "2006–2020", [["Instalada · 4 veces · 2008–2020", "225/65R17"]], 6], ["Nissan", "Urvan", "2017–2020", [["Instalada · 4 veces · 2017–2020", "195R15C"]], 5], ["Nissan", "Altima", "2004–2022", [["Instalada · 2 veces · 2004–2010", "215/65R16"]], 3], ["Nissan", "Platina", "2004–2006", [["⭐ La más instalada · 1 vez · 2004", "185/60R14"], ["Instalada · 1 vez · 2006", "175/65R14"]], 2], ["Omoda", "Troncomovil", "años varios", [["Instalada · 2 veces", "175/70R13"]], 2], ["RAM", "700", "2020–2025", [["⭐ La más instalada · 1 vez · 2025", "205/55R16"], ["Instalada · 1 vez · 2020", "185/60R15"]], 2], ["Seat", "Ibiza", "2013–2021", [["Instalada · 2 veces · 2021", "195/55R16"]], 3], ["Suzuki", "Ertiga", "2022–2023", [["Instalada · 3 veces · 2022–2023", "195/65R15"]], 3], ["Suzuki", "XL7", "2023", [["⭐ La más instalada · 1 vez · 2023", "215/60R16"], ["Instalada · 1 vez · 2023", "205/60R16"]], 2], ["Toyota", "Hilux", "2008–2026", [["⭐ La más instalada · 5 veces · 2018–2025", "265/70R17"], ["Instalada · 4 veces · 2016–2026", "265/65R17"], ["Instalada · 2 veces · 2008–2015", "235/75R15"]], 17], ["Toyota", "Tacoma", "1998–2025", [["⭐ La más instalada · 3 veces · 2012–2018", "265/70R17"], ["Instalada · 2 veces · 2005–2015", "245/75R16"], ["Instalada · 2 veces · 2008", "235/75R15"]], 11], ["Toyota", "Corolla", "2004–2020", [["⭐ La más instalada · 6 veces · 2004–2020", "205/55R16"], ["Instalada · 2 veces · 2014–2015", "205/60R16"]], 8], ["Toyota", "Sienna", "2010–2024", [["⭐ La más instalada · 3 veces · 2022–2024", "235/60R18"], ["Instalada · 2 veces · 2010–2013", "235/60R17"]], 8], ["Toyota", "Hiace", "2015–2023", [["Instalada · 4 veces · 2015–2023", "195R15C"]], 7], ["Toyota", "Yaris", "2005–2023", [["⭐ La más instalada · 3 veces · 2005–2023", "185/65R15"], ["Instalada · 2 veces · 2020–2022", "195/65R15"]], 7], ["Toyota", "RAV4", "2013–2024", [["Instalada · 3 veces · 2016–2018", "225/65R17"]], 6], ["Toyota", "Corola", "1995–2022", [["Instalada · 4 veces · 2016–2022", "205/55R16"]], 5], ["Toyota", "Avanza", "2005–2024", [["⭐ La más instalada · 2 veces · 2023–2024", "205/60R16"], ["Instalada · 2 veces · 2005–2020", "195/70R14"]], 4], ["Toyota", "Higlander", "2009–2022", [["⭐ La más instalada · 1 vez · 2009", "255/50R19"], ["Instalada · 1 vez · 2022", "235/55R20"], ["Instalada · 1 vez · 2014", "245/55R19"]], 3], ["Toyota", "Camry", "2011–2017", [["⭐ La más instalada · 1 vez · 2011", "215/60R16"], ["Instalada · 1 vez · 2017", "215/55R17"]], 2], ["Toyota", "Highlander", "2020–2022", [["⭐ La más instalada · 1 vez · 2022", "245/60R18"], ["Instalada · 1 vez · 2020", "235/65R18"]], 2], ["Toyota", "Pickup", "1985–1986", [["⭐ La más instalada · 1 vez · 1985", "185R14C"], ["Instalada · 1 vez · 1986", "195R14C"]], 2], ["Volkswagen", "Jetta", "2004–2020", [["⭐ La más instalada · 4 veces · 2005–2017", "195/65R15"], ["Instalada · 2 veces · 2005–2009", "225/45R17"], ["Instalada · 2 veces · 2015–2018", "205/55R16"]], 11], ["Volkswagen", "Vento", "2007–2021", [["⭐ La más instalada · 7 veces · 2007–2021", "185/60R15"], ["Instalada · 2 veces · 2010–2019", "205/55R16"]], 10], ["Volkswagen", "Saveiro", "2009–2015", [["Instalada · 4 veces · 2009–2015", "205/60R15"]], 5], ["Volkswagen", "Passat", "2013–2022", [["⭐ La más instalada · 1 vez · 2022", "235/45R17"], ["Instalada · 1 vez · 2013", "215/55R17"], ["Instalada · 1 vez · 2013", "255/45R18"]], 4], ["Volkswagen", "Crossfox", "2005–2015", [["Instalada · 2 veces · 2005–2015", "205/65R15"]], 3], ["Volkswagen", "Atlas", "2018", [["⭐ La más instalada · 1 vez · 2018", "245/60R18"], ["Instalada · 1 vez · 2018", "235/65R18"]], 2], ["Volkswagen", "Bora", "2006", [["⭐ La más instalada · 1 vez · 2006", "195/65R15"], ["Instalada · 1 vez", "225/45R17"]], 2], ["Volkswagen", "Crafter", "2023–2024", [["⭐ La más instalada · 1 vez · 2023", "205/75R16C"], ["Instalada · 1 vez · 2024", "235/65R16"]], 2], ["Volkswagen", "GOL", "2012–2013", [["⭐ La más instalada · 1 vez · 2012", "195/55R15"], ["Instalada · 1 vez · 2013", "185/70R14"]], 2], ["Volkswagen", "Pointer", "2000–2004", [["Instalada · 2 veces · 2000–2004", "175/70R13"]], 2], ["Volkswagen", "Sedan", "1985–2001", [["⭐ La más instalada · 1 vez · 1985", "205/40R17"], ["Instalada · 1 vez · 2001", "185/65R15"]], 2], ["Volkswagen", "Taos", "2020–2022", [["Instalada · 2 veces · 2020–2022", "215/50R18"]], 2], ["Volkswagen", "Tiguan", "2018", [["⭐ La más instalada · 1 vez · 2018", "235/50R19"], ["Instalada · 1 vez · 2018", "225/60R17"]], 2]];
 
+<<<<<<< Updated upstream
 var APP_VERSION = '22/12/2026 14:04';
+=======
+<<<<<<< HEAD
+var APP_VERSION = '24/12/2026 14:06';
+=======
+var APP_VERSION = '22/12/2026 14:04';
+>>>>>>> b2bcc06a4099bdd09af4f2a3bd16bd216c59d838
+>>>>>>> Stashed changes
 var PFX = 'pruebas_';                       // en producción: ''
 /* Claves de kiosko: entran una vez al día y SOLO consultan. La venta se cierra con la clave
    de vendedor. (En producción se cambia por la clave real del kiosko.) */
@@ -434,14 +483,14 @@ function irInicio(){
     '</div>';
 }
 
-function irVehiculo(marca, idx){
+function irVehiculoHist(marca, idx){
   window.scrollTo(0, 0);
-  var h = '<div class="crumbs"><button onclick="irInicio()">Inicio</button>›<button onclick="irVehiculo()">Vehículo</button>' + (marca ? '›<span>' + esc(marca) + '</span>' : '') + '</div>';
+  var h = '<div class="crumbs"><button onclick="irInicio()">Inicio</button>›<button onclick="irVehiculoHist()">Vehículo</button>' + (marca ? '›<span>' + esc(marca) + '</span>' : '') + '</div>';
   if(!marca){
     var marcas = []; VEHICULOS.forEach(function(v){ if(marcas.indexOf(v[0]) < 0) marcas.push(v[0]); });
-    h += '<h1>🚗 ¿De qué marca es el vehículo?</h1><div class="grid-btn">' + marcas.map(function(m){ return '<button class="opt" onclick="irVehiculo(\'' + esc(m) + '\')">' + esc(m) + '</button>'; }).join('') + '</div>';
+    h += '<h1>🗂️ Historial de Urbiola: ¿de qué marca es?</h1><p class="sub">Vehículos que nuestros clientes han traído a la sucursal. <button class="btn sec sm" onclick="irVehiculo()">🚗 Volver al catálogo</button></p><div class="grid-btn">' + marcas.map(function(m){ return '<button class="opt" onclick="irVehiculoHist(\'' + esc(m) + '\')">' + esc(m) + '</button>'; }).join('') + '</div>';
   } else if(idx === undefined){
-    h += '<h1>🚗 ' + esc(marca) + ': ¿qué modelo?</h1><div class="grid-btn">' + VEHICULOS.map(function(v, i){ return v[0] === marca ? '<button class="opt" onclick="irVehiculo(\'' + esc(marca) + '\',' + i + ')">' + esc(v[1]) + '<small>' + esc(v[2]) + '</small></button>' : ''; }).join('') + '</div>';
+    h += '<h1>🚗 ' + esc(marca) + ': ¿qué modelo?</h1><div class="grid-btn">' + VEHICULOS.map(function(v, i){ return v[0] === marca ? '<button class="opt" onclick="irVehiculoHist(\'' + esc(marca) + '\',' + i + ')">' + esc(v[1]) + '<small>' + esc(v[2]) + '</small></button>' : ''; }).join('') + '</div>';
   } else {
     var v = VEHICULOS[idx];
     h += '<h1>🚗 ' + esc(v[0] + ' ' + v[1]) + ' <span style="color:var(--mut);font-size:18px">' + esc(v[2]) + '</span></h1><p class="sub">Medidas que se le han instalado en Urbiola. ¿Cuál trae?</p><div class="grid-btn">' +
@@ -783,5 +832,229 @@ function kFotoVer(img){
   ov.style.display = 'flex';
 }
 </script>
+<<<<<<< Updated upstream
+=======
+<<<<<<< HEAD
+<script>
+/* 24/12/2026: núcleo del CATÁLOGO MAESTRO DE VEHÍCULOS (lo usan el kiosko y la app de ventas).
+   Lee datos/catalogo_vehiculos.json (lo genera build_catalogo_vehiculos.py desde el Excel). */
+var VC = (function(){
+  var cache = null, prom = null;
+  function cargar(url){
+    if(cache) return Promise.resolve(cache);
+    if(prom) return prom;
+    prom = fetch(url + (url.indexOf('?') < 0 ? '?' : '&') + 'v=' + Math.floor(Date.now() / 600000), {cache:'no-store'})
+      .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function(j){ if(!j || !j.vehiculos || !j.vehiculos.length) throw new Error('catálogo vacío'); cache = j; return j; })
+      .catch(function(e){ prom = null; throw e; });
+    return prom;
+  }
+  function norm(t){ return String(t || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[^A-Z0-9]/g, ''); }
+  function marcas(cat){ var o = []; cat.vehiculos.forEach(function(g){ if(o.indexOf(g.marca) < 0) o.push(g.marca); }); return o.sort(); }
+  function modelos(cat, marca){
+    var o = []; cat.vehiculos.forEach(function(g){ if(g.marca === marca && o.indexOf(g.modelo) < 0) o.push(g.modelo); }); return o.sort();
+  }
+  function gensDe(cat, marca, modelo){ return cat.vehiculos.filter(function(g){ return g.marca === marca && g.modelo === modelo; }); }
+  function anios(cat, marca, modelo){
+    var s = {}; gensDe(cat, marca, modelo).forEach(function(g){ for(var y = g.anios[0]; y <= g.anios[1]; y++) s[y] = 1; });
+    return Object.keys(s).map(Number).sort(function(a, b){ return b - a; });
+  }
+  function versiones(cat, marca, modelo, anio){
+    var out = [];
+    gensDe(cat, marca, modelo).forEach(function(g){
+      if(anio >= g.anios[0] && anio <= g.anios[1]) g.versiones.forEach(function(v, i){ out.push({gen:g, ver:v, i:i}); });
+    });
+    return out;
+  }
+  /* ¿La llanta del inventario es de carga (C / LT)? */
+  function esCarga(desc, medida){
+    var d = ' ' + String(desc || '').toUpperCase() + ' ' + String(medida || '').toUpperCase().replace(/\s+/g, '') + ' ';
+    return /\bLT\b|\bLT\d|\d{1,2}\s?PR\b|R\d{2}C\b|\s\d{1,2}C\s|\bC\s\d{3}\/\d{3}|\d{3}\/\d{3}[A-Z]?\s/.test(d);
+  }
+  /* Índice de carga (el primero, o sencillo/doble) que viene en la descripción */
+  function cargaDe(desc){
+    var m = (' ' + String(desc || '').toUpperCase() + ' ').match(/\s([1-9]\d{1,2})(?:\/([1-9]\d{1,2}))?\s?([LMNPQRSTUHVWY])(?=\s)/);
+    return m ? +m[1] : null;
+  }
+  /* Historial (VEHICULOS de vehiculos.js): empata por alias de marca y modelo y por años que se crucen. */
+  function histDe(cat, hist, gen){
+    if(!hist || !hist.length) return [];
+    var marcaAl = []; (cat.marcas || []).forEach(function(m){ if(m.marca === gen.marca) marcaAl = m.alias_norm || []; });
+    if(marcaAl.indexOf(norm(gen.marca)) < 0) marcaAl = marcaAl.concat([norm(gen.marca)]);
+    var gens = gensDe(cat, gen.marca, gen.modelo);
+    var out = [];
+    hist.forEach(function(h){
+      if(marcaAl.indexOf(norm(h[0])) < 0) return;
+      var nm = norm(h[1]), mejor = null, largo = 0;
+      cat.vehiculos.forEach(function(g){
+        if(g.marca !== gen.marca) return;
+        (g.alias_norm || []).some(function(al){
+          if(!al) return false;
+          if(nm === al || (al.length >= 3 && (nm.indexOf(al) === 0 || nm.indexOf(al) >= 0))){
+            var L = al.length + (nm === al ? 100 : 0); if(L > largo){ largo = L; mejor = g; } return true;
+          }
+          return false;
+        });
+      });
+      if(!mejor || mejor.modelo !== gen.modelo) return;
+      var ys = String(h[2] || '').match(/\d{4}/g) || [], a = ys.length ? Math.min.apply(null, ys.map(Number)) : 0, b = ys.length ? Math.max.apply(null, ys.map(Number)) : 9999;
+      if(!gens.some(function(g){ return g.anios[0] <= b && a <= g.anios[1]; })) return;
+      out.push(h);
+    });
+    return out;
+  }
+  return {cargar:cargar, norm:norm, marcas:marcas, modelos:modelos, anios:anios, versiones:versiones, gensDe:gensDe, esCarga:esCarga, cargaDe:cargaDe, histDe:histDe};
+})();
+
+/* ---------- Cascada del catálogo maestro ---------- */
+var KV = {paso:0}, KV_CAT = null;
+function kvUrl(){ return '../datos/catalogo_vehiculos.json'; }
+function irVehiculo(marca, idx){
+  if(idx !== undefined) return irVehiculoHist(marca, idx);   /* llamadas del historial */
+  window.scrollTo(0, 0);
+  $('main').innerHTML = '<div class="note">Cargando catálogo de vehículos…</div>';
+  VC.cargar(kvUrl()).then(function(cat){ KV_CAT = cat; KV = {paso:1}; kvPintar(); })
+    .catch(function(){ irVehiculoHist(marca); });   /* respaldo: búsqueda anterior */
+}
+function kvNueva(){ KV = {paso:1}; kvPintar(); }
+function kvIr(p){ KV.paso = p; if(p < 2) KV.marca = null; if(p < 3) KV.modelo = null; if(p < 4) KV.anio = null; kvPintar(); }
+function kvSel(campo, valor){
+  KV[campo] = valor;
+  if(campo === 'marca') KV.paso = 2;
+  else if(campo === 'modelo') KV.paso = 3;
+  else if(campo === 'anio'){
+    var vs = VC.versiones(KV_CAT, KV.marca, KV.modelo, KV.anio);
+    if(vs.length === 1){ KV.sel = vs[0]; KV.paso = 5; } else KV.paso = 4;
+  }
+  kvPintar();
+}
+function kvVer(i){ KV.sel = VC.versiones(KV_CAT, KV.marca, KV.modelo, KV.anio)[i]; KV.paso = 5; kvPintar(); }
+function kvAttr(s){ return esc(s).replace(/'/g, '&#39;'); }
+function kvPasos(){
+  var L = ['Marca', 'Modelo', 'Año', 'Versión'];
+  return '<div class="kv-steps">' + L.map(function(t, i){
+    var p = i + 1, val = [KV.marca, KV.modelo, KV.anio, KV.sel && KV.sel.ver.nombre][i];
+    return '<button class="' + (KV.paso === p ? 'on' : (val ? 'ok' : '')) + '" ' + (p < KV.paso || (p === 4 && KV.paso === 5) ? 'onclick="kvIr(' + p + ')"' : 'disabled') + '>' + p + '. ' + (val ? esc(String(val)) : t) + '</button>';
+  }).join('') + '</div>';
+}
+function kvPintar(){
+  window.scrollTo(0, 0);
+  var h = '<div class="crumbs"><button onclick="irInicio()">Inicio</button>›<span>Vehículo</span></div>' +
+    '<div class="kv-top"><h1 style="margin:0">🚗 Buscar por vehículo</h1><button class="kv-new" onclick="kvNueva()">🔄 Nueva búsqueda</button></div>' + kvPasos();
+  if(KV.paso === 1){
+    h += '<h2>¿De qué marca es?</h2><div class="kv-grid">' + VC.marcas(KV_CAT).map(function(m){ return '<button class="opt" onclick="kvSel(\'marca\',\'' + kvAttr(m) + '\')">' + esc(m) + '</button>'; }).join('') + '</div>' +
+      '<div class="note">¿No aparece la marca o el modelo? <button class="btn sec sm" onclick="irVehiculoHist()">🗂️ Buscar en el historial de Urbiola</button> <button class="btn sec sm" onclick="irMedida()">📏 Tengo la medida</button></div>';
+  } else if(KV.paso === 2){
+    h += '<h2>' + esc(KV.marca) + ': ¿qué modelo?</h2><div class="kv-grid">' + VC.modelos(KV_CAT, KV.marca).map(function(m){
+      var g = VC.gensDe(KV_CAT, KV.marca, m), carga = g.some(function(x){ return x.versiones.some(function(v){ return v.requiere_carga; }); });
+      return '<button class="opt" onclick="kvSel(\'modelo\',\'' + kvAttr(m) + '\')">' + esc(m) + (carga ? '<span class="kv-tag">CARGA</span>' : '') + '</button>'; }).join('') + '</div>' +
+      '<div class="note">¿No aparece el modelo? <button class="btn sec sm" onclick="kvHistMarca()">🗂️ Ver historial de ' + esc(KV.marca) + '</button></div>';
+  } else if(KV.paso === 3){
+    h += '<h2>' + esc(KV.marca + ' ' + KV.modelo) + ': ¿de qué año?</h2><div class="kv-grid anios">' + VC.anios(KV_CAT, KV.marca, KV.modelo).map(function(y){ return '<button class="opt" onclick="kvSel(\'anio\',' + y + ')">' + y + '</button>'; }).join('') + '</div>';
+  } else if(KV.paso === 4){
+    h += '<h2>' + esc(KV.marca + ' ' + KV.modelo + ' ' + KV.anio) + ': ¿qué versión?</h2><p class="sub">Si no sabes la versión, revisa la medida en la llanta actual o en la etiqueta de la puerta.</p><div class="kv-grid">' +
+      VC.versiones(KV_CAT, KV.marca, KV.modelo, KV.anio).map(function(x, i){ return '<button class="opt" onclick="kvVer(' + i + ')">' + esc(x.ver.nombre) + '<small>' + esc(x.ver.oem.medida) + '</small>' + (x.ver.requiere_carga ? '<span class="kv-tag">CARGA ' + esc(x.ver.oem.tipo) + '</span>' : '') + '</button>'; }).join('') + '</div>';
+  } else {
+    h += kvResultado();
+  }
+  $('main').innerHTML = h;
+}
+function kvHistMarca(){ var tiene = VEHICULOS.some(function(v){ return v[0] === KV.marca; }); irVehiculoHist(tiene ? KV.marca : undefined); }
+/* Inventario compatible con una medida, aplicando el filtro de carga de la versión */
+function kvFiltro(){ var v = KV.sel.ver; return {requiereCarga: !!v.requiere_carga, cargaMin: v.oem.carga_min || null, verP: false}; }
+function kvPasa(r, kf){
+  var esC = VC.esCarga(r.desc, r.medida), c = VC.cargaDe(r.desc);
+  if(kf.requiereCarga && !esC && !kf.verP) return false;
+  if(kf.cargaMin && c && c < kf.cargaMin && !(kf.verP && !esC)) return false;
+  return true;
+}
+function kvCuenta(med, kf){
+  var k = medKey(med), ocult = 0, n = 0;
+  DB.forEach(function(r){ if(r._k !== k || !(r.disp > 0 || r.exist > 0)) return; if(kvPasa(r, kf)) n++; else if(kf.requiereCarga && !VC.esCarga(r.desc, r.medida)) ocult++; });
+  return {n:n, ocult:ocult};
+}
+function kvVeh(){ return KV.marca + ' ' + KV.modelo + ' ' + KV.anio + ' · ' + KV.sel.ver.nombre; }
+function kvBtnMed(med, sub, kf){
+  var c = kvCuenta(med, kf);
+  return '<button class="kv-med" onclick="kvVerMedida(\'' + kvAttr(med) + '\')"><span>' + esc(med) + '<small>' + sub + (c.ocult ? ' · ' + c.ocult + ' de pasajero ocultas' : '') + '</small></span><span class="n' + (c.n ? '' : ' cero') + '">' + (c.n ? c.n + ' opciones' : 'sin disponible') + '</span></button>';
+}
+function kvResultado(){
+  var x = KV.sel, v = x.ver, o = v.oem, kf = kvFiltro();
+  var tipoTxt = o.tipo === 'P' ? 'Pasajero' : (o.tipo === 'C' ? 'Carga (C, comercial)' : 'Carga LT (Light Truck)');
+  var h = '<h2>' + esc(kvVeh()) + '</h2>' +
+    '<div class="kv-oem"><div class="args-t">Medida de fábrica (equipo original)</div><div class="m">' + esc(o.medida) + '</div>' +
+    '<div>Índice de carga <b>' + esc(o.carga) + '</b>' + (o.velocidad ? ' · velocidad <b>' + esc(o.velocidad) + '</b>' : '') + ' · <b>' + tipoTxt + '</b></div>' +
+    (v.notas ? '<div style="color:var(--mut);margin-top:4px">' + esc(v.notas) + '</div>' : '') + '</div>';
+  if(v.requiere_carga) h += '<div class="kv-lock">🔒 Este vehículo usa <b>llanta de carga (' + esc(o.tipo) + ')</b>, índice de carga mínimo <b>' + esc(String(o.carga_min)) + '</b>. Solo se muestran llantas de carga; las de pasajero quedan ocultas para evitar errores.</div>';
+  if(!v.verificado) h += '<div class="note warn">⚠️ Medida tomada de fichas técnicas: <b>confírmala</b> en la etiqueta del poste de la puerta del conductor o en la llanta actual.</div>';
+  h += '<div class="kv-sec">De fábrica</div>' + kvBtnMed(o.medida, 'Medida original' + (o.carga ? ' · carga ' + o.carga : ''), kf);
+  if(v.equivalentes && v.equivalentes.length){
+    h += '<div class="kv-sec">Medidas equivalentes</div>' + v.equivalentes.map(function(e){
+      var d = e.dif_diametro_pct; return kvBtnMed(e.medida, 'Equivalente · ' + (d > 0 ? '+' : '') + d + ' % de diámetro', kf); }).join('');
+  }
+  var hist = VC.histDe(KV_CAT, VEHICULOS, x.gen), meds = {};
+  hist.forEach(function(hh){ hh[3].forEach(function(m){ var k = medKey(m[1]); if(!meds[k]) meds[k] = {m:m[1], t:m[0]}; }); });
+  var ks = Object.keys(meds).filter(function(k){ return k !== medKey(o.medida) && !(v.equivalentes || []).some(function(e){ return medKey(e.medida) === k; }); });
+  if(ks.length){
+    h += '<div class="kv-sec">📊 Lo que más instalan nuestros clientes</div><p class="sub" style="margin-top:0">Medidas reales de nuestras órdenes de servicio para este modelo. Pueden ser cambios del cliente: confirma con la etiqueta.</p>' +
+      ks.slice(0, 5).map(function(k){ return kvBtnMed(meds[k].m, esc(meds[k].t), kf); }).join('');
+  }
+  h += '<div class="note">¿No es la versión del cliente? <button class="btn sec sm" onclick="kvIr(4)">‹ Cambiar versión</button> <button class="btn sec sm" onclick="irMedida()">📏 Tengo la medida</button></div>';
+  return h;
+}
+/* Resultados de una medida con el filtro de carga activo */
+function kvVerMedida(med){
+  window.scrollTo(0, 0);
+  estado = {k:medKey(med), veh:kvVeh(), uso:'todos', abiertos:{}, qty:{}, kf:kvFiltro(), kvMed:med};
+  ULT_VEH = estado.veh;
+  pintarResultados();
+}
+(function(){
+  var _pr = pintarResultados;
+  pintarResultados = function(){
+    if(!estado || !estado.kf) return _pr.apply(this, arguments);
+    var full = DB, kf = estado.kf, k = estado.k, ocult = 0;
+    DB = full.filter(function(r){ if(r._k !== k) return true; var ok = kvPasa(r, kf); if(!ok && (r.disp > 0 || r.exist > 0) && kf.requiereCarga && !VC.esCarga(r.desc, r.medida)) ocult++; return ok; });
+    try{ _pr.apply(this, arguments); } finally { DB = full; }
+    var h1 = document.querySelector('#main h1'); if(!h1) return;
+    var b = '<div class="kv-lock">' + (kf.requiereCarga ? (kf.verP ? '⚠️ Estás viendo también llantas de <b>pasajero</b>: NO son para este vehículo de carga.' : '🔒 Solo llantas de <b>carga (C / LT)</b>' + (kf.cargaMin ? ' con índice de carga ≥ <b>' + kf.cargaMin + '</b>' : '') + '.' + (ocult ? ' Se ocultaron ' + ocult + ' de pasajero.' : '')) : (kf.cargaMin ? 'Índice de carga mínimo de fábrica: <b>' + kf.cargaMin + '</b> (no se muestran las de menor carga).' : '')) +
+      '<div><button class="btn sec sm" onclick="KV.paso=5;kvPintar()">‹ Volver al vehículo</button> ' +
+      (kf.requiereCarga && ocult && !kf.verP ? '<button class="btn sec sm" onclick="estado.kf.verP=true;pintarResultados()">Mostrar también las de pasajero (no recomendado)</button>' : '') +
+      (kf.verP ? '<button class="btn sec sm" onclick="estado.kf.verP=false;pintarResultados()">Ocultar las de pasajero</button>' : '') + '</div></div>';
+    h1.insertAdjacentHTML('afterend', b);
+  };
+  var _vm = verMedida;   /* una búsqueda normal por medida quita el filtro */
+  verMedida = function(k, veh){ return _vm.apply(this, arguments); };
+  var _tj = tarjeta;     /* aviso en tarjetas sin índice de carga cuando el vehículo es de carga */
+  tarjeta = function(r){
+    var t = _tj.apply(this, arguments);
+    if(estado && estado.kf && estado.kf.requiereCarga && !VC.cargaDe(r.desc)) t = t.replace('<div class="tags">', '<div class="tags"><span class="tag warn">⚠️ Verificar índice de carga</span>');
+    return t;
+  };
+})();
+/* ---------- Reinicio por inactividad (kiosko) ---------- */
+(function(){
+  var ULT = Date.now(), cuenta = 0, tmr = null;
+  function actividad(){ ULT = Date.now(); if(cuenta){ cuenta = 0; clearInterval(tmr); tmr = null; setTimeout(function(){ var o = document.getElementById('kvIdle'); if(o && !cuenta) o.style.display = 'none'; }, 60); } }
+  ['pointerdown', 'touchstart', 'keydown'].forEach(function(ev){ window.addEventListener(ev, actividad, {passive:true, capture:true}); });
+  ['wheel', 'scroll'].forEach(function(ev){ window.addEventListener(ev, function(){ if(!cuenta) ULT = Date.now(); }, {passive:true, capture:true}); });
+  function enInicio(){ return !!document.querySelector('#main .big3'); }
+  window.KV_IDLE_S = 90; window.KV_AVISO_S = 15;
+  setInterval(function(){
+    if(cuenta || typeof user === 'undefined' || !user || enInicio()) return;
+    if(Date.now() - ULT < window.KV_IDLE_S * 1000) return;
+    var o = document.getElementById('kvIdle');
+    if(!o){ o = document.createElement('div'); o.id = 'kvIdle'; o.innerHTML = '<div>¿Sigues ahí?<br>Volviendo al inicio en<b id="kvIdleN"></b><button class="btn" onclick="this.blur()">Sí, sigo aquí</button></div>'; document.body.appendChild(o); }
+    cuenta = window.KV_AVISO_S; document.getElementById('kvIdleN').textContent = cuenta; o.style.display = 'flex';
+    tmr = setInterval(function(){
+      cuenta--; var n = document.getElementById('kvIdleN'); if(n) n.textContent = cuenta;
+      if(cuenta <= 0){ clearInterval(tmr); tmr = null; o.style.display = 'none'; try{ cerrarModal(); }catch(e){} KV = {paso:0}; irInicio(); ULT = Date.now(); }
+    }, 1000);
+  }, 1000);
+})();
+</script>
+=======
+>>>>>>> b2bcc06a4099bdd09af4f2a3bd16bd216c59d838
+>>>>>>> Stashed changes
 </body>
 </html>
