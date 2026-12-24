@@ -131,8 +131,8 @@
     "CHRYSLER"
    ],
    "alias_norm": [
-    "CHRYSLER",
     "DODGERAM",
+    "CHRYSLER",
     "DODGE",
     "RAM"
    ]
@@ -167,6 +167,153 @@
   }
  ],
  "vehiculos": [
+  {
+   "id": "chevrolet-aveo-t250",
+   "marca": "Chevrolet",
+   "modelo": "Aveo",
+   "segmento": "auto",
+   "anios": [
+    2008,
+    2017
+   ],
+   "alias": [
+    "AVEO",
+    "AVEO LS",
+    "AVEO LT",
+    "AVEO NG",
+    "AVEO HB"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/60R14",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 578,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/65R14",
+       "dif_diametro_pct": 1.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación T250"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "AVEONG",
+    "AVEOLS",
+    "AVEOLT",
+    "AVEOHB",
+    "AVEO"
+   ]
+  },
+  {
+   "id": "chevrolet-aveo-ng",
+   "marca": "Chevrolet",
+   "modelo": "Aveo",
+   "segmento": "auto",
+   "anios": [
+    2018,
+    2023
+   ],
+   "alias": [
+    "AVEO",
+    "AVEO LS",
+    "AVEO LT",
+    "AVEO NG",
+    "AVEO HB"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/60R15",
+      "carga": "84",
+      "carga_min": 84,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 603,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/55R15",
+       "dif_diametro_pct": -1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Aveo NG"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "AVEONG",
+    "AVEOLS",
+    "AVEOLT",
+    "AVEOHB",
+    "AVEO"
+   ]
+  },
+  {
+   "id": "chevrolet-aveo-g3",
+   "marca": "Chevrolet",
+   "modelo": "Aveo",
+   "segmento": "auto",
+   "anios": [
+    2024,
+    2026
+   ],
+   "alias": [
+    "AVEO",
+    "AVEO LS",
+    "AVEO LT",
+    "AVEO NG",
+    "AVEO HB"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/65R15",
+      "carga": "88",
+      "carga_min": 88,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 622,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/60R15",
+       "dif_diametro_pct": -1.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Nueva generación 2024"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "AVEONG",
+    "AVEOLS",
+    "AVEOLT",
+    "AVEOHB",
+    "AVEO"
+   ]
+  },
   {
    "id": "chevrolet-colorado",
    "marca": "Chevrolet",
@@ -369,8 +516,8 @@
    "alias_norm": [
     "SILVERADOCUSTOM",
     "SILVERADO1500",
-    "SILVERADOLT",
     "SILVERADOWT",
+    "SILVERADOLT",
     "SILVERADO",
     "CHEYENNE"
    ]
@@ -442,8 +589,8 @@
    "alias_norm": [
     "SILVERADOCUSTOM",
     "SILVERADO1500",
-    "SILVERADOLT",
     "SILVERADOWT",
+    "SILVERADOLT",
     "SILVERADO",
     "CHEYENNE"
    ]
@@ -493,8 +640,8 @@
    "verificado": false,
    "alias_norm": [
     "SILVERADO25003500HD",
-    "SILVERADO3500",
     "SILVERADO2500",
+    "SILVERADO3500",
     "CHEYENNE2500",
     "SILVERADOHD",
     "3500",
@@ -546,8 +693,8 @@
    "verificado": false,
    "alias_norm": [
     "SILVERADO25003500HD",
-    "SILVERADO3500",
     "SILVERADO2500",
+    "SILVERADO3500",
     "CHEYENNE2500",
     "SILVERADOHD",
     "3500",
@@ -744,8 +891,8 @@
    "verificado": false,
    "alias_norm": [
     "TORNADOPICKUP",
-    "TORNADOLT",
     "TORNADOLS",
+    "TORNADOLT",
     "TORNADO"
    ]
   },
@@ -788,6 +935,254 @@
     "TORNADOCARGO",
     "TORNADOVAN",
     "VANTORNADO"
+   ]
+  },
+  {
+   "id": "ford-escape-1g",
+   "marca": "Ford",
+   "modelo": "Escape",
+   "segmento": "suv",
+   "anios": [
+    2001,
+    2007
+   ],
+   "alias": [
+    "ESCAPE",
+    "ESCAPE XLS",
+    "ESCAPE XLT",
+    "ESCAPE LIMITED",
+    "ESCAPE HYBRID",
+    "ESCAPE TITANIUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "235/70R16",
+      "carga": "104",
+      "carga_min": 104,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 735,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/75R16",
+       "dif_diametro_pct": 1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "1a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ESCAPETITANIUM",
+    "ESCAPELIMITED",
+    "ESCAPEHYBRID",
+    "ESCAPEXLT",
+    "ESCAPEXLS",
+    "ESCAPE"
+   ]
+  },
+  {
+   "id": "ford-escape-2g",
+   "marca": "Ford",
+   "modelo": "Escape",
+   "segmento": "suv",
+   "anios": [
+    2008,
+    2012
+   ],
+   "alias": [
+    "ESCAPE",
+    "ESCAPE XLS",
+    "ESCAPE XLT",
+    "ESCAPE LIMITED",
+    "ESCAPE HYBRID",
+    "ESCAPE TITANIUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "235/70R16",
+      "carga": "104",
+      "carga_min": 104,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 735,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/75R16",
+       "dif_diametro_pct": 1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "2a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ESCAPETITANIUM",
+    "ESCAPELIMITED",
+    "ESCAPEHYBRID",
+    "ESCAPEXLT",
+    "ESCAPEXLS",
+    "ESCAPE"
+   ]
+  },
+  {
+   "id": "ford-escape-3g",
+   "marca": "Ford",
+   "modelo": "Escape",
+   "segmento": "suv",
+   "anios": [
+    2013,
+    2019
+   ],
+   "alias": [
+    "ESCAPE",
+    "ESCAPE XLS",
+    "ESCAPE XLT",
+    "ESCAPE LIMITED",
+    "ESCAPE HYBRID",
+    "ESCAPE TITANIUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "S / SE",
+     "oem": {
+      "medida": "235/55R17",
+      "carga": "99",
+      "carga_min": 99,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 690,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/60R17",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    },
+    {
+     "nombre": "Titanium",
+     "oem": {
+      "medida": "235/50R18",
+      "carga": "97",
+      "carga_min": 97,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 692,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/55R18",
+       "dif_diametro_pct": 1.8
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "3a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ESCAPETITANIUM",
+    "ESCAPELIMITED",
+    "ESCAPEHYBRID",
+    "ESCAPEXLT",
+    "ESCAPEXLS",
+    "ESCAPE"
+   ]
+  },
+  {
+   "id": "ford-escape-4g",
+   "marca": "Ford",
+   "modelo": "Escape",
+   "segmento": "suv",
+   "anios": [
+    2020,
+    2026
+   ],
+   "alias": [
+    "ESCAPE",
+    "ESCAPE XLS",
+    "ESCAPE XLT",
+    "ESCAPE LIMITED",
+    "ESCAPE HYBRID",
+    "ESCAPE TITANIUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "S / SE",
+     "oem": {
+      "medida": "225/65R17",
+      "carga": "102",
+      "carga_min": 102,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 724,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/60R17",
+       "dif_diametro_pct": -1.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "4a generación"
+    },
+    {
+     "nombre": "Titanium",
+     "oem": {
+      "medida": "225/60R18",
+      "carga": "100",
+      "carga_min": 100,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 727,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "235/55R18",
+       "dif_diametro_pct": -1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "4a generación"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "ESCAPETITANIUM",
+    "ESCAPELIMITED",
+    "ESCAPEHYBRID",
+    "ESCAPEXLT",
+    "ESCAPEXLS",
+    "ESCAPE"
    ]
   },
   {
@@ -882,8 +1277,8 @@
     "LOBOLARIAT",
     "F150LOBO",
     "LOBO4X4",
-    "LOBO",
-    "F150"
+    "F150",
+    "LOBO"
    ]
   },
   {
@@ -956,8 +1351,212 @@
     "LOBOLARIAT",
     "F150LOBO",
     "LOBO4X4",
-    "LOBO",
-    "F150"
+    "F150",
+    "LOBO"
+   ]
+  },
+  {
+   "id": "ford-super-duty-1999",
+   "marca": "Ford",
+   "modelo": "F-250 / F-350 Super Duty",
+   "segmento": "carga",
+   "anios": [
+    1999,
+    2007
+   ],
+   "alias": [
+    "F-250 / F-350 SUPER DUTY",
+    "F250",
+    "F-250",
+    "F 250",
+    "F350",
+    "F-350",
+    "F 350",
+    "SUPER DUTY",
+    "F250 SUPER DUTY",
+    "F350 SUPER DUTY"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "LT235/85R16",
+      "carga": "120/116",
+      "carga_min": 120,
+      "velocidad": "Q",
+      "tipo": "LT",
+      "diametro_mm": 806,
+      "rin": "16"
+     },
+     "requiere_carga": true,
+     "equivalentes": [],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta LT de carga."
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "F250F350SUPERDUTY",
+    "F350SUPERDUTY",
+    "F250SUPERDUTY",
+    "SUPERDUTY",
+    "F350",
+    "F250"
+   ]
+  },
+  {
+   "id": "ford-super-duty-2008",
+   "marca": "Ford",
+   "modelo": "F-250 / F-350 Super Duty",
+   "segmento": "carga",
+   "anios": [
+    2008,
+    2016
+   ],
+   "alias": [
+    "F-250 / F-350 SUPER DUTY",
+    "F250",
+    "F-250",
+    "F 250",
+    "F350",
+    "F-350",
+    "F 350",
+    "SUPER DUTY",
+    "F250 SUPER DUTY",
+    "F350 SUPER DUTY"
+   ],
+   "versiones": [
+    {
+     "nombre": "XL",
+     "oem": {
+      "medida": "LT245/75R17",
+      "carga": "121/118",
+      "carga_min": 121,
+      "velocidad": "S",
+      "tipo": "LT",
+      "diametro_mm": 799,
+      "rin": "17"
+     },
+     "requiere_carga": true,
+     "equivalentes": [
+      {
+       "medida": "LT255/70R17",
+       "dif_diametro_pct": -1.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta LT de carga."
+    },
+    {
+     "nombre": "XLT / Lariat",
+     "oem": {
+      "medida": "LT275/65R18",
+      "carga": "123/120",
+      "carga_min": 123,
+      "velocidad": "S",
+      "tipo": "LT",
+      "diametro_mm": 815,
+      "rin": "18"
+     },
+     "requiere_carga": true,
+     "equivalentes": [
+      {
+       "medida": "LT265/70R18",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta LT de carga."
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "F250F350SUPERDUTY",
+    "F350SUPERDUTY",
+    "F250SUPERDUTY",
+    "SUPERDUTY",
+    "F350",
+    "F250"
+   ]
+  },
+  {
+   "id": "ford-super-duty-2017",
+   "marca": "Ford",
+   "modelo": "F-250 / F-350 Super Duty",
+   "segmento": "carga",
+   "anios": [
+    2017,
+    2026
+   ],
+   "alias": [
+    "F-250 / F-350 SUPER DUTY",
+    "F250",
+    "F-250",
+    "F 250",
+    "F350",
+    "F-350",
+    "F 350",
+    "SUPER DUTY",
+    "F250 SUPER DUTY",
+    "F350 SUPER DUTY"
+   ],
+   "versiones": [
+    {
+     "nombre": "XL",
+     "oem": {
+      "medida": "LT245/75R17",
+      "carga": "121/118",
+      "carga_min": 121,
+      "velocidad": "S",
+      "tipo": "LT",
+      "diametro_mm": 799,
+      "rin": "17"
+     },
+     "requiere_carga": true,
+     "equivalentes": [
+      {
+       "medida": "LT255/70R17",
+       "dif_diametro_pct": -1.3
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta LT de carga."
+    },
+    {
+     "nombre": "XLT / Lariat",
+     "oem": {
+      "medida": "LT275/70R18",
+      "carga": "125/122",
+      "carga_min": 125,
+      "velocidad": "S",
+      "tipo": "LT",
+      "diametro_mm": 842,
+      "rin": "18"
+     },
+     "requiere_carga": true,
+     "equivalentes": [
+      {
+       "medida": "LT285/65R18",
+       "dif_diametro_pct": -1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta LT de carga."
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "F250F350SUPERDUTY",
+    "F350SUPERDUTY",
+    "F250SUPERDUTY",
+    "SUPERDUTY",
+    "F350",
+    "F250"
    ]
   },
   {
@@ -1143,8 +1742,8 @@
    "alias_norm": [
     "SIERRADENALI",
     "SIERRA1500",
-    "SIERRA",
-    "DENALI"
+    "DENALI",
+    "SIERRA"
    ]
   },
   {
@@ -1481,10 +2080,10 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "SPRINTERVAN",
     "SPRINTER415",
-    "SPRINTER515",
     "SPRINTER311",
+    "SPRINTER515",
+    "SPRINTERVAN",
     "SPRINTER"
    ]
   },
@@ -1530,10 +2129,10 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "SPRINTERVAN",
     "SPRINTER415",
-    "SPRINTER515",
     "SPRINTER311",
+    "SPRINTER515",
+    "SPRINTERVAN",
     "SPRINTER"
    ]
   },
@@ -1607,6 +2206,65 @@
    ]
   },
   {
+   "id": "nissan-np300-chasis-d22",
+   "marca": "Nissan",
+   "modelo": "NP300 Chasis / Estacas",
+   "segmento": "carga",
+   "anios": [
+    2009,
+    2015
+   ],
+   "alias": [
+    "NP300 CHASIS / ESTACAS",
+    "NP300",
+    "NP 300",
+    "NP-300",
+    "NP300 CHASIS",
+    "NP300 ESTACAS",
+    "ESTACAS",
+    "CHASIS CABINA",
+    "ESTAQUITAS",
+    "D22",
+    "PICK UP NISSAN"
+   ],
+   "versiones": [
+    {
+     "nombre": "Chasis / Estacas",
+     "oem": {
+      "medida": "195R15C",
+      "carga": "106/104",
+      "carga_min": 106,
+      "velocidad": "R",
+      "tipo": "C",
+      "diametro_mm": 701,
+      "rin": "15"
+     },
+     "requiere_carga": true,
+     "equivalentes": [
+      {
+       "medida": "195/80R15C",
+       "dif_diametro_pct": -1.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta de carga (C). Generación D22"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "NP300CHASISESTACAS",
+    "PICKUPNISSAN",
+    "NP300ESTACAS",
+    "CHASISCABINA",
+    "NP300CHASIS",
+    "ESTAQUITAS",
+    "ESTACAS",
+    "NP300",
+    "D22"
+   ]
+  },
+  {
    "id": "nissan-np300-chasis",
    "marca": "Nissan",
    "modelo": "NP300 Chasis / Estacas",
@@ -1677,9 +2335,9 @@
    "verificado": false,
    "alias_norm": [
     "NP300CHASISESTACAS",
+    "PICKUPNISSAN",
     "NP300ESTACAS",
     "CHASISCABINA",
-    "PICKUPNISSAN",
     "NP300CHASIS",
     "ESTAQUITAS",
     "ESTACAS",
@@ -1758,11 +2416,408 @@
    "verificado": false,
    "alias_norm": [
     "NP300FRONTIERLE",
-    "FRONTIERNP300",
-    "NP300FRONTIER",
     "FRONTIERPRO4X",
+    "NP300FRONTIER",
+    "FRONTIERNP300",
     "FRONTIER",
     "NAVARA"
+   ]
+  },
+  {
+   "id": "nissan-d21",
+   "marca": "Nissan",
+   "modelo": "Pick-up D21",
+   "segmento": "carga",
+   "anios": [
+    1990,
+    2008
+   ],
+   "alias": [
+    "PICK-UP D21",
+    "D21",
+    "D-21",
+    "D 21",
+    "PICKUP",
+    "PICK UP",
+    "PICK-UP",
+    "PICK UP D21",
+    "NISSAN PICK UP"
+   ],
+   "versiones": [
+    {
+     "nombre": "Rin 14",
+     "oem": {
+      "medida": "185R14C",
+      "carga": "102/100",
+      "carga_min": 102,
+      "velocidad": "R",
+      "tipo": "C",
+      "diametro_mm": 659,
+      "rin": "14"
+     },
+     "requiere_carga": true,
+     "equivalentes": [
+      {
+       "medida": "195R14C",
+       "dif_diametro_pct": 2.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta de carga (C)."
+    },
+    {
+     "nombre": "Rin 15",
+     "oem": {
+      "medida": "195R15C",
+      "carga": "106/104",
+      "carga_min": 106,
+      "velocidad": "R",
+      "tipo": "C",
+      "diametro_mm": 701,
+      "rin": "15"
+     },
+     "requiere_carga": true,
+     "equivalentes": [
+      {
+       "medida": "195/80R15C",
+       "dif_diametro_pct": -1.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Llanta de carga (C)."
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "NISSANPICKUP",
+    "PICKUPD21",
+    "PICKUP",
+    "D21"
+   ]
+  },
+  {
+   "id": "nissan-sentra-b15",
+   "marca": "Nissan",
+   "modelo": "Sentra",
+   "segmento": "auto",
+   "anios": [
+    2001,
+    2006
+   ],
+   "alias": [
+    "SENTRA",
+    "SENTRA SENSE",
+    "SENTRA ADVANCE",
+    "SENTRA EXCLUSIVE",
+    "SENTRA SR",
+    "SENTRA EMOTION"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "185/65R14",
+      "carga": "86",
+      "carga_min": 86,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 596,
+      "rin": "14"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/60R14",
+       "dif_diametro_pct": -1.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación B15"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SENTRAEXCLUSIVE",
+    "SENTRAEMOTION",
+    "SENTRAADVANCE",
+    "SENTRASENSE",
+    "SENTRASR",
+    "SENTRA"
+   ]
+  },
+  {
+   "id": "nissan-sentra-b16",
+   "marca": "Nissan",
+   "modelo": "Sentra",
+   "segmento": "auto",
+   "anios": [
+    2007,
+    2012
+   ],
+   "alias": [
+    "SENTRA",
+    "SENTRA SENSE",
+    "SENTRA ADVANCE",
+    "SENTRA EXCLUSIVE",
+    "SENTRA SR",
+    "SENTRA EMOTION"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación B16"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SENTRAEXCLUSIVE",
+    "SENTRAEMOTION",
+    "SENTRAADVANCE",
+    "SENTRASENSE",
+    "SENTRASR",
+    "SENTRA"
+   ]
+  },
+  {
+   "id": "nissan-sentra-b17",
+   "marca": "Nissan",
+   "modelo": "Sentra",
+   "segmento": "auto",
+   "anios": [
+    2013,
+    2019
+   ],
+   "alias": [
+    "SENTRA",
+    "SENTRA SENSE",
+    "SENTRA ADVANCE",
+    "SENTRA EXCLUSIVE",
+    "SENTRA SR",
+    "SENTRA EMOTION"
+   ],
+   "versiones": [
+    {
+     "nombre": "Sense",
+     "oem": {
+      "medida": "205/60R16",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 652,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación B17"
+    },
+    {
+     "nombre": "Advance / Exclusive",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación B17"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SENTRAEXCLUSIVE",
+    "SENTRAEMOTION",
+    "SENTRAADVANCE",
+    "SENTRASENSE",
+    "SENTRASR",
+    "SENTRA"
+   ]
+  },
+  {
+   "id": "nissan-sentra-b18",
+   "marca": "Nissan",
+   "modelo": "Sentra",
+   "segmento": "auto",
+   "anios": [
+    2020,
+    2026
+   ],
+   "alias": [
+    "SENTRA",
+    "SENTRA SENSE",
+    "SENTRA ADVANCE",
+    "SENTRA EXCLUSIVE",
+    "SENTRA SR",
+    "SENTRA EMOTION"
+   ],
+   "versiones": [
+    {
+     "nombre": "Sense / Advance",
+     "oem": {
+      "medida": "205/60R16",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 652,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación B18"
+    },
+    {
+     "nombre": "Exclusive / SR",
+     "oem": {
+      "medida": "215/45R18",
+      "carga": "89",
+      "carga_min": 89,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 651,
+      "rin": "18"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "225/40R18",
+       "dif_diametro_pct": -2.1
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación B18"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "SENTRAEXCLUSIVE",
+    "SENTRAEMOTION",
+    "SENTRAADVANCE",
+    "SENTRASENSE",
+    "SENTRASR",
+    "SENTRA"
+   ]
+  },
+  {
+   "id": "nissan-tsuru",
+   "marca": "Nissan",
+   "modelo": "Tsuru",
+   "segmento": "auto",
+   "anios": [
+    1992,
+    2017
+   ],
+   "alias": [
+    "TSURU",
+    "TSURU GS",
+    "TSURU GSI",
+    "TSURU GSII",
+    "TSURU GS1",
+    "TSURU GS2",
+    "TSURU III"
+   ],
+   "versiones": [
+    {
+     "nombre": "GS I",
+     "oem": {
+      "medida": "175/70R13",
+      "carga": "82",
+      "carga_min": 82,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 575,
+      "rin": "13"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "185/70R13",
+       "dif_diametro_pct": 2.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    },
+    {
+     "nombre": "GS II / GS III",
+     "oem": {
+      "medida": "185/70R13",
+      "carga": "86",
+      "carga_min": 86,
+      "velocidad": "T",
+      "tipo": "P",
+      "diametro_mm": 589,
+      "rin": "13"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "175/70R13",
+       "dif_diametro_pct": -2.4
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": ""
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "TSURUGSII",
+    "TSURUGSI",
+    "TSURUIII",
+    "TSURUGS2",
+    "TSURUGS1",
+    "TSURUGS",
+    "TSURU"
    ]
   },
   {
@@ -1808,9 +2863,129 @@
    "verificado": false,
    "alias_norm": [
     "URVANNV350",
+    "URBAN",
     "URVAN",
-    "NV350",
-    "URBAN"
+    "NV350"
+   ]
+  },
+  {
+   "id": "nissan-versa-n17",
+   "marca": "Nissan",
+   "modelo": "Versa",
+   "segmento": "auto",
+   "anios": [
+    2012,
+    2019
+   ],
+   "alias": [
+    "VERSA",
+    "VERSA SENSE",
+    "VERSA ADVANCE",
+    "VERSA EXCLUSIVE",
+    "VERSA PLATINUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "Sense / Advance / Exclusive",
+     "oem": {
+      "medida": "185/65R15",
+      "carga": "88",
+      "carga_min": 88,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 622,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "195/60R15",
+       "dif_diametro_pct": -1.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación N17"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "VERSAEXCLUSIVE",
+    "VERSAPLATINUM",
+    "VERSAADVANCE",
+    "VERSASENSE",
+    "VERSA"
+   ]
+  },
+  {
+   "id": "nissan-versa-n18",
+   "marca": "Nissan",
+   "modelo": "Versa",
+   "segmento": "auto",
+   "anios": [
+    2020,
+    2026
+   ],
+   "alias": [
+    "VERSA",
+    "VERSA SENSE",
+    "VERSA ADVANCE",
+    "VERSA EXCLUSIVE",
+    "VERSA PLATINUM"
+   ],
+   "versiones": [
+    {
+     "nombre": "Sense / Advance",
+     "oem": {
+      "medida": "195/65R15",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 634,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R15",
+       "dif_diametro_pct": -1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación N18"
+    },
+    {
+     "nombre": "Exclusive / Platinum",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Generación N18"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "VERSAEXCLUSIVE",
+    "VERSAPLATINUM",
+    "VERSAADVANCE",
+    "VERSASENSE",
+    "VERSA"
    ]
   },
   {
@@ -2014,8 +3189,8 @@
    "alias_norm": [
     "DODGERAM1500",
     "RAM1500",
-    "LARAMIE",
     "BIGHORN",
+    "LARAMIE",
     "1500"
    ]
   },
@@ -2086,8 +3261,8 @@
    "alias_norm": [
     "DODGERAM1500",
     "RAM1500",
-    "LARAMIE",
     "BIGHORN",
+    "LARAMIE",
     "1500"
    ]
   },
@@ -2159,13 +3334,13 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "DODGERAM4000",
     "DODGERAM2500",
+    "DODGERAM4000",
     "25004000",
-    "RAM2500",
     "RAM4000",
-    "4000",
-    "2500"
+    "RAM2500",
+    "2500",
+    "4000"
    ]
   },
   {
@@ -2211,8 +3386,8 @@
    "verificado": false,
    "alias_norm": [
     "DODGE700",
-    "STRADA",
     "RAM700",
+    "STRADA",
     "700"
    ]
   },
@@ -2696,6 +3871,255 @@
     "AMAROKHIGHLINE",
     "AMAROKV6",
     "AMAROK"
+   ]
+  },
+  {
+   "id": "vw-bora",
+   "marca": "Volkswagen",
+   "modelo": "Bora",
+   "segmento": "auto",
+   "anios": [
+    2006,
+    2010
+   ],
+   "alias": [
+    "BORA",
+    "JETTA BORA"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "195/65R15",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 634,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R15",
+       "dif_diametro_pct": -1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Jetta A5"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "JETTABORA",
+    "BORA"
+   ]
+  },
+  {
+   "id": "vw-jetta-a6",
+   "marca": "Volkswagen",
+   "modelo": "Jetta",
+   "segmento": "auto",
+   "anios": [
+    2011,
+    2018
+   ],
+   "alias": [
+    "JETTA",
+    "JETTA MK6",
+    "JETTA MK7",
+    "JETTA A6",
+    "JETTA A7",
+    "JETTA GLI",
+    "GLI",
+    "JETTA STYLE",
+    "JETTA SPORT"
+   ],
+   "versiones": [
+    {
+     "nombre": "Style / Comfortline",
+     "oem": {
+      "medida": "205/55R16",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 632,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": 1.7
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Jetta A6"
+    },
+    {
+     "nombre": "Sport / GLI",
+     "oem": {
+      "medida": "225/45R17",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "W",
+      "tipo": "P",
+      "diametro_mm": 634,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/50R17",
+       "dif_diametro_pct": 2.0
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Jetta A6"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "JETTASTYLE",
+    "JETTASPORT",
+    "JETTAMK7",
+    "JETTAGLI",
+    "JETTAMK6",
+    "JETTAA7",
+    "JETTAA6",
+    "JETTA",
+    "GLI"
+   ]
+  },
+  {
+   "id": "vw-jetta-a7",
+   "marca": "Volkswagen",
+   "modelo": "Jetta",
+   "segmento": "auto",
+   "anios": [
+    2019,
+    2026
+   ],
+   "alias": [
+    "JETTA",
+    "JETTA MK6",
+    "JETTA MK7",
+    "JETTA A6",
+    "JETTA A7",
+    "JETTA GLI",
+    "GLI",
+    "JETTA STYLE",
+    "JETTA SPORT"
+   ],
+   "versiones": [
+    {
+     "nombre": "Trendline / Comfortline",
+     "oem": {
+      "medida": "205/60R16",
+      "carga": "92",
+      "carga_min": 92,
+      "velocidad": "V",
+      "tipo": "P",
+      "diametro_mm": 652,
+      "rin": "16"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/55R16",
+       "dif_diametro_pct": -1.5
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Jetta A7"
+    },
+    {
+     "nombre": "Highline / R-Line",
+     "oem": {
+      "medida": "205/55R17",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "W",
+      "tipo": "P",
+      "diametro_mm": 657,
+      "rin": "17"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "215/50R17",
+       "dif_diametro_pct": -1.6
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Jetta A7"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "JETTASTYLE",
+    "JETTASPORT",
+    "JETTAMK7",
+    "JETTAGLI",
+    "JETTAMK6",
+    "JETTAA7",
+    "JETTAA6",
+    "JETTA",
+    "GLI"
+   ]
+  },
+  {
+   "id": "vw-jetta-clasico",
+   "marca": "Volkswagen",
+   "modelo": "Jetta Clásico",
+   "segmento": "auto",
+   "anios": [
+    1999,
+    2015
+   ],
+   "alias": [
+    "JETTA CLÁSICO",
+    "JETTA CLASICO",
+    "CLASICO",
+    "JETTA A4",
+    "JETTA CL"
+   ],
+   "versiones": [
+    {
+     "nombre": "Todas",
+     "oem": {
+      "medida": "195/65R15",
+      "carga": "91",
+      "carga_min": 91,
+      "velocidad": "H",
+      "tipo": "P",
+      "diametro_mm": 634,
+      "rin": "15"
+     },
+     "requiere_carga": false,
+     "equivalentes": [
+      {
+       "medida": "205/60R15",
+       "dif_diametro_pct": -1.2
+      }
+     ],
+     "verificado": false,
+     "fuente_verificacion": "",
+     "notas": "Jetta A4"
+    }
+   ],
+   "verificado": false,
+   "alias_norm": [
+    "JETTACLASICO",
+    "JETTAA4",
+    "CLASICO",
+    "JETTACL"
    ]
   },
   {
