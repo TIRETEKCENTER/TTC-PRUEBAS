@@ -146,8 +146,8 @@
    ],
    "alias_norm": [
     "TOYOTTA",
-    "TOYOYA",
-    "TOYOTA"
+    "TOYOTA",
+    "TOYOYA"
    ]
   },
   {
@@ -160,8 +160,8 @@
    ],
    "alias_norm": [
     "VOLKSWAGUEN",
-    "VOLKSWAGEN",
     "VOLKSVAGEN",
+    "VOLKSWAGEN",
     "VW"
    ]
   }
@@ -369,8 +369,8 @@
    "alias_norm": [
     "SILVERADOCUSTOM",
     "SILVERADO1500",
-    "SILVERADOWT",
     "SILVERADOLT",
+    "SILVERADOWT",
     "SILVERADO",
     "CHEYENNE"
    ]
@@ -442,8 +442,8 @@
    "alias_norm": [
     "SILVERADOCUSTOM",
     "SILVERADO1500",
-    "SILVERADOWT",
     "SILVERADOLT",
+    "SILVERADOWT",
     "SILVERADO",
     "CHEYENNE"
    ]
@@ -497,8 +497,8 @@
     "SILVERADO2500",
     "CHEYENNE2500",
     "SILVERADOHD",
-    "2500",
-    "3500"
+    "3500",
+    "2500"
    ]
   },
   {
@@ -550,8 +550,8 @@
     "SILVERADO2500",
     "CHEYENNE2500",
     "SILVERADOHD",
-    "2500",
-    "3500"
+    "3500",
+    "2500"
    ]
   },
   {
@@ -1143,8 +1143,8 @@
    "alias_norm": [
     "SIERRADENALI",
     "SIERRA1500",
-    "DENALI",
-    "SIERRA"
+    "SIERRA",
+    "DENALI"
    ]
   },
   {
@@ -1481,10 +1481,10 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "SPRINTER311",
-    "SPRINTER515",
-    "SPRINTER415",
     "SPRINTERVAN",
+    "SPRINTER415",
+    "SPRINTER515",
+    "SPRINTER311",
     "SPRINTER"
    ]
   },
@@ -1530,10 +1530,10 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "SPRINTER311",
-    "SPRINTER515",
-    "SPRINTER415",
     "SPRINTERVAN",
+    "SPRINTER415",
+    "SPRINTER515",
+    "SPRINTER311",
     "SPRINTER"
    ]
   },
@@ -1677,8 +1677,8 @@
    "verificado": false,
    "alias_norm": [
     "NP300CHASISESTACAS",
-    "CHASISCABINA",
     "NP300ESTACAS",
+    "CHASISCABINA",
     "PICKUPNISSAN",
     "NP300CHASIS",
     "ESTAQUITAS",
@@ -1759,8 +1759,8 @@
    "alias_norm": [
     "NP300FRONTIERLE",
     "FRONTIERNP300",
-    "FRONTIERPRO4X",
     "NP300FRONTIER",
+    "FRONTIERPRO4X",
     "FRONTIER",
     "NAVARA"
    ]
@@ -1808,8 +1808,8 @@
    "verificado": false,
    "alias_norm": [
     "URVANNV350",
-    "NV350",
     "URVAN",
+    "NV350",
     "URBAN"
    ]
   },
@@ -2162,10 +2162,10 @@
     "DODGERAM4000",
     "DODGERAM2500",
     "25004000",
-    "RAM4000",
     "RAM2500",
-    "2500",
-    "4000"
+    "RAM4000",
+    "4000",
+    "2500"
    ]
   },
   {
@@ -2211,8 +2211,8 @@
    "verificado": false,
    "alias_norm": [
     "DODGE700",
-    "RAM700",
     "STRADA",
+    "RAM700",
     "700"
    ]
   },
@@ -2624,8 +2624,8 @@
    ],
    "verificado": false,
    "alias_norm": [
-    "TACOMATRD",
     "TACOMASR5",
+    "TACOMATRD",
     "TACOMA"
    ]
   },
